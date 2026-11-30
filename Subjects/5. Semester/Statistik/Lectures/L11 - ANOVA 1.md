@@ -157,6 +157,29 @@ Ved at bruge `anova1(data')` i matlab får vi et lignende boxplot samt ANOVA tab
 Fra ANOVA tabellen kan vi se at der er en betydelig forskel på MS samt at $p$ er betydelig under 5%.
 Vi kan altså _forkaste_ $H_0$.
 
+```matlab
+%% 13.2.3
+clear; clc; close all;
+
+cottonPerc = [15, 20, 25, 30, 35];
+
+cs15 = [7, 7, 15, 11, 9];
+cs20 = [12, 17, 12, 18, 18];
+cs25 = [14, 18, 18, 19, 19];
+cs30 = [19, 25, 22, 19, 23];
+cs35 = [7, 10, 11, 15, 11];
+
+data = [cs15; cs20; cs25; cs30; cs35];
+
+boxplot(data', 'Positions', cottonPerc, 'Labels', string(cottonPerc))
+hold on
+title('Boxplot of tensile strength in relation to cotton percentage')
+xlabel('Cotton Percentage [%]')
+ylabel('Tensile Strength')
+hold off
+
+anova1(data')
+```
 
 
 ![[Pasted image 20261127100908.png]]
