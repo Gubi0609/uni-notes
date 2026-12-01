@@ -17,6 +17,7 @@
 [[amcl_fox.aaai99.pdf]]
 [[icra2010_marder-eppstein.pdf]]
 [[grisetti07tro.pdf]]
+[[RIC_PE_PF.pdf]]
 
 # Topics
 
