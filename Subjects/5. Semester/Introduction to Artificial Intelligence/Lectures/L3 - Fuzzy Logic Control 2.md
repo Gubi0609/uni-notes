@@ -175,7 +175,23 @@ Vi ser at vi er _mere sikre på at regel 2 gælder_.
 Defuzzification bruger de _implied fuzzy sets_ vi fandt via inference mechanism (se ovenover) for at finde det _mest sikre_ input til systemet (controller output).
 
 Vi vil som sagt finde det _ene_ output vi vil producere. Vi kalder dette $u^{crisp}$.
-Vi starter med at sætte alle vores _implied fuzzy sets_
+Vi starter med at sætte alle vores _implied fuzzy sets_ op
+![[Pasted image 20261202110509.png]]
+
+Der er flere metoder til defuzzification. Vi kigger her på to
+#### Combining recommendations (Center Of Gravity (COG))
+Mest populær
+
+Vi lader $b_i$ være _center af en membershipfunction_. For ovenstående implied fuzzy sets har vi
+$$b_1=0.0,\quad b_2=-10$$
+Vi lader 
+$$\int \mu_{(i)}$$
+være arealet under en membership function $\mu_{(i)}$.
+
+Så får vi $u^{crisp}$ til at være
+$$u^{crisp}=\frac {\sum_i b_i \int \mu_{(i)}} {\sum_i\int \mu_{(i)}}$$
+
+Vi ser ud fra dette at nævneren _aldrig må være nul_. Dette betyder at vi skal have **
 
 
 ---
