@@ -63,12 +63,20 @@ Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men lig
 - "_possmall_" som vi skriver "_1_"
 - "_poslarge_" som vi skriver "_2_"
 
+Eftersom $r=0$, kan vi skrive
+$$e(t)=-y\rightarrow\frac d {dt} e(t)=-\frac d {dt} y(t)$$
+
 Læg mærke til at tallene her ikke har nogen sammenhæng med for eksempel radianerne i $e(t)$, men blot bruges som **linguistic-numeric value** til at beksrive hvordan de forskellige sproglige beskrivelser ligger i forhodl til hinanden.
 Ved at kigge på vores _linguistic variables_ og deres beskrivelser, kan vi tolke følgende mening
 - Hvis _error_ er _poslarge_, repræsenterer det en situation, hvor pendulet er i en _signifikant_ vinkel til _venstre_ for vertikal
 - Hvis _error_ er _negsmall_, repræsenterer det en situation, hvor pendulet er _en smule_ til _højre_ for vertikal, men samtidig ikke så tæt på vertikal, at det ville være zero, samt ikke så langt væk fra vertikal, at det ville være negsmall. Altså _i mellem zero og negsmall_.
 - Hvis _error_ er _zero_, repræsenterer det en situation, hvor pendulet står lige op, eller i hvert fald så lige, at vi vil acceptere $e(t)=0$.
-- Hvis _error_ er _negsmall_ **og** _change-in-error_ er _possmall_, repræsenterer det en situation, hvor pendulet er 
+- Hvis _error_ er _negsmall_ **og** _change-in-error_ er _possmall_, repræsenterer det en situation, hvor pendulet er er lidt til _højre_ for vertikal, og siden $\frac d {dt}e(t)>0\rightarrow \frac d {dt} y<0$, må pendulet _bevæge sig mod vertikal_.
+- Hvis _error_ er _poslarge_ **og** _change-in-error_ er _possmall_, repræsenterer det en situation, hvor pendulet er til _venstre_ for vertikal, og siden $\frac d{dt}y<0$ bevæger pendulet sig _væk fra vertikal_.
+
+Det vi lægger mærke til her, er at hvis pendulet er til _venstre_ for vertikal, og _change-in-error_ samtidig er _positiv_, **bevæger pendulet sig væk fra vertikal**. Det modsatte er sandt for hvis pendulet er til højre for vertikal.
+
+
 
 ---
 #lecture 
