@@ -96,6 +96,15 @@ En regel er normalt sat op som følgende
 Vi ser på reglerne oppe over, at en _antecedent_ sagtens kan bestå af flere ting. Det samme gælder _consequent_.
 
 Når vi kun har få regler, kan vi opsætte vores regelsæt i en tabel. Læg mærke til, at vi bruger _linguistic-numerical value_
+![[Pasted image 20261202101328.png]]
+
+Eftersom pendulet og hvordan man kontrollerer det har en bestemt symmetri, kan vi også se at vores regelsæt har en lignende symmetri.
+
+Vi kan nu begynde at give vores _sproglige variable_ og _sproglige beskrivelser_ en hvis sammenhæng med tal, så vi kan vurdere hvilken tilstand pendulet er i ud fra dets vinkel.
+Her introducerer vi **membership functions**
+For error $e(t)$ har vi følgende
+- Hvis $e(t)=-\pi/2$ så er membership function $\mu(-\pi/2)=0$, hvilket indikerer at vi er sikre på at $e(t)=-\pi/2$ _ikke_ er possmall.
+- Hvis $e(t)=\pi/8$ så er membership function $\mu(\pi/8)=0.5$, hvilket indikerer at vi er halv
 
 
 ---
