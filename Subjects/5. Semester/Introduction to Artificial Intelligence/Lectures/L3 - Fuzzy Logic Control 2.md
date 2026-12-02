@@ -41,7 +41,22 @@ Output fra controlleren er nem at vælge, da vi kun har et valg. Det er $u$.
 Vi har nu en _human in the loop_ til at beslutte hvordan processen skal bygges op
 ![[Pasted image 20261202092846.png]]
 
-Vi skal nu beslutte hvad __
+Vi skal nu beslutte hvad _reference input_ er. Eftersom vi allerede har $r=0$ til dette formål, er valget klart.
+
+Vi har nu bygge-stenene til vores fuzzy controller
+![[Pasted image 20261202093148.png]]
+
+Det er vigtigt at pointere, at hvis controlleren ikke har brugbare inputs, kan den ikke producere et brugbart output. Samtidig, hvis den ikke har fin-tunet regler i dens regelbase, kan den heller ikke opnå ordentlig kontrol af systemet.
+
+### Sproglig forklaring
+Vores human expert kommer nu med en forklaring af systemet.
+
+Han forklarer først, vores **linguistic variables** som i dette tilfælde beskriver alle de tids-afhængige fuzzy controller inputs og outputs
+- "_error_" beskriver $e(t)$
+- "_change-in-error_" beskriver $\frac d {dt} e(t)$
+- "_force_" beskriver $u(t)$
+
+
 
 
 ---
