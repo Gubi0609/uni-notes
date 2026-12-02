@@ -27,7 +27,21 @@ En fuzzy controller består af følgende:
 - En **fuzzification interface**: Konverterer inputs til kontrolleren til information, som inference mechanism kan forstå og nemt bruge til at tolke reglerne fra regel-basen.
 - En **defuzzification interface**: Konverterer konklusionerne fra inference mechanism til et input til systemet.
 
+Tag eksemplet her med et inverteret pendul
+![[Pasted image 20261202092635.png]]
 
+Her er den ønskede vinkel $r=0$, den aktuelle vinkel $y$, længden af pinden $2l$ og input-kraften er $u$.
+Hvis vi skulle designe en fuzzy controller til dette system, skulle vi først beslutte hvad inputs til controlleren skulle være. Det kunne være:
+$$e(t)=r(t)-y(t)$$
+og
+$$\frac d {dt} e(t)$$
+
+Output fra controlleren er nem at vælge, da vi kun har et valg. Det er $u$.
+
+Vi har nu en _human in the loop_ til at beslutte hvordan processen skal bygges op
+![[Pasted image 20261202092846.png]]
+
+Vi skal nu beslutte hvad __
 
 
 ---
