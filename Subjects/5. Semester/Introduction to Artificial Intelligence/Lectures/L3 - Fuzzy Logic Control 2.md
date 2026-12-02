@@ -147,6 +147,15 @@ Vi siger, at en _regel er tændt_ (altså ved at bruge _matching_), hvis $\mu_{a
 Altså kan der godt være flere regler tændt samtidig, som begge bruges til at konkludere hvordan systemet skal påvirkes.
 
 
+Lad os kigge på reglen
+**Hvis** error is zero **og** change-in-error is zero **så** er force zero.
+Vi kalder den fremover for _regel 1_
+
+Vi kan sige hvor sikker vi er på denne regle ved at bruge metode 1 fra ovenover
+$$\mu_{antecedent_{(1)}}=\min\{0.25, 1\}=0.25$$
+Konklusionen (altså kraft) som vi drager ud fra regel 1 er
+$$\mu_{(1)}(u)=\min\{0.25, \mu_{zero}(u)\}$$
+Denne membership function beskriver **implied fuzzy set** for regel 1.
 
 
 ---
