@@ -104,7 +104,20 @@ Vi kan nu begynde at give vores _sproglige variable_ og _sproglige beskrivelser_
 Her introducerer vi **membership functions**
 For error $e(t)$ har vi følgende
 - Hvis $e(t)=-\pi/2$ så er membership function $\mu(-\pi/2)=0$, hvilket indikerer at vi er sikre på at $e(t)=-\pi/2$ _ikke_ er possmall.
-- Hvis $e(t)=\pi/8$ så er membership function $\mu(\pi/8)=0.5$, hvilket indikerer at vi er halv
+- Hvis $e(t)=\pi/8$ så er membership function $\mu(\pi/8)=0.5$, hvilket indikerer at vi er halvt sikre på at $e(t)=\pi/8$ er _possmall_.
+
+Og sådan kunne vi fortsætte. Det er op til designeren at lave ordenlige intervaller til variablene.
+Til slut får man sin membership function, der kan se således ud
+![[Pasted image 20261202101937.png]]
+
+Dette gør man for alle sine _sproglige beskrivelser_ og _sproglige variable_ for at ende med at få et form for pyramide-landskab.
+
+Det er vigtigt her at pointere, at membership functions _ikke behøver_ bestå af lige-benede trekanter. Her er nogle andre eksempler på hvrodan de kan se ud
+![[Pasted image 20261202102110.png]]
+
+Sættet af værdier der ligger inden for en bestemt sproglig beskrivelse (såsom _possmall_) kaldes for **fuzzy set**.
+
+
 
 
 ---
