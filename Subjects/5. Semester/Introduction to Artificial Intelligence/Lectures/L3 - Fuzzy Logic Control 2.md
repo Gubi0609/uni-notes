@@ -162,7 +162,20 @@ Grunden til at vi bruger minimum er _at vi ikke kan være mere sikker på vores 
 ![[Pasted image 20261202105804.png]]
 
 
-Vi kigger nu på endnu en regel, der e
+Vi kigger nu på endnu en regel, der er tændt samtidig med regel 1. Denne bliver _regel 2_
+**Hvis** error is zero **og** change-in-error is possmall **så** er force negsmall.
+$$\mu_{antecedent_{(2)}}=\min\{0.75, 1\}=0.75$$
+$$\mu_{(2)}=\min\{0.75, \mu_{negsmall}(u)\}$$
+![[Pasted image 20261202110136.png]]
+
+Vi ser at vi er _mere sikre på at regel 2 gælder_.
+
+### Defuzzification
+
+Defuzzification bruger de _implied fuzzy sets_ vi fandt via inference mechanism (se ovenover) for at finde det _mest sikre_ input til systemet (controller output).
+
+Vi vil som sagt finde det _ene_ output vi vil producere. Vi kalder dette $u^{crisp}$.
+Vi starter med at sætte alle vores _implied fuzzy sets_
 
 
 ---
