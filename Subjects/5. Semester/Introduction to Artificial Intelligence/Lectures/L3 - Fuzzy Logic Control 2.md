@@ -132,9 +132,18 @@ Typisk bruger den kun de regler, den er mest _sikker_ på gælder i en given sit
 
 > Men hvad nu, når vi har _to_ **antecedents** til en regel? Hvordan bestemmer vi hvorvidt reglen gælder?
 
-Der er to måder at gøre dette på. Tag eksemplet med _antecedent_: "error is zero" **og** "change-in-error is possmall".
+Der er to måder at gøre dette på. Vi har en _membership function_ for hvorvidt vi er sikre på denne _antecedent_, $\mu_{antecedent}$
+Tag eksemplet med _antecedent_: "error is zero" **og** "change-in-error is possmall".
 I dette eksempel har $e(t)$ og $\frac d {dt} e(t)$ følgende værdier
-$$e(t)=\pi/8 \Rightarrow \mu_{zero}(e(t))=0.5,\quad \frac d{dt} e(t)=
+$$e(t)=\pi/8 \Rightarrow \mu_{zero}(e(t))=0.5,\quad \frac d{dt} e(t)=\pi/32 \Rightarrow \mu_{possmall}\left(\frac d{dt} e(t)\right)=0.25$$
+
+- **Metode 1:** _Minimum_ Vi vælger den mindste værdi $\mu_{antecedent}=\min\{0.5, 0.25\}=0.25$.
+- **Metode 2:** _Product_ Vi finder produktet af de to membership værdier $\mu_{antecedent}=0.5\cdot 0.25=0.125$.
+
+Vi ser at begge metoder må føre til en _multi-dimensionel_ membership function for $\mu_{antecedent}$.
+![[Pasted image 20261202104357.png]]
+
+
 
 
 ---
