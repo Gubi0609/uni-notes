@@ -201,6 +201,11 @@ En ulempe ved COG metoden er, at den aldrig kan gå til yderkanterne af outputte
 
 Vi kan dog også bruge dette til vores fordel, ved at kunne skære minimum og maximum output af ved en bestemt værdi.
 
+#### Center average
+Vi kan bruge en meget lignende meetode til defuzzification, der hedder center average.
+$$u^{crisp} = \frac {\sum_i b_i\mu_{antecedent_{(i)}}} {\sum_i \mu_{antecedent_{(i)}}}$$
+Vi bruger her ikke formen af vores implied fuzzy sets, men kun deres center værdi og vores sikre vi 
+
 
 
 
