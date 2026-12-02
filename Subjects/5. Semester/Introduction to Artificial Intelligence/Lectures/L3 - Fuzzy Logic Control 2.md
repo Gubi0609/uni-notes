@@ -19,6 +19,10 @@
 
 # Notes
 
+Målet med control engineering er at bruge ens viden om hvordan man kontrollerer en process således at det resulterende kontrolsystem vil opnå højeffektiv, pålidelig, og sikker operation.
+
+
+
 
 ---
 #lecture 
