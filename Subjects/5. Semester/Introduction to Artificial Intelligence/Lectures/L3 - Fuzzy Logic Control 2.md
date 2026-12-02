@@ -117,7 +117,12 @@ Det er vigtigt her at pointere, at membership functions _ikke behøver_ bestå a
 
 Sættet af værdier der ligger inden for en bestemt sproglig beskrivelse (såsom _possmall_) kaldes for **fuzzy set**.
 
+Hvis vi i stedet for de ovenstående **fuzzy** beskrivelser af hvor sikre vi er på at en værdi er en del af _fuzzy set_, bruger en _firkantet form_ kaldes dette **crisp**, og er ligesom et normalt matematisk interval $\pi/8 \leq e(t) \leq 3\pi/8$.
+![[Pasted image 20261202102520.png]]
 
+De vertikale kanter her kaldes _universe of discourse_, og er egentlig bare bredden af værdier som inputs og outputs kan have.
+
+Så kan vi lave _membership functions_ for alle vores _sproglige beskrivelser_ af vores sproglige variable
 
 
 ---
