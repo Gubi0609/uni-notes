@@ -56,7 +56,7 @@ Han forklarer først, vores **linguistic variables** som i dette tilfælde beskr
 - "_change-in-error_" beskriver $\frac d {dt} e(t)$
 - "_force_" beskriver $u(t)$
 
-Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men ligesom at vi har _sproglige variable_ må vi også have en _sproglig beskrivelse_ af dem. For pendulet, kunne vores sproglige variable for eksempel have følgende værdier
+Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men ligesom at vi har _sproglige variable_ må vi også have en _sproglig beskrivelse_ (**linguistic value**) af dem. For pendulet, kunne vores sproglige variable for eksempel have følgende værdier
 - "_neglarge_" som vi skriver "_-2_"
 - "_negsmall_" som vi skriver "_-1_"
 - "_zero_" som vi skriver "_0_"
@@ -123,6 +123,11 @@ Hvis vi i stedet for de ovenstående **fuzzy** beskrivelser af hvor sikre vi er 
 De vertikale kanter her kaldes _universe of discourse_, og er egentlig bare bredden af værdier som inputs og outputs kan have.
 
 Så kan vi lave _membership functions_ for alle vores _sproglige beskrivelser_ af vores sproglige variable
+![[Pasted image 20261202102905.png]]
+
+**Fuzzification** er bare at tage en numerisk værdi for for eksemepl $e(t)$ og bruge den til at finde den numeriske værdi af en membership function. Eksempel:
+$$\mu_{possmall}(e(t))=1,\quad e(t)=\pi/4$$
+
 
 
 ---
