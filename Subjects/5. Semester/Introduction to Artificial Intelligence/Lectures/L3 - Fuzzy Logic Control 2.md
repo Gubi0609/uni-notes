@@ -56,8 +56,14 @@ Han forklarer først, vores **linguistic variables** som i dette tilfælde beskr
 - "_change-in-error_" beskriver $\frac d {dt} e(t)$
 - "_force_" beskriver $u(t)$
 
+Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men ligesom at vi har _sproglige variable_ må vi også have en _sproglig beskrivelse_ af dem. For pendulet, kunne vores sproglige variable for eksempel have følgende værdier
+- "_neglarge_" som vi skriver "_-2_"
+- "_negsmall_" som vi skriver "_-1_"
+- "_zero_" som vi skriver "_0_"
+- "_possmall_" som vi skriver "_1_"
+- "_poslarge_" som vi skriver "_2_"
 
-
+Læg mærke til at tallene her ikke har nogen sammenhæng med for eksempel radianerne i $e(t)$, men blot bruges som **linguistic-numeric value** til at beksrive hvordan de forskellige sproglige beskrivelser ligger i forhodl til hinanden.
 
 ---
 #lecture 
