@@ -139,6 +139,7 @@ $$e(t)=\pi/8 \Rightarrow \mu_{zero}(e(t))=0.5,\quad \frac d{dt} e(t)=\pi/32 \Rig
 
 - **Metode 1:** _Minimum_ Vi vælger den mindste værdi $\mu_{antecedent}=\min\{0.5, 0.25\}=0.25$.
 - **Metode 2:** _Product_ Vi finder produktet af de to membership værdier $\mu_{antecedent}=0.5\cdot 0.25=0.125$.
+	- Vi lægger mærke til at $0<\mu \leq \min\{a,b\}$ for metode 2
 
 Vi ser at begge metoder må føre til en _multi-dimensionel_ membership function for $\mu_{antecedent}$.
 ![[Pasted image 20261202104357.png]]
@@ -155,7 +156,13 @@ Vi kan sige hvor sikker vi er på denne regle ved at bruge metode 1 fra ovenover
 $$\mu_{antecedent_{(1)}}=\min\{0.25, 1\}=0.25$$
 Konklusionen (altså kraft) som vi drager ud fra regel 1 er
 $$\mu_{(1)}(u)=\min\{0.25, \mu_{zero}(u)\}$$
-Denne membership function beskriver **implied fuzzy set** for regel 1.
+Denne membership function beskriver **implied fuzzy set** for regel 1. Læg mærke til at vi bruger $\mu_{zero}(u)$ der kommer af regel 1's consequent.
+Grunden til at vi bruger minimum er _at vi ikke kan være mere sikker på vores consequent end vi kan være på vores antecedent_. Vi kan dog godt bruge produkt metoden eftersom resultatet af produkt-metoden er $0<\mu \leq \min\{a,b\}$.
+
+![[Pasted image 20261202105804.png]]
+
+
+Vi kigger nu på endnu en regel, der e
 
 
 ---
