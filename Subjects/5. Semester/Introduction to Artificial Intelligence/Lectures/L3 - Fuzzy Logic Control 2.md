@@ -76,7 +76,13 @@ Ved at kigge på vores _linguistic variables_ og deres beskrivelser, kan vi tolk
 
 Det vi lægger mærke til her, er at hvis pendulet er til _venstre_ for vertikal, og _change-in-error_ samtidig er _positiv_, **bevæger pendulet sig væk fra vertikal**. Det modsatte er sandt for hvis pendulet er til højre for vertikal.
 
-
+Vi kan så få følgende regler
+- **Hvis** _error_ er _neglarge_ **og** _change-in-error_ er _neglarge_ **så** er _force poslarge_
+	- Repræsenterer hvor pendulet er til højre og bevæger sig væk fra vertikal. Vi skal så pålægge en stor positiv kraft, for at rejse pendulet.
+- **Hvis** _error_ er _zero_ **og** _change-in-error_ er _possmall_ **så** er _force negsmall_
+	- Repræsenterer hvor pendulet er vertikal (eller tæt på) og bevæger sig mod uret væk fra vertikal. Vi skal så pålægge en lille negativ kraft for at modvirke bevægelsen.
+- **Hvis** _error_ er _poslarge_ **og** _change-in-error_ er _negsmall_ **så** er _force negsmall_
+	- Repræsenterer situationen hvor pendulet er til venster for vertikal og allerede på vej mod vertikal. Vi skal så pålægge en lille positiv k
 
 ---
 #lecture 
