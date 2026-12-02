@@ -127,7 +127,14 @@ Så kan vi lave _membership functions_ for alle vores _sproglige beskrivelser_ a
 
 **Fuzzification** er bare at tage en numerisk værdi for for eksemepl $e(t)$ og bruge den til at finde den numeriske værdi af en membership function. Eksempel:
 $$\mu_{possmall}(e(t))=1,\quad e(t)=\pi/4$$
+Vores _inference mechanism_ bruger nu disse _fuzzification_ værdier til at **matche**. Altså _bestemme hvilke(n) regler der gælder i en given situation_.
+Typisk bruger den kun de regler, den er mest _sikker_ på gælder i en given sitation (altså hvor _sikkerheden_ af fuzzified værdier er højst).
 
+> Men hvad nu, når vi har _to_ **antecedents** til en regel? Hvordan bestemmer vi hvorvidt reglen gælder?
+
+Der er to måder at gøre dette på. Tag eksemplet med _antecedent_: "error is zero" **og** "change-in-error is possmall".
+I dette eksempel har $e(t)$ og $\frac d {dt} e(t)$ følgende værdier
+$$e(t)=\pi/8 \Rightarrow \mu_{zero}(e(t))=0.5,\quad \frac d{dt} e(t)=
 
 
 ---
