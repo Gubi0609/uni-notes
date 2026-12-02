@@ -191,7 +191,17 @@ være arealet under en membership function $\mu_{(i)}$.
 Så får vi $u^{crisp}$ til at være
 $$u^{crisp}=\frac {\sum_i b_i \int \mu_{(i)}} {\sum_i\int \mu_{(i)}}$$
 
-Vi ser ud fra dette at nævneren _aldrig må være nul_. Dette betyder at vi skal have **
+Vi ser ud fra dette at nævneren _aldrig må være nul_. Dette betyder at vi skal have **en regel for alle situation vi kan komme i** om reglen så producerer et output andet end 0 eller ej.
+
+Vi får så
+![[Pasted image 20261202111253.png]]
+
+En ulempe ved COG metoden er, at den aldrig kan gå til yderkanterne af outputtets membershp function. Herunder er en repræsentation af hvor langt metoden kan nå
+![[Pasted image 20261202111402.png]]
+
+Vi kan dog også bruge dette til vores fordel, ved at kunne skære minimum og maximum output af ved en bestemt værdi.
+
+
 
 
 ---
