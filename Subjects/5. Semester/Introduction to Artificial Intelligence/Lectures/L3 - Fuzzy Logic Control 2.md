@@ -64,6 +64,11 @@ Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men lig
 - "_poslarge_" som vi skriver "_2_"
 
 Læg mærke til at tallene her ikke har nogen sammenhæng med for eksempel radianerne i $e(t)$, men blot bruges som **linguistic-numeric value** til at beksrive hvordan de forskellige sproglige beskrivelser ligger i forhodl til hinanden.
+Ved at kigge på vores _linguistic variables_ og deres beskrivelser, kan vi tolke følgende mening
+- Hvis _error_ er _poslarge_, repræsenterer det en situation, hvor pendulet er i en _signifikant_ vinkel til _venstre_ for vertikal
+- Hvis _error_ er _negsmall_, repræsenterer det en situation, hvor pendulet er _en smule_ til _højre_ for vertikal, men samtidig ikke så tæt på vertikal, at det ville være zero, samt ikke så langt væk fra vertikal, at det ville være negsmall. Altså _i mellem zero og negsmall_.
+- Hvis _error_ er _zero_, repræsenterer det en situation, hvor pendulet står lige op, eller i hvert fald så lige, at vi vil acceptere $e(t)=0$.
+- Hvis _error_ er _negsmall_ **og** _change-in-error_ er _possmall_, repræsenterer det en situation, hvor pendulet er 
 
 ---
 #lecture 
