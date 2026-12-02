@@ -143,6 +143,9 @@ $$e(t)=\pi/8 \Rightarrow \mu_{zero}(e(t))=0.5,\quad \frac d{dt} e(t)=\pi/32 \Rig
 Vi ser at begge metoder må føre til en _multi-dimensionel_ membership function for $\mu_{antecedent}$.
 ![[Pasted image 20261202104357.png]]
 
+Vi siger, at en _regel er tændt_ (altså ved at bruge _matching_), hvis $\mu_{antecedent}>0$.
+Altså kan der godt være flere regler tændt samtidig, som begge bruges til at konkludere hvordan systemet skal påvirkes.
+
 
 
 
