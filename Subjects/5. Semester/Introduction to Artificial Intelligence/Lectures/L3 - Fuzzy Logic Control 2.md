@@ -63,10 +63,13 @@ Vores variable såsom $e(t)$ kan godt nok ændre sig numerisk med tiden, men lig
 - "_possmall_" som vi skriver "_1_"
 - "_poslarge_" som vi skriver "_2_"
 
+
+Læg mærke til at tallene her ikke har nogen sammenhæng med for eksempel radianerne i $e(t)$, men blot bruges som **linguistic-numeric value** til at beksrive hvordan de forskellige sproglige beskrivelser ligger i forhodl til hinanden.
+
 Eftersom $r=0$, kan vi skrive
 $$e(t)=-y\rightarrow\frac d {dt} e(t)=-\frac d {dt} y(t)$$
 
-Læg mærke til at tallene her ikke har nogen sammenhæng med for eksempel radianerne i $e(t)$, men blot bruges som **linguistic-numeric value** til at beksrive hvordan de forskellige sproglige beskrivelser ligger i forhodl til hinanden.
+
 Ved at kigge på vores _linguistic variables_ og deres beskrivelser, kan vi tolke følgende mening
 - Hvis _error_ er _poslarge_, repræsenterer det en situation, hvor pendulet er i en _signifikant_ vinkel til _venstre_ for vertikal
 - Hvis _error_ er _negsmall_, repræsenterer det en situation, hvor pendulet er _en smule_ til _højre_ for vertikal, men samtidig ikke så tæt på vertikal, at det ville være zero, samt ikke så langt væk fra vertikal, at det ville være negsmall. Altså _i mellem zero og negsmall_.
@@ -82,7 +85,18 @@ Vi kan så få følgende regler
 - **Hvis** _error_ er _zero_ **og** _change-in-error_ er _possmall_ **så** er _force negsmall_
 	- Repræsenterer hvor pendulet er vertikal (eller tæt på) og bevæger sig mod uret væk fra vertikal. Vi skal så pålægge en lille negativ kraft for at modvirke bevægelsen.
 - **Hvis** _error_ er _poslarge_ **og** _change-in-error_ er _negsmall_ **så** er _force negsmall_
-	- Repræsenterer situationen hvor pendulet er til venster for vertikal og allerede på vej mod vertikal. Vi skal så pålægge en lille positiv k
+	- Repræsenterer situationen hvor pendulet er til venstre for vertikal og allerede på vej mod vertikal. Vi skal så pålægge en lille negativ kraft for at hjælpe den med at komme op.
+
+De ovenstående situation, kan ses her
+![[Pasted image 20261202100910.png]]
+
+En regel er normalt sat op som følgende
+**hvis** _premise/antecedent_ **så** _konsekvens/actions_
+
+Vi ser på reglerne oppe over, at en _antecedent_ sagtens kan bestå af flere ting. Det samme gælder _consequent_.
+
+Når vi kun har få regler, kan vi opsætte vores regelsæt i en tabel. Læg mærke til, at vi bruger _linguistic-numerical value_
+
 
 ---
 #lecture 
