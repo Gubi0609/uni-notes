@@ -124,6 +124,15 @@ $$F_0=\frac {S_A^2}{S_W^2}\sim F(a-1, N-ab)$$
 ### Test $H_{0,B}$
 $$F_0=\frac {S_B^2}{S_W^2}\sim F(b-a, N-ab)$$
 
+### Konklusion
+Eftersom $H_{0,A}$ og $H_{0,B}$ begge har to udfald, er der i alt _fire cases_
+
+
+|                   | Accept $H_{0,A}$                                                                              | Forkast $H_{0,A}$                                                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Accept $H_{0,B}$  | $\begin{array}{}\mu_{ij}=\mu & \widehat \mu= \bar x \\ \quad \tau_i=0 & \beta_i=0\end{array}$ | $\begin{array}{} \mu_{ij} = \mu + \beta_j & \widehat \mu_{ij} = \bar x_{\} \end{array}$                                   |
+| Forkast $H_{0,B}$ |                                                                                               | $\begin{array}{} \mu_{ij}= \mu+\tau_i +\beta_j & \widehat \mu_{ij} = \bar x \\ \tau_i \neq 0 & \beta_j \neq 0\end{array}$ |
+
 
 
 ---
