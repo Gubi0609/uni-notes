@@ -60,6 +60,70 @@ Eftersom $H_{0,INT}$ accepteres, betyder det at interactionen af de to ikke har 
 - c.
 ![[Pasted image 20261204104556.png]]
 
+Vi kan se ud fra normal plottet at antagelsen om normalfordeling er rigtig. Der er desuden lidt mere variation i glass type 2 og phosphor type 2.
+
+```matlab
+%% 14.3.1
+clear; clc; close all;
+
+phos1 = [280 290 285 230 235 240];
+phos2 = [300 310 295 260 240 235];
+phos3 = [290 285 290 220 225 230];
+
+data = [phos1' phos2' phos3'];
+
+% The number of data in each glass/phosphor
+reps = 3;
+
+glassTypes = 2;
+phosTypes = 3;
+
+% b: Test hypotheses
+anova2(data, reps)
+
+% c: Plot residuals
+% Residuals
+y = data(:);    % all 18 observations in one column
+
+% Phosphor and glass type for each observation
+phos  = repelem((1:phosTypes)', glassTypes*reps);
+glass = repmat(repelem((1:glassTypes)', reps), phosTypes, 1);
+
+% Additive model (no interaction):
+% fitted = glass mean + phosphor mean - overall mean
+glassMean = accumarray(glass, y, [], @mean);
+phosMean  = accumarray(phos,  y, [], @mean);
+fitted = glassMean(glass) + phosMean(phos) - mean(y);
+res = y - fitted;
+
+% Plots
+figure('Position', [100 100 800 800]);
+
+subplot(2,2,1)
+scatter(phos, res, 'b', 'filled')
+yline(0, '--');
+xlim([0.9 3.1])
+xlabel('Phosphor type'), ylabel('Residuals')
+title('Residuals vs phosphor type')
+
+subplot(2,2,2)
+scatter(glass, res, 'b', 'filled')
+yline(0, '--');
+xlim([0.9 2.1])
+xlabel('Glass type'), ylabel('Residuals')
+title('Residuals vs glass type')
+
+subplot(2,2,3)
+normplot(res)
+
+subplot(2,2,4)
+scatter(y, res, 'b', 'filled')    % y matches your teacher's plot, see below
+yline(0, '--');
+xlabel('Fitted value'), ylabel('Residuals')
+title('Residuals vs fitted value')
+```
+
+
 ![[Pasted image 20261204100618.png]]
 
 
