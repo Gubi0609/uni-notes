@@ -69,7 +69,10 @@ Vi kan også finde en sample mean for _hver population_ $\bar x_{ij}$
 $$\bar x_{ij}= \frac 1 n \sum_{k=1}^n X_{ijk}$$
 Til sidst kan vi også lave hhv rækkevis og søjlevis sample mean
 $$\bar x_{i\bullet}=\frac 1 {bn}\sum_{j=1}^b \sum_{k=1}^n X_{ijk}$$
-$$\bar x_{\bullet j}$$
+$$\bar x_{\bullet j}=\frac 1 {an}\sum_{i=1}^a \sum_{k=1}^n X_{ijk}$$
+
+# Sum of Squares decomposition
+$$\underset{\text{Total}}{(X_{ijk}-\bar X)}=\underset{\text{Within}}{(X_{ijk}-\bar X_{ij})}+\underset{\text{Between A}}{(\bar X_{i\bullet} - \bar x)}$$
 
 
 
