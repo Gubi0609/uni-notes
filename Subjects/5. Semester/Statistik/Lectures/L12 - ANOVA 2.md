@@ -67,6 +67,9 @@ Vi kan tage en sample mean for hele sættet (overall sample mean)
 $$\bar x=\frac 1 N\sum_{i=1}^a\sum_{j=1}^b\sum_{k=1}^n X_{ijk}$$
 Vi kan også finde en sample mean for _hver population_ $\bar x_{ij}$
 $$\bar x_{ij}= \frac 1 n \sum_{k=1}^n X_{ijk}$$
+Til sidst kan vi også lave hhv rækkevis og søjlevis sample mean
+$$\bar x_{i\bullet}=\frac 1 {bn}\sum_{j=1}^b \sum_{k=1}^n X_{ijk}$$
+$$\bar x_{\bullet j}$$
 
 
 
