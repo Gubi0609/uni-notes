@@ -37,7 +37,7 @@ $$N=a\cdot b \cdot n$$
 
 Middelværdien for hver population ($\mu_{ij})$ kan bruges til en _overall mean_
 $$\mu_{ij}=\mu+\tau_i+\beta_j+\gamma_{ij}$$
-hvor $\mu$ er overall mean, $\tau_i$ er _faktor effekt A_, $\beta_j$ er _faktor B effekt_, og $\gamma_{ij}=$ er _systematisk interaktion_.
+hvor $\mu$ er overall mean, $\tau_i$ er _faktor effekt A_, $\beta_j$ er _faktor B effekt_, og $\gamma_{ij}=\tau_i\beta_j$ er _systematisk interaktion_.
 
 ## Hypotese
 

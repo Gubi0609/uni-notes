@@ -58,7 +58,7 @@ Eftersom både $H_{0,A}$ og $H_{0,B}$ _forkastes_, betyder det at **både glass 
 Eftersom $H_{0,INT}$ accepteres, betyder det at interactionen af de to ikke har nogen indflydelse.
 
 - c.
-
+![[Pasted image 20261204104556.png]]
 
 ![[Pasted image 20261204100618.png]]
 
