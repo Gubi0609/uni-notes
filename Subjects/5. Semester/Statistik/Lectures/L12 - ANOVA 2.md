@@ -72,7 +72,13 @@ $$\bar x_{i\bullet}=\frac 1 {bn}\sum_{j=1}^b \sum_{k=1}^n X_{ijk}$$
 $$\bar x_{\bullet j}=\frac 1 {an}\sum_{i=1}^a \sum_{k=1}^n X_{ijk}$$
 
 # Sum of Squares decomposition
-$$\underset{\text{Total}}{(X_{ijk}-\bar X)}=\underset{\text{Within}}{(X_{ijk}-\bar X_{ij})}+\underset{\text{Between A}}{(\bar X_{i\bullet} - \bar x)}$$
+$$\underset{\text{Total}}{(x_{ijk}-\bar x)}=\underset{\text{Within}}{(x_{ijk}-\bar x_{ij})}+\underset{\text{Between A}}{(\bar x_{i\bullet} - \bar x)}+\underset{\text{Between B}}{(\bar x_{\bullet j} -\bar x)}+\underset{\text{Interaktion}}{(\bar x_{ij} - \bar x_{i\bullet} - \bar x_{\bullet j}+\bar x)}$$
+
+For at opfylde _sum of squares_ skal vi summere over $i$, $j$, $k$ samt kvadere.
+$$SS_T=\sum_i\sum_j\sum_k(x_{ijk}-\bar x)^2$$
+$$SS_W=\sum_i\sum_j\sum_k (x_{ijk} \bar x_{ij})^2$$
+$$SS_{BA}=\sum_i\sum_j\sum_k (\bar x_{i\bullet}-\bar x)^2\Rightarrow bn\sum_i(\bar x_{i\bullet}-\bar x)^2$$
+$$SS_{BB}=\sum_i\sum_j\sum_k
 
 
 
