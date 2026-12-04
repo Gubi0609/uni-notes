@@ -87,18 +87,25 @@ $$\underset{\text{Total}}{SS_T}=\underset{\text{Within}}{SS_W}+\underset{\text{B
 # ANOVA tabel
 Vi kan nu begynde at sammensætte vores ANOVA tabel
 
-| $Variation$             | $SS$       | $df$         | $S^2$                                  | $H_0$       | $TS$  |
-| ----------------------- | ---------- | ------------ | -------------------------------------- | ----------- | ----- |
-| Between A               | $SS_{BA}$  | $a-1$        | $S_A^2=\frac {SS_{BA}}{df_{BA}}$       | $H_{0,A}$   | $S_A^ |
-| Between B               | $SS_{BB}$  | $b-1$        | $S_B^2=\frac {SS_{BB}}{df_{BB}}$       | $H_{0,B}$   |       |
-| Interaktion             | $SS_{INT}$ | $(a-1)(b-1)$ | $S_{INT}^2=\frac {SS_{INT}}{df_{INT}}$ | $H_{0,INT}$ |       |
-| Within (Error i matlab) | $SS_W$     | $N-ab$       | $S_W^2=\frac {SS_{W}}{df_{W}}$         |             |       |
-| Total                   | $SS_T$     | $N-1$        | $S_T^2=\frac {SS_{T}}{df_{T}}$         |             |       |
+| $Variation$             | $SS$       | $df$         | $S^2$                                  | $H_0$       | $TS$              |
+| ----------------------- | ---------- | ------------ | -------------------------------------- | ----------- | ----------------- |
+| Between A               | $SS_{BA}$  | $a-1$        | $S_A^2=\frac {SS_{BA}}{df_{BA}}$       | $H_{0,A}$   | $S_A^2/S_W^2$     |
+| Between B               | $SS_{BB}$  | $b-1$        | $S_B^2=\frac {SS_{BB}}{df_{BB}}$       | $H_{0,B}$   | $S_B^2/S_W^2$     |
+| Interaktion             | $SS_{INT}$ | $(a-1)(b-1)$ | $S_{INT}^2=\frac {SS_{INT}}{df_{INT}}$ | $H_{0,INT}$ | $S_{INT}^2/S_W^2$ |
+| Within (Error i matlab) | $SS_W$     | $N-ab$       | $S_W^2=\frac {SS_{W}}{df_{W}}$         |             |                   |
+| Total                   | $SS_T$     | $N-1$        | $S_T^2=\frac {SS_{T}}{df_{T}}$         |             |                   |
 
 hvor $df$ er Degrees of Freedom. Ved at kigge på ligningerne for $SS$ kan vi finde ud af hvad frihedsgraderne er. Frihedsgraderne for $SS_{INT}$ kan godt være lidt svære, så vi kan i stedet sige $df_T=df_{BA}+df_{BB}+df_{INT}+df_W$ og så isolere $df_{INT}$-
 
+Da $SS$ er chi-i-anden fordelt, må $TS$ være fischer fordel.
 
+# Test
+$$F_0=\frac {S_{INT}^2}{S_W^2}\sim F((a-1)(b-1),N-ab)$$
+![[Pasted image 20261204093444.png]]
 
+Emten vælg $\alpha$ : forkast $H_{0, INT}$ hvis
+$$f_0>F((a-1)(b-1),N-ab)_\alpha$$
+eller
 
 
 ---
