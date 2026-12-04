@@ -95,7 +95,9 @@ Vi kan nu begynde at sammensætte vores ANOVA tabel
 | Within (Error i matlab) | $SS_W$     | $N-ab$       |       |      |
 | Total                   | $SS_T$     | $N-1$        |       |      |
 
-hvor $df$ er Degrees of Freedom. Ved at kigge på ligningerne for $SS$ kan vi finde ud af hvad frihedsgraderne er. Frihedsgraderne for $
+hvor $df$ er Degrees of Freedom. Ved at kigge på ligningerne for $SS$ kan vi finde ud af hvad frihedsgraderne er. Frihedsgraderne for $SS_{INT}$ kan godt være lidt svære, så vi kan i stedet sige $df_T=df_{BA}+df_{BB}+df_{INT}+df_W$ og så isolere $df_{INT}$-
+
+
 
 
 
