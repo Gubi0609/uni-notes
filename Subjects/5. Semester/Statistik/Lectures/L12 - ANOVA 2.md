@@ -50,14 +50,24 @@ $$\mu_{ij}=\mu+\tau_i+\beta_j+\gamma_{ij}$$
 hvor $\mu$ er overall mean, $\tau_i$ er _faktor effekt A_, $\beta_j$ er _faktor B effekt_, og $\gamma_{ij}$ er _systematisk interaktion_.
 
 ## Hypotese
+
+### Hypotese for A
 $$H_{0,A}:\quad \text{alle } \tau_i=0\rightarrow \quad \forall t_i=0$$
 $$H_{1,A}:\quad \text{mindst en } \tau_i\neq 0\rightarrow\quad \exists t_i\neq 0$$
-
+### Hypotese for B
 $$H_{0,B}:\quad \forall \beta_j=0$$
 $$H_{1,B}:\quad \exists\beta_j\neq0$$
-
+### Hypotese for systematisk interaktion
 $$H_{0,int}:\quad \forall \gamma_{ij}=0$$
-$$H_{1, int}
+$$H_{1, int}\quad \exists \gamma_{ij}\neq 0$$
+Hvis $H_{0,int}$ gælder kan vi fjerne $\gamma_{ij}$ fra vores udregninger og gøre det hele meget mere simpelt.
+
+# Sample means
+Vi kan tage en sample mean for hele sættet (overall sample mean)
+$$\bar x=\frac 1 N\sum_{i=1}^a\sum_{j=1}^b\sum_{k=1}^n X_{ijk}$$
+Vi kan også finde en sample mean for _hver population_ $\bar x_{ij}$
+$$\bar x_{ij}= \frac 1 n \sum_{k=1}^n X_{ijk}$$
+
 
 
 
