@@ -5,7 +5,7 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Sections 2.1 - 2.2 in [[Passino - FLC.pdf|Fuzzy Control]]
+>- [x] Sections 2.1 - 2.2 in [[Passino - FLC.pdf|Fuzzy Control]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -204,7 +204,9 @@ Vi kan dog også bruge dette til vores fordel, ved at kunne skære minimum og ma
 #### Center average
 Vi kan bruge en meget lignende meetode til defuzzification, der hedder center average.
 $$u^{crisp} = \frac {\sum_i b_i\mu_{antecedent_{(i)}}} {\sum_i \mu_{antecedent_{(i)}}}$$
-Vi bruger her ikke formen af vores implied fuzzy sets, men kun deres center værdi og vores sikre vi 
+Vi bruger her ikke formen af vores implied fuzzy sets, men kun deres center værdi og vores sikre vi er på dem.
+
+
 
 
 
