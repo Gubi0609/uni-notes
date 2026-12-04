@@ -8,7 +8,7 @@
 >- [ ] 
 
 > [!DANGER] EXERCISES
-> - [ ] 
+> - [ ] 14.3.1, 14.3.2, 14.3.3a-d, 14.3.7
 
 ---
 # Relevant documents
@@ -20,6 +20,8 @@
 [[ANOVA 2 - 2 faktor variansanalyse]]
 
 # Notes
+
+![[Pasted image 20261204100605.png]]
 
 
 ---
