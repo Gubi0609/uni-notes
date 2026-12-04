@@ -78,7 +78,13 @@ For at opfylde _sum of squares_ skal vi summere over $i$, $j$, $k$ samt kvadere.
 $$SS_T=\sum_i\sum_j\sum_k(x_{ijk}-\bar x)^2$$
 $$SS_W=\sum_i\sum_j\sum_k (x_{ijk} \bar x_{ij})^2$$
 $$SS_{BA}=\sum_i\sum_j\sum_k (\bar x_{i\bullet}-\bar x)^2\Rightarrow bn\sum_i(\bar x_{i\bullet}-\bar x)^2$$
-$$SS_{BB}=\sum_i\sum_j\sum_k
+$$SS_{BB}=\sum_i\sum_j\sum_k(\bar x_{\bullet j}-\bar x)\Rightarrow an\sum_j(\bar x_{\bullet j} -\bar x)^2$$
+$$SS_{INT}=\sum_i\sum_j\sum_k (\bar x_{ij}-\bar x_{i\bullet}-\bar x_{\bullet j} + \bar x)^2\Rightarrow n\sum_i\sum_j(\bar x_{ij}-\bar x_{i\bullet}-\bar x_{\bullet j} + \bar x)^2$$
+
+Så får vi til sidst
+$$\underset{\text{Total}}{SS_T}=\underset{\text{Within}}{SS_W}+\underset{\text{Between A}}{SS_{BA}}+\underset{\text{Between B}}{SS_{BB}}+\underset{\text{Interaktion}}{SS_{INT}}$$
+
+# ANOVA tabel
 
 
 
