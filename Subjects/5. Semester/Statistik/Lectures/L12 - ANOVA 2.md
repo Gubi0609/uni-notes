@@ -24,5 +24,16 @@
 ![[Pasted image 20261204100605.png]]
 
 
+![[Pasted image 20261204100618.png]]
+
+
+![[Pasted image 20261204100638.png]]
+![[Pasted image 20261204100712.png]]
+
+
+![[Pasted image 20261204100731.png]]
+
+
+
 ---
 #lecture 
