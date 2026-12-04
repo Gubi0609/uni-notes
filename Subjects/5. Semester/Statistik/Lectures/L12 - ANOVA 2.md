@@ -134,18 +134,29 @@ ANOVA 2 har tre hypotese kategorier, som er følgende:
 Hvor A er _Paint types_
 $$H_{0,A}:\quad \text{alle } \tau_i=0\rightarrow \quad \forall \tau_i=0$$
 $$H_{1,A}:\quad \text{mindst en } \tau_i\neq 0\rightarrow\quad \exists \tau_i\neq 0$$
-Hvis $H_{0,A}$ accepteres, har pain type _ingen indflydelse_ på lysstyrken af en fjernsyns tube (målt som strøm).
+Hvis $H_{0,A}$ accepteres, har paint type _ingen indflydelse_ på overfladen af metal dele.
 
 **Hypotese for B**
 Hvor B er _Drying times_
 $$H_{0,B}:\quad \forall \beta_j=0$$
 $$H_{1,B}:\quad \exists\beta_j\neq0$$
-Hvis $H_{0,B}$ accepteres, har phosphor type _ingen indflydelse_ på lysstyrken af en fjernsyns tube (målt som strøm).
+Hvis $H_{0,B}$ accepteres, har drying time _ingen indflydelse_ på overfladen af metal dele.
 
 **Hypotese for systematisk interaktion**
 $$H_{0,int}:\quad \forall \gamma_{ij}=0$$
 $$H_{1, int}\quad \exists \gamma_{ij}\neq 0$$
 Hvis $H_{0,int}$ accepteres, kan vi fjerne $\gamma_{ij}$ fra vores udregninger og gøre det hele meget mere simpelt.
+
+- b.
+![[Pasted image 20261204110855.png]]
+
+Eftersom $p_\beta = 0.9296 > 0.05$ accepteres $H_{0,B}$
+Eftersom $p_{\alpha}=0.193>0.05$ accepteres $H_{0,A}$
+Eftersom $p_{INT}=0.026<0.05$ forkastes $H_{0,INT}$
+
+Vi kan ud fra dette konkludere at de individuelle variable (paint type og drying times) _ikke har nogen indflydelse_, men interaktionen mellem de to _har en indflydelse_.
+
+- c.
 
 
 
