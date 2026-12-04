@@ -157,8 +157,63 @@ Eftersom $p_{INT}=0.026<0.05$ forkastes $H_{0,INT}$
 Vi kan ud fra dette konkludere at de individuelle variable (paint type og drying times) _ikke har nogen indflydelse_, men interaktionen mellem de to _har en indflydelse_.
 
 - c.
+![[Pasted image 20261204112007.png]]
 
+```matlab
+%% 14.3.2
+clear; clc; close all;
+dry20 = [74 64 50 92 86 68];
+dry25 = [73 61 44 98 73 88];
+dry30 = [78 85 92 66 45 85];
+data = [dry20' dry25' dry30'];
 
+reps = 3;
+dryTimes = [20 25 30];      % actual times, used on the x-axis
+numTimes = numel(dryTimes); % 3
+paintTypes = 2;
+
+% b: Test hypotheses
+anova2(data, reps)
+
+% c: Residuals
+y = data(:);    % all 18 observations in one column
+
+% Drying time and paint type for each observation
+dryIdx = repelem((1:numTimes)', paintTypes*reps);   % 1, 2, 3
+dry    = dryTimes(dryIdx)';                         % 20, 25, 30
+paint  = repmat(repelem((1:paintTypes)', reps), numTimes, 1);
+
+% Model with interaction: fitted value = mean of each paint/time cell
+cellMeans = accumarray([paint dryIdx], y, [], @mean);   % 2x3 matrix
+fitted = cellMeans(sub2ind(size(cellMeans), paint, dryIdx));
+res = y - fitted;
+
+% Plots
+figure('Position', [100 100 800 800]);
+
+subplot(2,2,1)
+scatter(dry, res, 'b', 'filled')
+yline(0, '--');
+xlim([19 31]), xticks(dryTimes)
+xlabel('Drying time (min)'), ylabel('Residuals')
+title('Residuals vs drying time')
+
+subplot(2,2,2)
+scatter(paint, res, 'b', 'filled')
+yline(0, '--');
+xlim([0.9 2.1]), xticks(1:paintTypes)
+xlabel('Paint type'), ylabel('Residuals')
+title('Residuals vs paint type')
+
+subplot(2,2,3)
+normplot(res)
+
+subplot(2,2,4)
+scatter(fitted, res, 'b', 'filled')
+yline(0, '--');
+xlabel('Fitted value'), ylabel('Residuals')
+title('Residuals vs fitted value')
+```
 
 ![[Pasted image 20261204100638.png]]
 ![[Pasted image 20261204100712.png]]
