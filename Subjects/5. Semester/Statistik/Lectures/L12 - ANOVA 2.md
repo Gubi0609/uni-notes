@@ -105,7 +105,25 @@ $$F_0=\frac {S_{INT}^2}{S_W^2}\sim F((a-1)(b-1),N-ab)$$
 
 Emten vælg $\alpha$ : forkast $H_{0, INT}$ hvis
 $$f_0>F((a-1)(b-1),N-ab)_\alpha$$
-eller
+Eller beregn $p$-værdi
+$$p\text{-value}=P\left(F\left((a-1)(b-1),N-ab\right)>f_0\right)$$
+Hvis det er en lille $p$-værdi, forkaster vi $H_0$.
+
+## Hvis $H_{0,INT}$ forkastes
+Hvis $H_0$ forkastes **stopper** vi, da vi så ikke kan teste for faktor A og B.
+Vi laver så en ny model
+$$\widehat\mu=\bar x,\quad \widehat \sigma^2=S_W^2$$
+
+## Hvis $H_{0,INT}$ accepteres
+Hvis $H_{0,INT}$ accepteres, betyder det at
+$$\forall \gamma_{ij}=0$$
+hvilket betyder at der _ikke er nogen interaktioner_. Vi kan således fortsætte med at teste $H_{0,A}$ og $H_{0,B}$
+
+### Test $H_{0,A}$
+$$F_0=\frac {S_A^2}{S_W^2}\sim F(a-1, N-ab)$$
+### Test $H_{0,B}$
+$$F_0=\frac {S_B^2}{S_W^2}\sim F(b-a, N-ab)$$
+
 
 
 ---
