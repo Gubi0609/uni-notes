@@ -126,6 +126,28 @@ title('Residuals vs fitted value')
 
 ![[Pasted image 20261204100618.png]]
 
+- a.
+Eftersom vi har vores data i en 2D tabel, har vi ANOVA 2.
+
+ANOVA 2 har tre hypotese kategorier, som er følgende:
+**Hypotese for A**
+Hvor A er _Paint types_
+$$H_{0,A}:\quad \text{alle } \tau_i=0\rightarrow \quad \forall \tau_i=0$$
+$$H_{1,A}:\quad \text{mindst en } \tau_i\neq 0\rightarrow\quad \exists \tau_i\neq 0$$
+Hvis $H_{0,A}$ accepteres, har pain type _ingen indflydelse_ på lysstyrken af en fjernsyns tube (målt som strøm).
+
+**Hypotese for B**
+Hvor B er _Drying times_
+$$H_{0,B}:\quad \forall \beta_j=0$$
+$$H_{1,B}:\quad \exists\beta_j\neq0$$
+Hvis $H_{0,B}$ accepteres, har phosphor type _ingen indflydelse_ på lysstyrken af en fjernsyns tube (målt som strøm).
+
+**Hypotese for systematisk interaktion**
+$$H_{0,int}:\quad \forall \gamma_{ij}=0$$
+$$H_{1, int}\quad \exists \gamma_{ij}\neq 0$$
+Hvis $H_{0,int}$ accepteres, kan vi fjerne $\gamma_{ij}$ fra vores udregninger og gøre det hele meget mere simpelt.
+
+
 
 ![[Pasted image 20261204100638.png]]
 ![[Pasted image 20261204100712.png]]
