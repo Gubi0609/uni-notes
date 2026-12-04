@@ -85,7 +85,17 @@ Så får vi til sidst
 $$\underset{\text{Total}}{SS_T}=\underset{\text{Within}}{SS_W}+\underset{\text{Between A}}{SS_{BA}}+\underset{\text{Between B}}{SS_{BB}}+\underset{\text{Interaktion}}{SS_{INT}}$$
 
 # ANOVA tabel
+Vi kan nu begynde at sammensætte vores ANOVA tabel
 
+| $Variation$             | $SS$       | $df$         | $S^2$ | $TS$ |
+| ----------------------- | ---------- | ------------ | ----- | ---- |
+| Between A               | $SS_{BA}$  | $a-1$        |       |      |
+| Between B               | $SS_{BB}$  | $b-1$        |       |      |
+| Interaktion             | $SS_{INT}$ | $(a-1)(b-1)$ |       |      |
+| Within (Error i matlab) | $SS_W$     | $N-ab$       |       |      |
+| Total                   | $SS_T$     | $N-1$        |       |      |
+
+hvor $df$ er Degrees of Freedom. Ved at kigge på ligningerne for $SS$ kan vi finde ud af hvad frihedsgraderne er. Frihedsgraderne for $
 
 
 
