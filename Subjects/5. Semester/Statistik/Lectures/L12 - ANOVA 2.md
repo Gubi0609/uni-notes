@@ -71,6 +71,8 @@ Til sidst kan vi også lave hhv rækkevis og søjlevis sample mean
 $$\bar x_{i\bullet}=\frac 1 {bn}\sum_{j=1}^b \sum_{k=1}^n X_{ijk}$$
 $$\bar x_{\bullet j}=\frac 1 {an}\sum_{i=1}^a \sum_{k=1}^n X_{ijk}$$
 
+Den "bullet" $\bullet$ vi skriver før hhv søjle- og rækkevis sample mean er bare en placeholder. Vi tager enten mean over $i$ eller over $j$.
+
 # Sum of Squares decomposition
 $$\underset{\text{Total}}{(x_{ijk}-\bar x)}=\underset{\text{Within}}{(x_{ijk}-\bar x_{ij})}+\underset{\text{Between A}}{(\bar x_{i\bullet} - \bar x)}+\underset{\text{Between B}}{(\bar x_{\bullet j} -\bar x)}+\underset{\text{Interaktion}}{(\bar x_{ij} - \bar x_{i\bullet} - \bar x_{\bullet j}+\bar x)}$$
 
@@ -128,10 +130,11 @@ $$F_0=\frac {S_B^2}{S_W^2}\sim F(b-a, N-ab)$$
 Eftersom $H_{0,A}$ og $H_{0,B}$ begge har to udfald, er der i alt _fire cases_
 
 
-|                   | Accept $H_{0,A}$                                                                              | Forkast $H_{0,A}$                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Accept $H_{0,B}$  | $\begin{array}{}\mu_{ij}=\mu & \widehat \mu= \bar x \\ \quad \tau_i=0 & \beta_i=0\end{array}$ | $\begin{array}{} \mu_{ij} = \mu + \beta_j & \widehat \mu_{ij} = \bar x_{\} \end{array}$                                   |
-| Forkast $H_{0,B}$ |                                                                                               | $\begin{array}{} \mu_{ij}= \mu+\tau_i +\beta_j & \widehat \mu_{ij} = \bar x \\ \tau_i \neq 0 & \beta_j \neq 0\end{array}$ |
+|                   | Accept $H_{0,B}$                                                                                                           | Forkast $H_{0,B}$                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Accept $H_{0,A}$  | $\begin{array}{}\mu_{ij}=\mu & \widehat \mu= \bar x \\ \quad \tau_i=0 & \beta_i=0\end{array}$                              | $\begin{array}{} \mu_{ij} = \mu + \beta_j & \widehat \mu_{ij} = \bar x_{\bullet j} \\ \tau_i = 0 & \beta_j \neq 0 \end{array}$ |
+| Forkast $H_{0,A}$ | $\begin{array}{}\mu_{ij} = \mu + \tau_i & \widehat \mu_{ij} = \bar x_{i\bullet} \\ \tau_i\neq 0 & \beta_j = 0 \end{array}$ | $\begin{array}{} \mu_{ij}= \mu+\tau_i +\beta_j & \widehat \mu_{ij} = \bar x \\ \tau_i \neq 0 & \beta_j \neq 0\end{array}$      |
+
 
 
 
