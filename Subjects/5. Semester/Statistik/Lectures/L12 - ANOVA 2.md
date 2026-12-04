@@ -23,6 +23,18 @@
 
 # ANOVA 2 - 2 faktor variansanalyse
 
+> Hver population karakterieseres ved to _kategorier/faktorer_.
+- E.g. en måling har en nationalitet og en alder der definerer den.
+- Vi får så en 2D tabel
+
+
+| Faktor A \ Faktor B | $j=1$ |     |     |
+| ------------------- | ----- | --- | --- |
+| $i=1$               |       |     |     |
+| $i=2$               |       |     |     |
+| $...$               |       |     |     |
+| $i=a$               |       |     |     |
+
 
 
 
