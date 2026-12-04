@@ -17,7 +17,7 @@
 [[Solutions lecture 11 v2.pdf]]
 
 # Topics
-
+[[ANOVA 1]]
 
 # Notes
 ![[Pasted image 20261127100827.png]]![[Pasted image 20261127101251.png]]
