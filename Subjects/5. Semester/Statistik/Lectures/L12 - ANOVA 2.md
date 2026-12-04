@@ -1,0 +1,30 @@
+
+---
+**Date:** 2026-12-04
+
+## Preparation
+
+>[!TODO] HOMEWORK
+>- [ ] 
+
+> [!DANGER] EXERCISES
+> - [ ] 
+
+---
+# Relevant documents
+[[Agenda lecture 12.pdf]]
+[[Lektion 12 slides.pdf]]
+[[Solutions lecture 12 v2.pdf]]
+
+# Topics
+
+
+# Notes
+
+# ANOVA 2 - 2 faktor variansanalyse
+
+
+
+
+---
+#lecture 
