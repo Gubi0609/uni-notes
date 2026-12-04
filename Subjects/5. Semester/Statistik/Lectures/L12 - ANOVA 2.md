@@ -45,7 +45,14 @@ $$H_{1, int}\quad \exists \gamma_{ij}\neq 0$$
 Hvis $H_{0,int}$ accepteres, kan vi fjerne $\gamma_{ij}$ fra vores udregninger og gøre det hele meget mere simpelt.
 
 - b.
+![[Pasted image 20261204102759.png]]
 
+`Prob>F` må være p-værdien...
+Standard for en lille p-værdi er 5%.
+
+Eftersom $p_\beta=0.0044<0.05$ forkaster vi $H_{0,B}$
+Eftersom $p_\tau=0<0.05$ forkaster vi $H_{0,A}$
+Eftersom $p_\
 
 
 ![[Pasted image 20261204100618.png]]
