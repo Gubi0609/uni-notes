@@ -18,11 +18,12 @@
 [[Opgave i rekurrens QuickSelect.pdf]]
 [[Opgaver i træer.pdf]]
 [[Opgavekatalog - 9. november 2026.pdf]]
+[[Opgave i aktivitetsplanlægning.pdf]]
+[[Opgave i aktivitetsplanlægning - udvidet version.pdf]]
+
 [[Eksamensopgave 6. januar 2026.pdf]]
 [[Eksamensopgave 24. februar 2026.pdf]]
-[[Opgave i aktivitetsplanlægning.pdf]]
 [[2024.02.27 ADA reeksamen.pdf]]
-[[Opgave i aktivitetsplanlægning - udvidet version.pdf]]
 
 [[MIT Hopscotch Hashing.pdf]]
 [[Pagh Cuckoo Hashing.pdf]]
