@@ -98,8 +98,16 @@ Intersection af fuzzy sættene $A_i^1$ og $A_i^2$ som er defineret på universe 
 - 1. _Minimum_. Her finder vi minimum af _membership values_ i
 $$\mu_{A_i^1\cap A_i^2}=\min\left\{\mu_{A_i^1}(u_i),\mu_{A_i^2}(u_i)\, :\, u_i \in \huge u_i\normalsize\right\}$$
 - 2. _Algebraic Product_. Her finder vi produktet mellem membership values i
-$$\mu_{A_i^1\cap A_i^2}=\left\{\mu_{A_i^1}(u_i)\mu_{A_i^2}(u_i=\, :\,\right\}
+$$\mu_{A_i^1\cap A_i^2}=\left\{\mu_{A_i^1}(u_i)\mu_{A_i^2}(u_i=\, :\, u_i\in \huge u_i\normalsize\right\}$$
+Hvis $*$ kaldes _triangular norm_ og bruges til at beskrive intersection, kan vi mere generelt skrive
+$$x*y=\min\{x,y\}\vee x*y=xy$$
+En visuel beskrivelse af en intersection mellem to membership functions kan ses her
+![[Pasted image 20261209104404.png]]
 
+**Fuzzy Union (OR)**
+Union af fuzzy sættene $A_i^1$ og $A_i^2$ som er defienret på universe of discourse $\huge u_i$ er et fuzzy set beskrevet af $A_i^1\cup A_i^2$ med en membership function beskrevet af en af følgende to metoder
+- 1. _Maximum_. Her finder vi maximum af membership værdierne i
+$$\mu_{A_i^1\cup A_i^2}(u_i)=\max\left\{\mu_{} \right\}
 
 
 ---
