@@ -94,7 +94,11 @@ Givet fuzzy sættene $A_i^1$ og $A_i^2$ associeret med et universe of discourse 
 Complement (_not_) af et fuzzy set $A_i^1$ med en membership function $\mu_{A_i^1}(u_i)$ har en membership function givet ved $1-\mu_{A_i^2}(u_i)$.
 
 **Fuzzy Intersection (AND)**
-
+Intersection af fuzzy sættene $A_i^1$ og $A_i^2$ som er defineret på universe of discourse $\huge u_i$, er et fuzzy set noteret af $A_i^1 \cap A_i^2$ med membership function defineret af en af følgende to metoder:
+- 1. _Minimum_. Her finder vi minimum af _membership values_ i
+$$\mu_{A_i^1\cap A_i^2}=\min\left\{\mu_{A_i^1}(u_i),\mu_{A_i^2}(u_i)\, :\, u_i \in \huge u_i\normalsize\right\}$$
+- 2. _Algebraic Product_. Her finder vi produktet mellem membership values i
+$$\mu_{A_i^1\cap A_i^2}=\left\{\mu_{A_i^1}(u_i)\mu_{A_i^2}(u_i=\, :\,\right\}
 
 
 
