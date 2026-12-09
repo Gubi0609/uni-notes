@@ -67,9 +67,15 @@ Vi antager at der er et totalt antal $R$ regler i regelbasen, nummeret som $1,2,
 Det behøver dog ikke altid at være sagen. Vi kan for nemhedens skyld bruge _tuples_
 $$(j,k,...,l;p,q)_i$$
 til at skrive den $i^{th}$ **MISO** regel.
-Så kan vi altså bruge tuplen til at skrive en MISO regel op ved at indskrive eller undlade alle de termer accosieret med alle de inputs der skal bruges til netop den regel. (Se hvordan bogstaverne bruges ved at kigge på opsætningen af MISO regler oppe over)
+Så kan vi altså bruge tuplen til at skrive en MISO regel op ved at indskrive eller undlade alle de termer associeret med alle de inputs der skal bruges til netop den regel. (Se hvordan bogstaverne bruges ved at kigge på opsætningen af MISO regler oppe over)
 
-Til sidst kan vi sige at hvis _hver eneste _
+Til sidst kan vi sige at hvis _hver eneste antecedent term_ bruges til _hver eneste regel_ og en regel er lavet for _alle mulige kombinationer af antecedent elementer_, så er der
+$$\prod_{i=1}^n N_i=N_1\cdot N_2\cdot...\cdot N_n$$
+regler i regelbasen.
+- Hvis vi for eksempel har $n=2$ inputs og $N_i=11$ membership functions i hvert universe og discourse, så er der $11\cdot 11=121$ mulige regler.
+
+Lad $\huge u_i$ være en universe of discourse og $\tilde A_i^j \in \tilde A_i$ beskrive en specific linguistic value for den linguistiske variable $\tilde u_i$
+Funktionen $\mu(u_i)$ associeret med $
 
 
 ---
