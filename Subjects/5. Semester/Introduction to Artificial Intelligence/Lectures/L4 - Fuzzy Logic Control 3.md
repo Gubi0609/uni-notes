@@ -107,7 +107,12 @@ En visuel beskrivelse af en intersection mellem to membership functions kan ses 
 **Fuzzy Union (OR)**
 Union af fuzzy sættene $A_i^1$ og $A_i^2$ som er defienret på universe of discourse $\huge u_i$ er et fuzzy set beskrevet af $A_i^1\cup A_i^2$ med en membership function beskrevet af en af følgende to metoder
 - 1. _Maximum_. Her finder vi maximum af membership værdierne i
-$$\mu_{A_i^1\cup A_i^2}(u_i)=\max\left\{\mu_{} \right\}
+$$\mu_{A_i^1\cup A_i^2}(u_i)=\max\left\{\mu_{A_i^1},\mu_{A_i^2}\, :\, u_i\in \huge u_i\normalsize \right\}$$
+- 2. _Algebraic Sum_. Her finder vi summen af membership values i
+$$\mu_{A_i^1\cup A_i^2}(u_i)=\left\{\mu_{A_i^1}(u_i)+\mu_{A_i^2}(u_i)-\mu_{A_i^1}(u_i)\mu_{A_i^2}(u_i)\, :\, u_i\in \huge u_i\normalsize\right\}$$
+Hvis $\oplus$ kaldes _triangular co-norm_ og bruges til at beskrive union, kan vi mere generelt skrive
+$$x\oplus y=\max\{x,y\}\vee x\oplus y=x+y-xy$$
+
 
 
 ---
