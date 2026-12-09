@@ -18,6 +18,14 @@
 
 
 # Notes
+Det antages at fuzzy systemet har inputs
+$$u \in\huge u_i$$
+hvor $i=1,2,...,n$
+samt outputs
+$$y_i\in\huge y_i$$
+hvor $i=1,2,...,m$ 
+
+Inputs og outputs er _crisp_
 
 
 
