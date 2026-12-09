@@ -48,6 +48,14 @@ Det samme kan siges om $\tilde y_i$
 $$\tilde B_i=\left\{\tilde B_i^p:p=1,2,...,M_i\right\}$$
 Linguistic values har ofte en beskrivende værdi i stedet for en crisp talværdi. Så for eksempel
 $$\tilde A_1^1=\text{"slow"}$$
+Vi har linguistic rules, som skrives
+- **Hvis** _premise/antecedent_ **så** _consequent_
+
+Hvis vi har flere inputs og/eller outputs, kan vi have en _multi-input multi-output_ (**MIMO**) eller _multi-input single-output_ (**MISO**)
+**MISO** formen skrives
+- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_q$ $\tilde B_q^p$
+
+**MIMO** reglerne skrives næsten ligesådan, med den tilføjelse at consequents også kan fortsætte i **og**.
 
 
 
