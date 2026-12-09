@@ -88,7 +88,13 @@ Læg mærke til at _fuzzy sættet_ bare er et _crisp set_ af parringer af elemen
 - For eksempel hvis vi har en linguistic variabel $\tilde u_1=\text{"temperatur"}$ og en linguisti value $\tilde A_1^1=\text{"hot"}$, så er $A_1^1$ et _fuzzy set_ hvis membership function beskriver sikkerheden på at en numerisk værdi af temperaturen $u_1\in \huge u_1$ har egenskaberne karakteriseret af $\tilde A_1^1$.
 
 **Fuzzy Subset**
-Givet fuzzy sættene $A_i^1$ og $A_i^2$ associeret med et universe of discourse $\huge u_i$ ($N_i=2$) med membership function skrevet $\mu_{A_i^1}(u_i)$ og $\mu_{}
+Givet fuzzy sættene $A_i^1$ og $A_i^2$ associeret med et universe of discourse $\huge u_i$ ($N_i=2$) med membership function skrevet $\mu_{A_i^1}(u_i)$ og $\mu_{A_i^2}(u_i)$. $A_i^1$ er defineret som at være et _fuzzy subset_ af $A_i^2$ skrevet som $A_i^2 \subset A_i^2$ hvis $\mu_{A_i^1}(u_i)\leq \mu_{A_i^2}(u_i)$ for alle $u_i\in \huge u_i$.
+
+**Fuzzy Complement**
+Complement (_not_) af et fuzzy set $A_i^1$ med en membership function $\mu_{A_i^1}(u_i)$ har en membership function givet ved $1-\mu_{A_i^2}(u_i)$.
+
+**Fuzzy Intersection (AND)**
+
 
 
 
