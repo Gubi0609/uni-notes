@@ -112,7 +112,11 @@ $$\mu_{A_i^1\cup A_i^2}(u_i)=\max\left\{\mu_{A_i^1},\mu_{A_i^2}\, :\, u_i\in \hu
 $$\mu_{A_i^1\cup A_i^2}(u_i)=\left\{\mu_{A_i^1}(u_i)+\mu_{A_i^2}(u_i)-\mu_{A_i^1}(u_i)\mu_{A_i^2}(u_i)\, :\, u_i\in \huge u_i\normalsize\right\}$$
 Hvis $\oplus$ kaldes _triangular co-norm_ og bruges til at beskrive union, kan vi mere generelt skrive
 $$x\oplus y=\max\{x,y\}\vee x\oplus y=x+y-xy$$
+En visuel beskrivelse af en union mellem to membership functions kan ses her
+![[Pasted image 20261209105228.png]]
 
+**Fuzzy Cartesian Product**
+De ovenstående intersection og union har været brugt, når fuzzy sættene har samme universe of discourse. Fuzzy Cartesian Product bruges når der er tale om _flere universe of discourse_. Hvis $A_1^j,A_2^k,...,A_n^l$ er fuzzy sets defineret på universe*s* of discourse hhv $\huge u_1, u_2, ..., u_n$, er deres _cartersian product_ et fuzzy set (nogle gange kaldet _fuzzy r)
 
 
 ---
