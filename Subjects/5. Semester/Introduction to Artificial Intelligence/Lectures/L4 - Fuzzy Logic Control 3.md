@@ -63,7 +63,13 @@ Hvis vi har flere inputs og/eller outputs, kan vi have en _multi-input multi-out
 		- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_1$ $\tilde B_1^r$
 		- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_2$ $\tilde  B_2^s$
 
-Vi antager at der er et totalt antal $R$ regler i regelbasen, nummeret som $1,2,...,R$ og vi antager at reglerne i regelbasen er _distinct_ (det vil sige at der ikke er to regler med præcis de samme a)
+Vi antager at der er et totalt antal $R$ regler i regelbasen, nummeret som $1,2,...,R$ og vi antager at reglerne i regelbasen er _distinct_ (det vil sige at der ikke er to regler med præcis de samme antecedents og consequents).
+Det behøver dog ikke altid at være sagen. Vi kan for nemhedens skyld bruge _tuples_
+$$(j,k,...,l;p,q)_i$$
+til at skrive den $i^{th}$ **MISO** regel.
+Så kan vi altså bruge tuplen til at skrive en MISO regel op ved at indskrive eller undlade alle de termer accosieret med alle de inputs der skal bruges til netop den regel. (Se hvordan bogstaverne bruges ved at kigge på opsætningen af MISO regler oppe over)
+
+Til sidst kan vi sige at hvis _hver eneste _
 
 
 ---
