@@ -75,7 +75,14 @@ regler i regelbasen.
 - Hvis vi for eksempel har $n=2$ inputs og $N_i=11$ membership functions i hvert universe og discourse, så er der $11\cdot 11=121$ mulige regler.
 
 Lad $\huge u_i$ være en universe of discourse og $\tilde A_i^j \in \tilde A_i$ beskrive en specific linguistic value for den linguistiske variable $\tilde u_i$
-Funktionen $\mu(u_i)$ associeret med $
+Funktionen $\mu(u_i)$ associeret med $\tilde A_i^j$ som mapper $\huge u_i$ til intervallet $[0,1]$ hedder en **membership function**.
+- En membership function beskrvier _sikkerheden_ på at et element af $\huge u_i$ skrevet $u_i$ med en linguistic beskrivelse $\tilde u_i$ må siges at vlre linguistisk klassificeret som $\tilde A_i^j$.
+- Membership functions er subjektivt beskrevet ad hoc (_heuristisk_) via erfaring eller intuition.
+
+Her ses en samling af membership functions, hvor hver kurve er en membership function. Vi ser at membership functions kan have mange former
+![[Pasted image 20261209101508.png]]
+
+
 
 
 ---
