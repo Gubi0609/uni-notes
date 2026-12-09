@@ -116,7 +116,13 @@ En visuel beskrivelse af en union mellem to membership functions kan ses her
 ![[Pasted image 20261209105228.png]]
 
 **Fuzzy Cartesian Product**
-De ovenstående intersection og union har været brugt, når fuzzy sættene har samme universe of discourse. Fuzzy Cartesian Product bruges når der er tale om _flere universe of discourse_. Hvis $A_1^j,A_2^k,...,A_n^l$ er fuzzy sets defineret på universe*s* of discourse hhv $\huge u_1, u_2, ..., u_n$, er deres _cartersian product_ et fuzzy set (nogle gange kaldet _fuzzy r)
+De ovenstående intersection og union har været brugt, når fuzzy sættene har samme universe of discourse. Fuzzy Cartesian Product bruges når der er tale om _flere universe of discourse_. Hvis $A_1^j,A_2^k,...,A_n^l$ er fuzzy sets defineret på universe*s* of discourse hhv $\huge u_1, u_2, ..., u_n$, er deres _cartersian product_ et fuzzy set (nogle gange kaldet _fuzzy relation_) givet af $A_1^j\times A_2^k\times ... \times A_n^l$ med membership function defineret som
+$$\mu_{A_1^j\times A_2^k\times ... \times A_n^l}(u_1, u_2, ..., u_n))\mu_{A_1^j}(u_1)*\mu_{A_2^k}(u_2)*...*\mu_{A_n^l}(u_n)$$
+Læg mærke til at vi bruger $*$ fra ovenstående intersection beskrivelse.
+
+**Fuzzy Quantification of Rule: Fuzzy Implications**
+Forestil at vi har fået Hvis-Så regel i MISO form, vi kan så definere fuzzy sets som følgende
+$$\begin{array}{}A_1^j=\left\{(u_1,\mu_{A_1^j}(u_1))\,:\, u_1\in \huge\right\} \end{array}$$
 
 
 ---
