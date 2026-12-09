@@ -39,7 +39,16 @@ Man kan sige at _bredden på universe of discourse_ er $|\beta - \alpha|$.
 Vi beskriver _linguistic variables_ med en tilde henover. Så en linguistic variable for sættet $\huge u_i$ kunne være
 $$\tilde u_i$$
 Ligesom at vi har linguistic variables, må vi også have _linguistic values_ for faktisk at beskrive variablene.
-Vi lader $\tilde A_i^j$ være den $j^{th}$ linguistic value af en lignuistic variabel $\tilde u_i$ defineret over universe of discourse
+Vi lader $\tilde A_i^j$ være den $j^{th}$ linguistic value af en lignuistic variabel $\tilde u_i$ defineret over universe of discourse $\huge u_i$.
+Hvis vi antager at der er mange linguistic values defineret over $\huge u_i$, så kan $\tilde u_i$ have elementer fra sættet af linguistic values defineret af
+$$\tilde A_i=\left\{\tilde A_i^j:j=1,2,...,N_i\right\}$$
+Nogle gange kan $j$ godt have negative heltal værdier, som for eksempel i [[L3 - Fuzzy Logic Control 2|inverteret pendul]] hvor der var en hvis symmetri.
+
+Det samme kan siges om $\tilde y_i$
+$$\tilde B_i=\left\{\tilde B_i^p:p=1,2,...,M_i\right\}$$
+Linguistic values har ofte en beskrivende værdi i stedet for en crisp talværdi. Så for eksempel
+$$\tilde A_1^1=\text{"slow"}$$
+
 
 
 ---
