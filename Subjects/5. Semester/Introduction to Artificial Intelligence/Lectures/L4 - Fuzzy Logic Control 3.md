@@ -29,10 +29,17 @@ Inputs og outputs er _crisp_
 De crisp sæt $\huge u_i$ og $\huge y_i$ hedder _universes of discourse_ for hhv. $u_i$ og $y_i$.
 - Er ofte bare et sær af reele tal eller et interval eller subset af reele tal.
 
+![[Pasted image 20261209094027.png]]
+
 Noglegange refereres der til et _effective universe of discourse_ $[\alpha,\beta]$
 $\alpha$ og $\beta$ er steder hvor de yderste membership functions dør ud for input universes of discourse. For output universes of discourse er det grænserne for hvor output vil bevæge sig hen.
 
+Man kan sige at _bredden på universe of discourse_ er $|\beta - \alpha|$.
 
+Vi beskriver _linguistic variables_ med en tilde henover. Så en linguistic variable for sættet $\huge u_i$ kunne være
+$$\tilde u_i$$
+Ligesom at vi har linguistic variables, må vi også have _linguistic values_ for faktisk at beskrive variablene.
+Vi lader $\tilde A_i^j$ være den $j^{th}$ linguistic value af en lignuistic variabel $\tilde u_i$ defineret over universe of discourse
 
 
 ---
