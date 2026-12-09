@@ -122,7 +122,11 @@ Læg mærke til at vi bruger $*$ fra ovenstående intersection beskrivelse.
 
 **Fuzzy Quantification of Rule: Fuzzy Implications**
 Forestil at vi har fået Hvis-Så regel i MISO form, vi kan så definere fuzzy sets som følgende
-$$\begin{array}{}A_1^j=\left\{(u_1,\mu_{A_1^j}(u_1))\,:\, u_1\in \huge\right\} \end{array}$$
+$$\begin{array}{}A_1^j=\left\{(u_1,\mu_{A_1^j}(u_1))\,:\, u_1\in \huge u_1\normalsize\right\} \\ A_2^k=\left\{(u_2,\mu_{A_2^k}(u_2))\,:\, u_2\in \huge u_2\normalsize\right\} \\ ... \\ A_n^l=\left\{(u_n,\mu_{A_n^l}(u_n))\,:\, u_n\in \huge u_n\normalsize\right\}  \\ B_q^p=\left\{(y_q,\mu_{B_q^p}(y_q))\,:\, y_q\in \huge y_q\normalsize\right\}\end{array}$$
+Disse fuzzy sets kvantificerer termerne i antecedent og consequent af den givne Hvis-Så regel for at lave en _fuzzy implication_ (hvilket er en _fuzzy relation_).
+- **Hvis** $A_1^j$ **og** $A_2^k$ **og** ... **og** $A_n^l$ **så** $B_q^p$
+
+Så beskriver fuzzy sættet $A_1^j$ altså den linguisticiske statement "$\tilde u_1$ er $\tilde A_1^j$" og så videre
 
 
 ---
