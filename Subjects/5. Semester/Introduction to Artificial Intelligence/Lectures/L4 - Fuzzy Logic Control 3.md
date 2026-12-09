@@ -85,7 +85,10 @@ Her ses en samling af membership functions, hvor hver kurve er en membership fun
 Givet en linguistic variabel $\tilde u_i$ med en linguistic value $\tilde A_i^j$ defineret på universe of discourse $\huge u_i$, og med en membership function $\mu_{A_i^j}(u_i)$ (membership function associeret med fuzzy set $A_i^j$) som mapper $\huge u_i$ til $[0,1]$, så kan et **fuzzy set** beskrevet med $A_i^j$ defineres som
 $$A_i^j=\left\{(u_i,\mu_{A_i^j}(u_i))\,:\, u_i\in\huge u_i\normalsize\right\}$$
 Læg mærke til at _fuzzy sættet_ bare er et _crisp set_ af parringer af elementer af universe of discourse sammensat med deres associeret _membership values_.
-- For eksempel hvis vi har en linguistic variabel $\tilde u_1=\text{"temperatur"}$ og en linguisti value $\tilde A_1^1=\text{"hot"}$, så er $A_1^1$ et _fuzzy set_ hvis membership function beskriver sikkerheden på at ennumerisk værdi af temperaturen $u_1\in \huge u_1$
+- For eksempel hvis vi har en linguistic variabel $\tilde u_1=\text{"temperatur"}$ og en linguisti value $\tilde A_1^1=\text{"hot"}$, så er $A_1^1$ et _fuzzy set_ hvis membership function beskriver sikkerheden på at en numerisk værdi af temperaturen $u_1\in \huge u_1$ har egenskaberne karakteriseret af $\tilde A_1^1$.
+
+**Fuzzy Subset**
+Givet fuzzy sættene $A_i^1$ og $A_i^2$ associeret med et universe of discourse $\huge u_i$ ($N_i=2$) med membership function skrevet $\mu_{A_i^1}(u_i)$ og $\mu_{}
 
 
 
