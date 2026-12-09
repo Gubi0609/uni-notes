@@ -82,7 +82,8 @@ Funktionen $\mu(u_i)$ associeret med $\tilde A_i^j$ som mapper $\huge u_i$ til i
 Her ses en samling af membership functions, hvor hver kurve er en membership function. Vi ser at membership functions kan have mange former
 ![[Pasted image 20261209101508.png]]
 
-
+Givet en linguistic variabel $\tilde u_i$ med en linguistic value $\tilde A_i^j$ defineret på universe of discourse $\huge u_i$, og med en membership function $\mu_{A_i^j}(u_i)$ (membership function associeret med fuzzy set $A_i^j$) som mapper $\huge u_i$ til $[0,1]$, så kan et **fuzzy set** beskrevet med $A_i^j$ defineres som
+$$A_i^j=\left\{(u_i,\mu_{A_i^j}(u_i))\colon \right\}$$
 
 
 ---
