@@ -56,7 +56,14 @@ Hvis vi har flere inputs og/eller outputs, kan vi have en _multi-input multi-out
 - **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_q$ $\tilde B_q^p$
 
 **MIMO** reglerne skrives næsten ligesådan, med den tilføjelse at consequents også kan fortsætte i **og**.
+- **MIMO** regler kan omskrives til et sæt af **MISO** regler
+	- For eksempel:
+	- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_1$ $\tilde B_1^r$ **og** $\tilde y_2$ er $\tilde  B_2^s$
+	- Omskrives:
+		- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_1$ $\tilde B_1^r$
+		- **hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** er $\tilde y_2$ $\tilde  B_2^s$
 
+Vi antager at der er et totalt antal $R$ regler i regelbasen, nummeret som $1,2,...,R$ og vi antager at reglerne i regelbasen er _distinct_ (det vil sige at der ikke er to regler med præcis de samme a)
 
 
 ---
