@@ -199,6 +199,9 @@ hvor
 $$\xi^T=[\xi_1,...,\xi_R]=\left[\frac 1 {\sum_{i=1}^R \mu_i}\right][\mu_1,...,\mu_R]$$
 
 
+## Tuning
+For for eksempel det inverterede pendul kan vi tune vores fuzzy controller lidt ligesom en PID controller ved at indføre et proportional-, differential-, og integral led. Vi kan ved at skrue på disse led opnå en hurtigere virkning på systemet.
+
 
 
 
