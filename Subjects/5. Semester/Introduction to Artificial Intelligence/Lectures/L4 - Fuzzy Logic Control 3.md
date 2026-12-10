@@ -171,7 +171,13 @@ Takagi-Sugeno fuzzy systemet udfører egentlig bare _nonlinear interpolation bet
 > - **Hvis** $\tilde u_1$ er $\tilde A_1^1$ **så** $b_1=2+u_1$
 > - **Hvis** $\tilde u_1$ er $\tilde A_1^2$ **så** $b_2=1+u_1$
 >
->Universe of discourse
+>Universe of discourse for $u_1$ er givet af nedenstående figur hvor $\mu_!$ repræsenterer $\tilde A_1^1$ og $\mu_2$ repræsenterer $\tilde A_1^2$ 
+>![[Pasted image 20261210094339.png]]
+>
+>Vi har så
+>$$y=\frac {b_1\mu_1 + b_2\mu_2}{\mu_1 + \mu_2}=b_1\mu_1+b_2\mu_2$$
+>Vi kan se på figuren at for $u_1>1$, $\mu_1=0$ så $y=1+u_1$ er en linje.
+>Hvis $u_1<-1$ så er $\mu_2=0$
 
 
 
