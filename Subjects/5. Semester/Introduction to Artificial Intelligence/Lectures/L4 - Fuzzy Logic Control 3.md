@@ -160,6 +160,14 @@ Hvor $\mu_i$ er de regler, der er i brug. Det antages at $\forall \sum_{i=1}^R \
 Hvis man har
 $$b_i=g_i(\cdot)=a_{i,0}+a_{i,1}u_1+...+a_{i,n}u_n$$
 hvor $a_{i,j}$ er reele tal, så har man et _Takagi-Sugeno_ fuzzy system.
+- Hvis $a_{i,0}=0$ har man _linear mapping_
+- Hvis $a_{i,0}\neq 0$ har man _affine mapping_
+	- Vi referer dog bare til linear mapping for begge tilfælde
+
+Takagi-Sugeno fuzzy systemet udfører egentlig bare _nonlinear interpolation between linear mappings_.
+
+> [!example]
+
 
 
 
