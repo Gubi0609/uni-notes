@@ -210,12 +210,19 @@ Og disse membership functions
 
 Kan vi skrue på $g_1$ for at observere følgende
 - $g_1=1$ ingen effekt
+	- Heller ingen effekt på linguistic values
 - $g_1<1$ membership functions bliver ligeligt _spredt ud_ med en faktor $1/g_1$
+	- Ændrer betydningen af linguistic values således af for eksempel "poslarge" nu er karakteriseret af en membership function der repræsenterer _større_ værdier.
 - $g_1>1$ membership functions bliver ligeligt _trukket sammen_
+	- Ændrer betydningen af linguistic values således at for eksempel "poslarge" nu er karakteriseret af en membership function der repræsenterer _mindre_ værdier
 
 Det samme gør sig gældene for $g_0$ og membership functions der er afhængig af den. (Læg mærke til at ovenstående membership functions er afhængig af $d/dt\, e(t)$, som $g_1$ også påvirker)
 
+Vi kan se at for _input scaling gains_ er sammenhængen med membership functions _omvendt_ idet at desto større $g_1$ bliver, desto mindre værdier repræsenterer membership functions. **Det omvendte er gældende for output scaling gains**
 
+- $h=1$ ingen effekt
+- $h<1$ membership functions bliver _trukket sammen_
+	- Lingui
 
 
 
