@@ -6,7 +6,7 @@
 
 >[!TODO] HOMEWORK
 >- [x] Sections 2.3.1 - 2.3.2 in [[Passino - FLC.pdf|Fuzzy Control]]
->- [ ] Sections 2.3.7 - 2.4 in [[Passino - FLC.pdf|Fuzzy Control]]
+>- [x] Sections 2.3.7 - 2.4 in [[Passino - FLC.pdf|Fuzzy Control]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
