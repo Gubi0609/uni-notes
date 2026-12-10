@@ -142,6 +142,12 @@ Vi bruger _singleton fuzzification_ og den i'ende MISO regel har følgende form
 	- "$\cdot$" repræsenterer bare det argument som $g_i$ skal have
 	- $b_i$ er _ikke output membership function centers_
 
+Vi ser at antecedent er det samme som for de tidligere MISO regler.
+Consequent er tilgengæld anderledes. I stedet for at bruge linguistisk termonilogi med en membership function, gør vi her brug af en _function_ ($b_i=g_i(\cdot)$). Det er også herfra at **funktionelt fuzzy system** kommer.
+- Vi bruger _ikke_ en membership function som før
+- Input til $g_i$ er ofte $u_i,\, i=1,2,...,n$, men man kan også bruge andre variable
+
+$g_i$ kan have flere former. Her er t
 
 
 
