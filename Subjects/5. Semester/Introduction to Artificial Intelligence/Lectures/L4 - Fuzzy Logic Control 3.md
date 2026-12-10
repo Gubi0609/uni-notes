@@ -231,8 +231,12 @@ Når man _tuner scaling gains_ hedder det at man **scaler et fuzzy system**
 Hvis _alle_ universes of discourse for all inputs og outputs ligger i intervallet $[-1,+1]$, så siges det at fuzzy controlleren er _normaliseret_.
 - Dette kan opnås ved at skrue på scaling gains.
 
+### Tuning membership functions
+Nogle gange kan vi ikke opnå den performance vi gerne vil, ved blot at skrue på scaling gains.
+- Her skal vi overveje om vi skal _justere på membership functions_ eller _tilføje ekstra regler_
 
-
+Vi kan tune på output membership functions.
+Hvis vi antager at vores output membership functions er symmetriske og kun er lig med 1 i ét punkt, så skriver vi centrum
 
 
 
