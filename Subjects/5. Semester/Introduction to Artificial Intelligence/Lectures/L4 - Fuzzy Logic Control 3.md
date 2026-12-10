@@ -261,7 +261,13 @@ Den viser output $u$ for et inverteret pendul, når $e$ og $d/dt\, e$ ændrer si
 
 Ved at skrue på ens gains (e.g. $g_0$,  $g_1$, og $h$) kan man ændre hældningen af ens control surface
 
-De bølger og ripler vi kan se i control surface er _skabt af membership functions og _
+De bølger og ripler vi kan se i control surface er _skabt af membership functions og regler_ via **interpolation**
+
+Hvis vi ændrer fordelingen af membership funcitons ved brug af ovenstående metode, kan vi ændre formen af vores control sruface, som set herunder
+![[Pasted image 20261210145236.png]]
+(Det kan godt være ret svært at se forskel på denne figur og den ovenover, men hvis du kigger omkring $0.5\leq e \leq 1$ og $d/dt\, e = -10$ kan du se, at hældningen ikke er lige så stejl)
+
+
 
 
 ---
