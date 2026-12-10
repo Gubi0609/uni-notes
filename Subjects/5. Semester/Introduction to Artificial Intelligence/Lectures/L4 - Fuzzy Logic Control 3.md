@@ -249,7 +249,19 @@ Den ikke lineare metode vil have membership functions tættere på origo, som bl
 	- For et inverteret pendul, betyder det at desto tættere vi er på at være balanceret, desto mindre er vores "gain"
 - Det kan bruges til hurtigere (og bedre) at returnere et inverteret pendul til opadstående hvis man f.x banker til vognen den balancerer på
 
+### Control surface of fuzzy controller
+Man kan via. tuning opnå bedre kontrol over systemet.
 
+For at danne sig et overblik over hvad ens output fra systemet vil være ved forskellige inputs, kan man lave en _control surface_ af fuzzy controlleren. Den viser egentlig bare hvad output vil være ved forskellige inputs.
+
+Tag eksemplet herunder
+![[Pasted image 20261210144733.png]]
+
+Den viser output $u$ for et inverteret pendul, når $e$ og $d/dt\, e$ ændrer sig.
+
+Ved at skrue på ens gains (e.g. $g_0$,  $g_1$, og $h$) kan man ændre hældningen af ens control surface
+
+De bølger og ripler vi kan se i control surface er _skabt af membership functions og _
 
 
 ---
