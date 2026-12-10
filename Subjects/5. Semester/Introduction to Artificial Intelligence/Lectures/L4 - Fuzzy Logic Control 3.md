@@ -147,7 +147,15 @@ Consequent er tilgengæld anderledes. I stedet for at bruge linguistisk termonil
 - Vi bruger _ikke_ en membership function som før
 - Input til $g_i$ er ofte $u_i,\, i=1,2,...,n$, men man kan også bruge andre variable
 
-$g_i$ kan have flere former. Her er t
+$g_i$ kan have flere former. Her er to eksempler
+- $b_i=g_i(\cdot)=a_{i,0}+a_{i,1}(u_1)^2+...+a_{i,n}(u_n)^2$
+- $b_i=g_i(\cdot)=\exp[a_{i,1}\sin(u_1)+...+a_{i,n}\sin(u_n)]$
+
+Vi kan bruge en passende operation til at repræsentere atencedent (for eksempel minimum eller produkt).
+
+Defuzzification opnås ved
+$$y=\frac {\sum_{i=1}^R b_i \mu_i}{\sum_{i=1}^R \mu_i}$$
+Hvor $\mu_i$ er de regler, der er i 
 
 
 
