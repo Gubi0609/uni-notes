@@ -5,7 +5,8 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Sections 2.3.1 - 2.3.2 and 2.3.7 - 2.4 in [[Passino - FLC.pdf|Fuzzy Control]]
+>- [x] Sections 2.3.1 - 2.3.2 in [[Passino - FLC.pdf|Fuzzy Control]]
+>- [ ] Sections 2.3.7 - 2.4 in [[Passino - FLC.pdf|Fuzzy Control]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -126,7 +127,15 @@ $$\begin{array}{}A_1^j=\left\{(u_1,\mu_{A_1^j}(u_1))\,:\, u_1\in \huge u_1\norma
 Disse fuzzy sets kvantificerer termerne i antecedent og consequent af den givne Hvis-Så regel for at lave en _fuzzy implication_ (hvilket er en _fuzzy relation_).
 - **Hvis** $A_1^j$ **og** $A_2^k$ **og** ... **og** $A_n^l$ **så** $B_q^p$
 
-Så beskriver fuzzy sættet $A_1^j$ altså den linguisticiske statement "$\tilde u_1$ er $\tilde A_1^j$" og så videre
+Så beskriver fuzzy sættet $A_1^j$ altså den linguisticiske statement "$\tilde u_1$ er $\tilde A_1^j$" og så videre for de andre fuzzy sets.
+
+
+Der er to generelle egenskaber af fuzzy logic regelbaser som nogle gange studeres
+- **Completeness**: Er der en konklusion for hver _mulig_ input til fuzzy controlleren?
+- **Consistency**: Om konklusionerne som én regel tager er i konflikt med andre reglers konklusioner.
+
+## Takagi-Sugeno Fuzzy Systems
+Tidligere defineret fuzzy system var __
 
 
 ---
