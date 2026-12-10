@@ -187,7 +187,12 @@ Takagi-Sugeno fuzzy systemet udfører egentlig bare _nonlinear interpolation bet
 
 
 En mapping der har vist sig særlig brugbar, er at have et _linear dynamic system_ som output funktion så den i'ende regel har formen
-- **Hvis** £
+- **Hvis** $\tilde z_1$ er $\tilde A_1^j$ **og** $\tilde z_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde z_p$ er $\tilde A_p^ll$ **så** er $\dot x^i(t)=A_ix(t)+B_iu(t)$
+
+hvor $x(t)=[x_1(t),x_2(t),...,x_n(t)]^T$ er den $n$-dimensionelle state ($n$ er ikke nødvendigvis antallet af inputs i dette tilfælde), og $u(t)=[u_1(t),u_2(T),...,u_m(t)]^T$ er den $m$-dimensionelle model input. $A_i$ og $B_i$ $i=1,2,...,R$ er _state_ og _input matricer_ af passende dimensioner. $z(t)=[z_1(t), z_2(t),..., z_p(t)]^T$ er $p$-dimensionelle input til fuzzy systemet.
+Dette fuzzy system kan ses som en _nonlinear interpolator mellem $R$ lineare systemer_.
+Outputtet er så
+$$\dot x(t)=\frac {\sum_{i=1}}
 
 
 
