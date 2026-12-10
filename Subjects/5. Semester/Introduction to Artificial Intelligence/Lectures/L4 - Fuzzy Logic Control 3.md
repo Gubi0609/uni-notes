@@ -222,7 +222,16 @@ Vi kan se at for _input scaling gains_ er sammenhængen med membership functions
 
 - $h=1$ ingen effekt
 - $h<1$ membership functions bliver _trukket sammen_
-	- Lingui
+	- Linguistics repræsenterer så _mindre_ værdier
+- $h>1$ membership functions bliver _spredt ud_
+	- Linguistics repræsenterer så _større_ værdier
+
+Når man _tuner scaling gains_ hedder det at man **scaler et fuzzy system**
+
+Hvis _alle_ universes of discourse for all inputs og outputs ligger i intervallet $[-1,+1]$, så siges det at fuzzy controlleren er _normaliseret_.
+- Dette kan opnås ved at skrue på scaling gains.
+
+
 
 
 
