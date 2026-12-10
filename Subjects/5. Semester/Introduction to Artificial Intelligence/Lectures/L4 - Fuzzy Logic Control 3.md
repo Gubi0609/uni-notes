@@ -192,7 +192,11 @@ En mapping der har vist sig særlig brugbar, er at have et _linear dynamic syste
 hvor $x(t)=[x_1(t),x_2(t),...,x_n(t)]^T$ er den $n$-dimensionelle state ($n$ er ikke nødvendigvis antallet af inputs i dette tilfælde), og $u(t)=[u_1(t),u_2(T),...,u_m(t)]^T$ er den $m$-dimensionelle model input. $A_i$ og $B_i$ $i=1,2,...,R$ er _state_ og _input matricer_ af passende dimensioner. $z(t)=[z_1(t), z_2(t),..., z_p(t)]^T$ er $p$-dimensionelle input til fuzzy systemet.
 Dette fuzzy system kan ses som en _nonlinear interpolator mellem $R$ lineare systemer_.
 Outputtet er så
-$$\dot x(t)=\frac {\sum_{i=1}}
+$$\dot x(t)=\frac {\sum_{i=1}^R(A_ix(t)+B_iu(t))\mu_i(z(t)))} {\sum_{i=1}^R \mu_i(z(t))}$$
+eller
+$$\dot x(t)=\left(\sum_{i=1}^R A_i\xi(z(t))\right)x(t)+\left(\sum_{i=1}^R B_i\xi(z(t))\right)u(t)$$
+hvor
+$$\xi^T=[\xi_1,...,\xi_R]=\left[\frac 1 {\sum_{i=1}^R \mu_i}\right][\mu_1,...,\mu_R]$$
 
 
 
