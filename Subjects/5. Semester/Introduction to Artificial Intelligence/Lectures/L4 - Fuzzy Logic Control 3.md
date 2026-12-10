@@ -238,7 +238,7 @@ Nogle gange kan vi ikke opnå den performance vi gerne vil, ved blot at skrue p�
 Vi kan tune på output membership functions.
 Hvis vi antager at vores output membership functions er symmetriske og kun er lig med 1 i ét punkt, så skriver vi centrum
 $$c^i$$
-for den i'ende membership functions (ikke i sammenhæng med regler, men linguistic-numeric values).
+for den i'ende membership functions (ikke i sammenhæng med regler, men linguistic-numeric values (se [[L3 - Fuzzy Logic Control 2#Sproglig forklaring]])).
 Vi kan så scalere på centrum af disse ved for eksempel
 $$c^i=10i$$
 eller
@@ -247,7 +247,7 @@ hvis vi ønsker en ikke linear skalering. ($sign(i)$ returnerer fortegnet af tal
 Den ikke lineare metode vil have membership functions tættere på origo, som bliver mere tæt fordelt, mens det er mere spredt længere væk fra origo.
 - På den måde er "gain" fra fuzzy controlleren mindre når signalet er lille, og større når det gror større.
 	- For et inverteret pendul, betyder det at desto tættere vi er på at være balanceret, desto mindre er vores "gain"
-
+- Det kan bruges til hurtigere (og bedre) at returnere et inverteret pendul til opadstående hvis man f.x banker til vognen den balancerer på
 
 
 
