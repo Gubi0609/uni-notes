@@ -155,7 +155,13 @@ Vi kan bruge en passende operation til at repræsentere atencedent (for eksempel
 
 Defuzzification opnås ved
 $$y=\frac {\sum_{i=1}^R b_i \mu_i}{\sum_{i=1}^R \mu_i}$$
-Hvor $\mu_i$ er de regler, der er i 
+Hvor $\mu_i$ er de regler, der er i brug. Det antages at $\forall \sum_{i=1}^R \mu_i\neq 0$.
+
+Hvis man har
+$$b_i=g_i(\cdot)=a_{i,0}+a_{i,1}u_1+...+a_{i,n}u_n$$
+hvor $a_{i,j}$ er reele tal, så har man et _Takagi-Sugeno_ fuzzy system.
+
+
 
 
 
