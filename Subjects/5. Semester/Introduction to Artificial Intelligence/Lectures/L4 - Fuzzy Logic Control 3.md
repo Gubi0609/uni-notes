@@ -202,6 +202,19 @@ $$\xi^T=[\xi_1,...,\xi_R]=\left[\frac 1 {\sum_{i=1}^R \mu_i}\right][\mu_1,...,\m
 ## Tuning
 For for eksempel det inverterede pendul kan vi tune vores fuzzy controller lidt ligesom en PID controller ved at indføre et proportional-, differential-, og integral led. Vi kan ved at skrue på disse led opnå en hurtigere virkning på systemet.
 
+For denne controller
+![[Pasted image 20261210103453.png]]
+
+Og disse membership functions
+![[Pasted image 20261210103507.png]]
+
+Kan vi skrue på $g_1$ for at observere følgende
+- $g_1=1$ ingen effekt
+- $g_1<1$ membership functions bliver ligeligt _spredt ud_ med en faktor $1/g_1$
+- $g_1>1$ membership functions bliver ligeligt _trukket sammen_
+
+Det samme gør sig gældene for $g_0$ og membership functions der er afhængig af den. (Læg mærke til at ovenstående membership functions er afhængig af $d/dt\, e(t)$, som $g_1$ også påvirker)
+
 
 
 
