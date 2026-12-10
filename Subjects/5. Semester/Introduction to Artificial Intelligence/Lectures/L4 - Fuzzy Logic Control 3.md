@@ -179,7 +179,16 @@ Takagi-Sugeno fuzzy systemet udfører egentlig bare _nonlinear interpolation bet
 >Vi kan se på figuren at for $u_1>1$, $\mu_1=0$ så $y=1+u_1$ er en linje.
 >Hvis $u_1<-1$ så er $\mu_2=0$, så $y=2+u_1$ hvilket er en anden linje.
 >
->I mellem $-1\leq u_1 \leq 1$ er outputtet $y$ en _interpolation_ mellem to linjer 
+>I mellem $-1\leq u_1 \leq 1$ er outputtet $y$ en _interpolation_ mellem to linjer
+>
+>Det er sjovt at lægge mærke til, at hvis man vælger
+>$$g_i=a_{i,0}$$
+>Så er Takagi-Sugeno fuzzy systemet _det samme som et standard fuzzy system_. Det er med denne tanke, at Takagi-Sugeno fuzzy systemet nogle gange referres til som _general fuzzy system_.
+
+
+En mapping der har vist sig særlig brugbar, er at have et _linear dynamic system_ som output funktion så den i'ende regel har formen
+- **Hvis** £
+
 
 
 
