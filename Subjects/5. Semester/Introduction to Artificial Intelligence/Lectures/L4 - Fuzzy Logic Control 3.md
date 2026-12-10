@@ -135,7 +135,14 @@ Der er to generelle egenskaber af fuzzy logic regelbaser som nogle gange studere
 - **Consistency**: Om konklusionerne som én regel tager er i konflikt med andre reglers konklusioner.
 
 ## Takagi-Sugeno Fuzzy Systems
-Tidligere defineret fuzzy system var __
+Tidligere defineret fuzzy system var _standard fuzzy system_. Vi kigger nu på _funktionel fuzzy system_ hvoraf takagi-sugeno er en af dem.
+
+Vi bruger _singleton fuzzification_ og den i'ende MISO regel har følgende form
+- **Hvis** $\tilde u_1$ er $\tilde A_1^j$ **og** $\tilde u_2$ er $\tilde A_2^k$ **og** ... **og** $\tilde u_n$ er $\tilde A_n^l$ **så** $b_i=g_i(\cdot)$.
+	- "$\cdot$" repræsenterer bare det argument som $g_i$ skal have
+	- $b_i$ er _ikke output membership function centers_
+
+
 
 
 ---
