@@ -167,6 +167,11 @@ hvor $a_{i,j}$ er reele tal, så har man et _Takagi-Sugeno_ fuzzy system.
 Takagi-Sugeno fuzzy systemet udfører egentlig bare _nonlinear interpolation between linear mappings_.
 
 > [!example]
+> Vi antager at $n=1$ og $R=2$. Vi har reglerne
+> - **Hvis** $\tilde u_1$ er $\tilde A_1^1$ **så** $b_1=2+u_1$
+> - **Hvis** $\tilde u_1$ er $\tilde A_1^2$ **så** $b_2=1+u_1$
+>
+>Universe of discourse
 
 
 
