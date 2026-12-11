@@ -87,6 +87,7 @@ Den mest betydningsfulde _forskel_ mellem reinforcement learning og andre typer 
 _nonassociative_ betyder at den bedste handling ikke er afhængig af situationen.
 - _associative_ er det omvendte...
 
+## k-armed bandits
 Et _k-armed bandit_ problem er et hvor man har $k$ antal arme man kan trække i, som returnerer en reward baseret på en sandsynlighedsfunktion. Det er så agentens opgave at finde den bedste arm. _Altså den arm med højest value_.
 Dette kan opstilles som følgende ligning
 $$q_*(a)\overset \cdot =\mathbb E[R_t|A_t=a]$$
@@ -98,6 +99,12 @@ Hvis man opretholder estimater for hvert tidsskridt og for hver arm, er der et e
 - Vælger man dettte siges det at man **exploiter** udfra nuværende viden.
 - Hvis man vælger en _nongreedy_ action kaldes det **exploring**, fordi man udforsker om en anden arm måske kunne ende med at have et bedre estimat end den nuværende bedste.
 
+Man skal altså både exploite og explore, for at _optimere ens reward over tid_. Det kræver derfor en form for balance, at vælge hvornår man burde det ene og det andet.
+
+### Action-value Methods
+En metode til at estimere _values af actions_ og til at _bruge estimaterne_ til at tage action selections decisions.
+
+Den sande værdi af en action er _mean reward_ 
 
 
 
