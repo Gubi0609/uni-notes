@@ -32,6 +32,11 @@ Reinforcement learnign er anderledes fra supervised learning, i det supervised l
 - Reinforcement learning lærer agenten selv hvad der er rigtigt og forkert
 - I nogle situationer er det svært at have eksempler på korrekte svar i alle situationer. Her er reinforcement learning godt, da agenten selv lærer ved at udforske miljøet
 
+Et af problemerne der kan opstå ved reinforcement learning er _balancen mellem exploitation og exploration_.
+- En agent vil gerne maximere sin reward. For at gøre dette, skal den _tage de bedste valg_ (**Exploitation**)
+- For at vide hvad de bedste valg er, skal agenten udforske andre muligheder for actions (**Exploration**)
+- Der må altså være en balance, hvor man samtidig undersøger om der er bedre valg, samt udnytter de valg man i forvejen ved er gode.
+
 
 
 
