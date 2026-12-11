@@ -154,7 +154,10 @@ Dette kaldes **weighted average**.
 
 Nogle gange er det godt at _variere i step-size_ som vi forksempel så før med [[#Incremental Implementation]], hvor $\alpha_n(a)=1/n$.  I det forrige tilfælde ville værdien $Q_{n+1}$ jo konvergere mod den sande værdi.
 - Konvergering er dog ikke altid garanteren for alle valg af sekvensen $\{\alpha_n(a)\}$.
-- Vi kan _garantere konvergering_ med sandsynlighed 
+- Vi kan _garantere konvergering_ med sandsynlighed på 1 ved brug af følgende to regler
+$$\sum_{n=1}^\infty \alpha_n(a)=\infty \quad \text{ and }\quad \sum_{n=1}^\infty \alpha_n^2(a)<\infty$$
+Den første regel garanterer at _skridtene er store nok_ til med tiden at overkomme start betingelser eller tilfældighed.
+Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garantere konvergering.
 
 
 
