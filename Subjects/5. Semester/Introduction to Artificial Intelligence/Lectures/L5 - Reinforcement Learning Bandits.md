@@ -70,6 +70,9 @@ En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tid
 - Dette kaldes **evolutionary methods**
 - Hvis det er "nemt" at finde gode policies, så bliver evolutionary methods bedre.
 - Evolutionary methods har _fordel_ i miljøer hvor agenten _ikke_ kan sanse _complete state_ af miljøet
+- _Lærer ikke_ mens de interagerer med miljøet, så bogen fokuserer ikke rigtig på dem.
+
+
 
 
 
