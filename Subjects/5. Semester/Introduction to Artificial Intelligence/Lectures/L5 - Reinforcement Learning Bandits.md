@@ -149,7 +149,7 @@ Ovenstående metoder er godt hvis vi har _stationary bandit problems_, hvilket v
 Når man har nonstationary problemer, giver det mere mening at give _større vægt til nyere rewards en ældre_.
 - Den mest populære metode til dette er at bruge en _konstant step-size parameter_ $\alpha$.
 $$Q_{n+1}=Q_n+\alpha[R_n-Q_n]$$
-hvor $\alpha \in [0,1]$ er _konstant_.[[RLbook2020.pdf#page=54|se bogen]] for forklaring på hvordan dette fører til vægtet new rewards.
+hvor $\alpha \in [0,1]$ er _konstant_. [[RLbook2020.pdf#page=54|se bogen]] for forklaring på hvordan dette fører til vægtet new rewards.
 Dette kaldes **weighted average**.
 
 Nogle gange er det godt at _variere i step-size_ som vi forksempel så før med [[#Incremental Implementation]], hvor $\alpha_n(a)=1/n$.  I det forrige tilfælde ville værdien $Q_{n+1}$ jo konvergere mod den sande værdi.
