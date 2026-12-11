@@ -139,7 +139,20 @@ $$NewEstimate\leftarrow OldEstimate + StepSize[Target-OldEstimate]$$
 og $[Target - OldEstimate]$ kan generaliseres til at være en _error_ i estimatet.
 Det er også vigtigt lige at sige, at generelt set er _step-size_ ikke $1/n$ som ses her, men i stedet $\alpha$.
 
-Nedenfor ses pseduo kode for en bandit algor
+Nedenfor ses pseduo kode for en bandit algoritme der tager $\varepsilon$-greedy valg
+![[Pasted image 20261211152542.png]]
+
+### Tracking a Nonstationary Problem
+Ovenstående metoder er godt hvis vi har _stationary bandit problems_, hvilket vil sige at _reward probabilities ikke ændres over tid_.
+- Dette er dog ikke altid tilfældet i reinforcement learning, idet mange af problemerne er _nonstationary_.
+
+Når man har nonstationary problemer, giver det mere mening at give _større vægt til nyere rewards en ældre_.
+- Den mest populære metode til dette er at bruge en _konstant step-size parameter_ $\alpha$.
+$$Q_{n+1}=Q_n+\alpha[R_n-Q_n]$$
+hvor $\alpha \in [0,1]$ er _konstant_.[[RLbook2020.pdf#page=54|se bogen]] for forklaring på hvordan dette fører til vægtet new rewards.
+
+
+
 
 
 
