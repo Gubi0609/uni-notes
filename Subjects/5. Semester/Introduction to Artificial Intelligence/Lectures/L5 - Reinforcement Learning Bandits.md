@@ -20,6 +20,14 @@
 # Notes
 
 Reinforcement learning er en _computational_ tilgang til at lære fra ens miljø og interaktioner.
+- Vi vil gerne maximere en numerisk _reward_
+
+_Markov decision processes_ kommer fra _optimal control_ og er incompletely-known
+- Indeholder _state_, _action_, og _goal_
+
+En _learning agent_ skal kunne sanse sin _state_ til en hvis grad, og skal kunne tage _actions_ for at påvirke den state.
+- Skal også have et eller flere _goal(s)_
+
 
 
 
