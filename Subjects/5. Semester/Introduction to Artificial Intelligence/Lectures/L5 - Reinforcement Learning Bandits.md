@@ -117,6 +117,11 @@ Men dette vælger _altid greedy_ og bruger ikke tid på at udforske om et andet 
 En bedre mulighed ville være en metode der er _near-greedy_. Et eksempel på dette er $\varepsilon$-greedy (**epsilon-greedy**).
 - Man vælger så den _greedy action_ $\varepsilon$ af gangene, hvor $0\leq \varepsilon \leq 1$.
 
+Her ses en graf af hvordan forskellige epsilon værdier klarede sig på en 10-armed bandit test case
+![[Pasted image 20261211151027.png|506]]
+
+
+I ovenstående eksempel har outputtet fra hver bandit en _hvis tilfældighed_ idet outputtet er baseret på en normalfordeling. _Hvis outputtet for hver bandit var konstant_ ville man kende den bandits _sande værdi efter første gang_, og en **greedy** metode ville så måske være **bedre**.
 
 
 
