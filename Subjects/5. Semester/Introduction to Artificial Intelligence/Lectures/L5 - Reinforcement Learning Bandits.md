@@ -158,6 +158,9 @@ Nogle gange er det godt at _variere i step-size_ som vi forksempel så før med 
 $$\sum_{n=1}^\infty \alpha_n(a)=\infty \quad \text{ and }\quad \sum_{n=1}^\infty \alpha_n^2(a)<\infty$$
 Den første regel garanterer at _skridtene er store nok_ til med tiden at overkomme start betingelser eller tilfældighed.
 Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garantere konvergering.
+- For sample-average case [[#Incremental Implementation]] gælder begge regler
+- For konstant step size $\alpha$ gælder kun den første regel.
+
 
 
 
