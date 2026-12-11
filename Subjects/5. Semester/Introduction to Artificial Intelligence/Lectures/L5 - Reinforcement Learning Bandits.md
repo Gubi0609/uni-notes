@@ -19,6 +19,9 @@
 
 # Notes
 
+Reinforcement learning er en _computational_ tilgang til at lære fra ens miljø og interaktioner.
+
+
 
 ---
 #lecture 
