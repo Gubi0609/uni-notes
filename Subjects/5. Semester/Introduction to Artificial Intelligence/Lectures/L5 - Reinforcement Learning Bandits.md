@@ -66,6 +66,8 @@ Hvis ingen model bruges er det _model-free methods_.
 
 En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tidspunkt_.
 
+**Policies** som får størst _reward_ (samt _tilfældige variationer af dem_) bliver overbragt til _næste generation_ af poilcies, og processen gentages.
+
 
 
 
