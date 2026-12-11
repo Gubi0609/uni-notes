@@ -42,7 +42,17 @@ For at opnå et goal, er det ofte nødvendigt med _subgoals_.
 
 En agent lærer på baggrund af tidligere erfaring, og tager valg baseret på dette. Men det er ikke altid muligt at forudse alt hvad ens handling vil medføre (der kunne for eksempel slå et lyn ned i agenten, og bum, så er han død...). Derfor er det vigtigt at agenten stadigvæk er opmærksom på dens omgivelser og er klar til at agere på disse.
 
-Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning, der er 
+Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning, der er vigtige at have med
+- En **policy**: Definerer hvordan agenten skal opføre sig på et givent tidspunkt.
+	- Mapping fra state til action
+	- Kan være en simpel funktion, et lookup table, eller noget der kræver en del computer kraft (e.g. søgning).
+	- Er generelt set _stokastisk_ idet den giver _sandsynligheder_ for hver action
+- Et **reward signal**: Definerer mål for et reinforcement learning problem.
+	- Til hvert tidsstep sender systemet en numerisk værdi til agenten. Dette er dens _reward_
+	- Agentens eneste mål er at maximere dens reward over tid.
+	- Reward signalet definerer altså hvad der er godt og skidt at gøre
+- En **value function**
+- Valgfrit, en **model** af miljøet
 
 
 
