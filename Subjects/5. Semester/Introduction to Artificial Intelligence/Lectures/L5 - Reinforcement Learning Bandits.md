@@ -82,9 +82,10 @@ Ovenstående er et eksempel på **temporal difference** learning
 **Value functions** vurderer individuelle states. _Evolutionary methods_ vurderer helheden af alle spil med en policy, og states der aldrig nåes, bliver altså også taget med i betragtning :(
 
 Den mest betydningsfulde _forskel_ mellem reinforcement learning og andre typer at lære, er at det bruger trænings information til at _evaluere_ actions, i stedet for at man _instruerer_ ved at give korrekte actions.
+- Supervised learning er et eksempel på instructive learning
 
-
-
+_nonassociative_ betyder at den bedste handling ikke er afhængig af situationen.
+- _associative_ er det omvendte...
 
 
 
