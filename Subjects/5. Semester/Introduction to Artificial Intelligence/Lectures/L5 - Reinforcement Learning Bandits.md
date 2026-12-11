@@ -114,7 +114,11 @@ Hvis nævneren er nul, defineres $Q_t(a)$ i stedet som en default værdi, e.g. $
 Hvis man så vælger _greedily_ ud fra $Q_t(a)$ kan det findes ved at tage den højeste værdi af $a$ i $Q_t(a)$
 $$A_t=\underset a\max Q_t(a)$$
 Men dette vælger _altid greedy_ og bruger ikke tid på at udforske om et andet valg ville være bedre.
-En bedre mulighed ville være en metode der er _near-greedy_. Et eksempe
+En bedre mulighed ville være en metode der er _near-greedy_. Et eksempel på dette er $\varepsilon$-greedy (**epsilon-greedy**).
+- Man vælger så den _greedy action_ $\varepsilon$ af gangene, hvor $0\leq \varepsilon \leq 1$.
+
+
+
 
 
 
