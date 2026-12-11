@@ -87,6 +87,11 @@ Den mest betydningsfulde _forskel_ mellem reinforcement learning og andre typer 
 _nonassociative_ betyder at den bedste handling ikke er afhængig af situationen.
 - _associative_ er det omvendte...
 
+Et _k-armed bandit_ problem er et hvor man har $k$ antal arme man kan trække i, som returnerer en reward baseret på en sandsynlighedsfunktion. Det er så agentens opgave at finde den bedste arm. _Altså den arm med højest value_.
+Dette kan opstilles som følgende ligning
+$$q_*(a)\overset=\mathbb E[R_t|A_t=a]$$
+hvor $t$ er et givent tidspunkt, $A_t$ er den _action_ taget på det givne tidspunkt, $R_t$ er den reward man får fra sin action, $\mathbb E$ er _expected/expectation_, og $q_*(a)$ er _value_ af en arbitrer action $a$. Alt i alt viser ligningen _expected reward givet at $a$ er valgt_.
+
 
 
 
