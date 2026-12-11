@@ -64,6 +64,8 @@ Reinforcement learning, der gør brug af modeller kaldes _model-based methods_.
 Hvis ingen model bruges er det _model-free methods_.
 - Model-free er nærmest der modsatte af planning, da man blot gør brug af _trial-and-error_
 
+En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tidspunkt_.
+
 
 
 
