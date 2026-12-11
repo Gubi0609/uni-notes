@@ -55,11 +55,15 @@ Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning
 	- Groft sagt; _value af en state_ er den _totale reward_ som agenten kan forvente at samle i fremtiden, hvis den starter fra den state.
 	- En state kan for eksempel godt have en lav _immediate reward_, men have _høj value_ fordi states der kommer efter har en høj reward.
 - Valgfrit, en **model** af miljøet: Bruges til at efterligne miljøet og forstå hvordan miljøet vil opføre sig.
-	- Modeller bruges til _planlægning_. Altså at beslutte
-
+	- Modeller bruges til _planlægning_. Altså at beslutte en kurs/retning ved at overveje fremtidige situationer før de faktisk opleves.
 
 _Values_ er det der er vigtigst for os, da de kan maximere rewards _i det lange løb_.
 - Values kan dog godt være svære at finde, da de i modsætning til rewards ikke bliver givet direkte af miljøet. Vi må altså _selv udregne dem_ ved at justere over tid ud fra agentens handlinger.
+
+Reinforcement learning, der gør brug af modeller kaldes _model-based methods_.
+Hvis ingen model bruges er det _model-free methods_.
+- Model-free er nærmest der modsatte af planning, da man blot gør brug af _trial-and-error_
+
 
 
 
