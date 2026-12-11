@@ -104,7 +104,11 @@ Man skal altså både exploite og explore, for at _optimere ens reward over tid_
 ### Action-value Methods
 En metode til at estimere _values af actions_ og til at _bruge estimaterne_ til at tage action selections decisions.
 
-Den sande værdi af en action er _mean reward_ 
+Den sande værdi af en action er _mean reward_ når den action tages. Det kan udregnes via
+$$Q_t(a)\overset \cdot = \frac {\text{sum of rewards when } a \text{ taken prior to } t}{\text{number of times } a \text{ taken prior to } t} = \frac {\sum_{i=1}^{t-1} R_i\cdot \mathbb 1_{A_i=a}}{\sum_{i=1}^{t-1} \mathbb 1_{A_i=a}}$$
+Hvor $\mathbb 1_{predicate}$ er den _tilfældige variabel_, der er $1$ hvis predicate er True, og $0$ hvis false. Husk at $R_i$ er _reward_ og $A_t$ er _action_.
+Hvis nævneren er nul, defineres $Q_t(a)$ i stedet som en default værdi, e.g. $0$.
+- Som tælleren går mod uendelig, vil $Q_t(a)$ konvergere mod $q_*(a)$. Dette kaldes **sample-average** method.
 
 
 
