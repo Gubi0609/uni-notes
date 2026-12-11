@@ -123,6 +123,13 @@ Her ses en graf af hvordan forskellige epsilon værdier klarede sig på en 10-ar
 
 I ovenstående eksempel har outputtet fra hver bandit en _hvis tilfældighed_ idet outputtet er baseret på en normalfordeling. _Hvis outputtet for hver bandit var konstant_ ville man kende den bandits _sande værdi efter første gang_, og en **greedy** metode ville så måske være **bedre**.
 
+### Incremental Implementation
+Ovenstående metode til at udregne $Q_t(a)$ kræver en del computer kraft idet den skal omregnes for hvert tidsskridt. Mon der er en nemmere metode, som bruger _constant memory_ og _constant_ per-time-step _computation_?
+
+Hvis vi starter med at fokusere på én action
+$$Q_n\overset \cdot = \frac {R_1+R_2+...+R_{n-1}}{n-1}$$
+hvor $R_i$ er _reward_ efter den _i'ende_ gang vi vælger denne action. $Q_n$ er estimatet for dens _action value_ efter den action er blevet valgt 
+$n-1$ gange.
 
 
 
