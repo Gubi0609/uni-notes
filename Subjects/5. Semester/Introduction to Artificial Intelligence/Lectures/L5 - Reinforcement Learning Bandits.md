@@ -67,6 +67,10 @@ Hvis ingen model bruges er det _model-free methods_.
 En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tidspunkt_.
 
 **Policies** som får størst _reward_ (samt _tilfældige variationer af dem_) bliver overbragt til _næste generation_ af poilcies, og processen gentages.
+- Dette kaldes **evolutionary methods**
+- Hvis det er "nemt" at finde gode policies, så bliver evolutionary methods bedre.
+- Evolutionary methods har _fordel_ i miljøer hvor agenten _ikke_ kan sanse _complete state_ af miljøet
+
 
 
 
