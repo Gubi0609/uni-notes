@@ -37,7 +37,12 @@ Et af problemerne der kan opstå ved reinforcement learning er _balancen mellem 
 - For at vide hvad de bedste valg er, skal agenten udforske andre muligheder for actions (**Exploration**)
 - Der må altså være en balance, hvor man samtidig undersøger om der er bedre valg, samt udnytter de valg man i forvejen ved er gode.
 
+For at opnå et goal, er det ofte nødvendigt med _subgoals_.
+- For at få morgenmad for eksempel, skal man først have en skål, så en ske, så havregryn, så mælk. Så skal man vurdere om man kan bære det hele et sted hen, eller om man skal lave det ved køkkenbordet. Så skal man lave det, og så videre og så videre....
 
+En agent lærer på baggrund af tidligere erfaring, og tager valg baseret på dette. Men det er ikke altid muligt at forudse alt hvad ens handling vil medføre (der kunne for eksempel slå et lyn ned i agenten, og bum, så er han død...). Derfor er det vigtigt at agenten stadigvæk er opmærksom på dens omgivelser og er klar til at agere på disse.
+
+Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning, der er 
 
 
 
