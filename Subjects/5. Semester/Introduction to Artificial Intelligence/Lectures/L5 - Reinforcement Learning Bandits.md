@@ -71,12 +71,16 @@ En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tid
 - Hvis det er "nemt" at finde gode policies, så bliver evolutionary methods bedre.
 - Evolutionary methods har _fordel_ i miljøer hvor agenten _ikke_ kan sanse _complete state_ af miljøet
 - _Lærer ikke_ mens de interagerer med miljøet, så bogen fokuserer ikke rigtig på dem.
+- Kører med den samme policy mange gange og bruger sandsynlighed for at nå sit mål til at justere og vælge næste policy.
 
 Hvis den nuværende state er $S_t$ og den næste state er $S_{t+1}$, kan _value af nuværende state_ $V(S_t)$ skrives
 $$V(S_t)\leftarrow V(S_t)+\alpha\left[V(S_{t+1})-V(S_t)\right]$$
 hvor $\alpha$ er en lille positiv brøk kaldet _step-size parameter_ som påvirker _learning rate_.
 Ovenstående er et eksempel på **temporal difference** learning
 - Hedder temporal difference, fordi Value af en state opdateres på baggrund af _forskellen_ $V(S_{t+1})-V(S_t)$.
+
+**Value functions** vurderer individuelle states. _Evolutionary methods_ vurderer helheden af alle spil med en policy, og states der aldrig nåes, bliver altså også taget med i betragtning :(
+
 
 
 
