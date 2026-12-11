@@ -51,9 +51,13 @@ Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning
 	- Til hvert tidsstep sender systemet en numerisk værdi til agenten. Dette er dens _reward_
 	- Agentens eneste mål er at maximere dens reward over tid.
 	- Reward signalet definerer altså hvad der er godt og skidt at gøre
-- En **value function**
+- En **value function**: I modsætning til reward, som siger hvad der er godt i øjeblikket, bruges value function til at sige hvad der er _godt i det lange løb_.
+	- Groft sagt; _value af en state_ er den _totale reward_ som agenten kan forvente at samle i fremtiden, hvis den starter fra den state.
+	- En state kan for eksempel godt have en lav _immediate reward_, men have _høj value_ fordi states der kommer efter har en høj reward.
 - Valgfrit, en **model** af miljøet
 
+
+_Values_ er det der er
 
 
 ---
