@@ -73,10 +73,11 @@ En **state** fortæller basalt set agenten _hvordan miljøet er på et givet tid
 - _Lærer ikke_ mens de interagerer med miljøet, så bogen fokuserer ikke rigtig på dem.
 
 Hvis den nuværende state er $S_t$ og den næste state er $S_{t+1}$, kan _value af nuværende state_ $V(S_t)$ skrives
-$$V(S_t)\leftarrow V(S_t)+\alpha\left[V(S_{t+1}-V(S_t\right]$$
+$$V(S_t)\leftarrow V(S_t)+\alpha\left[V(S_{t+1})-V(S_t)\right]$$
 hvor $\alpha$ er en lille positiv brøk kaldet _step-size parameter_ som påvirker _learning rate_.
 Ovenstående er et eksempel på **temporal difference** learning
-- Hedder temporal difference, fordi Value af en state opdateres på baggrund af _forskellen_
+- Hedder temporal difference, fordi Value af en state opdateres på baggrund af _forskellen_ $V(S_{t+1})-V(S_t)$.
+
 
 
 
