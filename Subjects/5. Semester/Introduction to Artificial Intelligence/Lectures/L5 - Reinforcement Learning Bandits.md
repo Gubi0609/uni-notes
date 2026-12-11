@@ -131,6 +131,16 @@ $$Q_n\overset \cdot = \frac {R_1+R_2+...+R_{n-1}}{n-1}$$
 hvor $R_i$ er _reward_ efter den _i'ende_ gang vi vælger denne action. $Q_n$ er estimatet for dens _action value_ efter den action er blevet valgt 
 $n-1$ gange.
 
+Vi kan så udregne reward for næste tidsskridt $Q_{n+1}$ som [[RLbook2020.pdf#page=53|se bog]]
+$$Q_{n+1}=Q_n+\frac 1 n \left[R_n-Q_n\right]$$
+For $n=1$ bliver det så $Q_2=R_1$ for en arbitrær $Q_1$.
+Dette fremkommer åbenbart mange gange i bogen, og den generelle form er 
+$$NewEstimate\leftarrow OldEstimate + StepSize[Target-OldEstimate]$$
+og $[Target - OldEstimate]$ kan generaliseres til at være en _error_ i estimatet.
+Det er også vigtigt lige at sige, at generelt set er _step-size_ ikke $1/n$ som ses her, men i stedet $\alpha$.
+
+Nedenfor ses pseduo kode for en bandit algor
+
 
 
 
