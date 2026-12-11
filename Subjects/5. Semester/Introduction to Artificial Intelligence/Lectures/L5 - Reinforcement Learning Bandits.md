@@ -163,5 +163,7 @@ Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garan
 
 
 
+
+
 ---
 #lecture 
