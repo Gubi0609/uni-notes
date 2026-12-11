@@ -54,10 +54,13 @@ Udover en agent og miljøet er der _fire subelementer_ af reinforcement learning
 - En **value function**: I modsætning til reward, som siger hvad der er godt i øjeblikket, bruges value function til at sige hvad der er _godt i det lange løb_.
 	- Groft sagt; _value af en state_ er den _totale reward_ som agenten kan forvente at samle i fremtiden, hvis den starter fra den state.
 	- En state kan for eksempel godt have en lav _immediate reward_, men have _høj value_ fordi states der kommer efter har en høj reward.
-- Valgfrit, en **model** af miljøet
+- Valgfrit, en **model** af miljøet: Bruges til at efterligne miljøet og forstå hvordan miljøet vil opføre sig.
+	- Modeller bruges til _planlægning_. Altså at beslutte
 
 
-_Values_ er det der er
+_Values_ er det der er vigtigst for os, da de kan maximere rewards _i det lange løb_.
+- Values kan dog godt være svære at finde, da de i modsætning til rewards ikke bliver givet direkte af miljøet. Vi må altså _selv udregne dem_ ved at justere over tid ud fra agentens handlinger.
+
 
 
 ---
