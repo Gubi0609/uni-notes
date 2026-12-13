@@ -163,6 +163,13 @@ Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garan
 
 De metoder vi har kigget på indtil videre er afhægngige af et _start gæt på action-value_ $Q_1(a)$. Dette kaldes **biased*.
 - Godt nok bliver påvirkelsen af vores start gæt mindre desto længere tid der går, men det er stadigvæk til stede.
+	- Man kan bruge dette til ens fordel ved for eksempel at sætte et højt/optimistisk start gæt, for at få mere _exploration_.
+		- Kaldes **Optimistic initial values**
+		- Bedst til _stationary problems_ og ikke så meget til nonstationary, fordi den ekstra exploration er midleritidig og ligger i starten, mens nonstationary problems kan ændre sig med tiden og kræve mere exploration.
+
+Her ses et eksempel hvor et højt start-gæt sammenlignes med et lavt startgæt for 10-armed bandit test
+![[Pasted image 20261213091119.png]]
+
 
 
 
