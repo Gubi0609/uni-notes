@@ -161,6 +161,8 @@ Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garan
 - For sample-average case [[#Incremental Implementation]] gælder begge regler
 - For konstant step size $\alpha$ gælder kun den første regel.
 
+De metoder vi har kigget på indtil videre er afhægngige af et _start gæt på action-value_ $Q_1(a)$. Dette kaldes **biased*.
+- Godt nok bliver påvirkelsen af vores start gæt mindre desto længere tid der går, men det er stadigvæk til stede.
 
 
 
