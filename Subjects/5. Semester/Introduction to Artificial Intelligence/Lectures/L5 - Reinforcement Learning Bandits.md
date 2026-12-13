@@ -172,8 +172,16 @@ Her ses et eksempel hvor et højt start-gæt sammenlignes med et lavt startgæt 
 ![[Pasted image 20261213091119.png]]
 
 
-### Upper-Confidence-Bound Action Selection
-$\varepsilon$-greedy metoden er en near-greedy metode, der vælger den greedy action det meste af tiden, men også vælger en non-greedy action en gang i mellem. Den vælger dog ikke baseret på hver sandsynligt det er at det non-greedy valg vil føre til et nyt bedste valg, men bare tilfældigt i stedet. _Ville det ikke være bedre, hvis man kunne vælge baseret på potentiallet for at være optimalt_ hvor man tager højde for både 
+### Upper-Confidence-Bound Action Selection (UCB)
+$\varepsilon$-greedy metoden er en near-greedy metode, der vælger den greedy action det meste af tiden, men også vælger en non-greedy action en gang i mellem. Den vælger dog ikke baseret på hver sandsynligt det er at det non-greedy valg vil føre til et nyt bedste valg, men bare tilfældigt i stedet. _Ville det ikke være bedre, hvis man kunne vælge baseret på potentiallet for at være optimalt_ hvor man tager højde for både _usikkerhed_ og _hvor tæt estimatet er på at være maximal_.
+$$A_t\overset \cdot = \underset a \max \left[Q_t(a)+c\sqrt{\frac {\ln t}{N_t(a)}} \right]$$
+hvor $N_t(a)$ er _number of times that action $a$ has been selected prior to time $t$_, og $c>0$ kontrollerer _degree of exploration_.
+Hvis $N_t(a)=0$, så er $a$ antaget at være en _maximizing action_.
+- Kvadratrods-leddet er en _måling af usikkerhed_ eller _varians i estimatet af_ $a$'s værdi.
+- At man tager max fungerer som _upper bound_ på den mulige sande værdi af action $a$
+- $c$ er _confidence level_
+
+Hver gang $a$ vælges, bliver usikkerheden 
 
 
 
