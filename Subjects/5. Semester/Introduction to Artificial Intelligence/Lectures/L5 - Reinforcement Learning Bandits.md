@@ -161,6 +161,7 @@ Den anden regel garanterer at _skridtene med tiden bliver små_ nok til at garan
 - For sample-average case [[#Incremental Implementation]] gælder begge regler
 - For konstant step size $\alpha$ gælder kun den første regel.
 
+### Optimistic Initial Values
 De metoder vi har kigget på indtil videre er afhægngige af et _start gæt på action-value_ $Q_1(a)$. Dette kaldes **biased*.
 - Godt nok bliver påvirkelsen af vores start gæt mindre desto længere tid der går, men det er stadigvæk til stede.
 	- Man kan bruge dette til ens fordel ved for eksempel at sætte et højt/optimistisk start gæt, for at få mere _exploration_.
@@ -171,6 +172,8 @@ Her ses et eksempel hvor et højt start-gæt sammenlignes med et lavt startgæt 
 ![[Pasted image 20261213091119.png]]
 
 
+### Upper-Confidence-Bound Action Selection
+$\varepsilon$-greedy metoden er en near-greedy metode, der vælger den greedy action det meste af tiden, men også vælger en non-greedy action en gang i mellem. Den vælger dog ikke baseret på hver sandsynligt det er at det non-greedy valg vil føre til et nyt bedste valg, men bare tilfældigt i stedet. _Ville det ikke være bedre, hvis man kunne vælge baseret på potentiallet for at være optimalt_ hvor man tager højde for både 
 
 
 
