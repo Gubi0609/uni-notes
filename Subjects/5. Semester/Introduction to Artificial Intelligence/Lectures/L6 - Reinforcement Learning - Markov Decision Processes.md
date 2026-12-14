@@ -217,6 +217,16 @@ Hvis man har optimal state-value function $v_*$, vil de _actions_ der ser _bedst
 Det er endnu _nemmere_ at vælge den mest _optimale action_ hvis man har den optimalle _action-value_ funktion $q_*(s,a)$ idet den funktion egentlig gemmer resultatet af den forrigt nævnte et-trins søgning. Man skal så bare finde max action value for en given state.
 - Man kan således vælge udelukkende fra $q_*$ uden at vide noget om miljøet eller de efterfølgende/forekommende states.
 
+Hvis man løser _bellman optimality equation_ giver det ene rute til at finde _optimal policy_ og således løse reinforcement learning problemet.
+- Det er dog sjældent brugbart da det kræver en del regnekraft at løse, idet man kigger fremad på alle mulige sammensætninger af states og actions og løser deres sandsynligheder for at opstå og deres eftertragtethed i henhold til forventet reward.
+
+For at løse Bellman optimality equation skal tre antagelser være sande:
+- 1. _Dynamikken_ af miljøet er _kendt_
+- 2. Man har _nok regnekraft_ til at gennemføre udregningen
+- 3. States har _Markov property_
+
+Man må altså derfor tit nøjes med løsninger der nærmer sig optimale funktioner $v_*$ og $q_*$.
+
 
 
 
