@@ -106,8 +106,13 @@ Dette giver mening at bruge, hvis interaktionen mellem agent og miljø har en af
 - Hver episode slutter i en speciel state, der hedder _terminal state_ hvorefter agenten returneres til en starting state.
 - Hvordan den forrige episode sluttede har ingen indflydelse på hvordan den næste startes.
 
-Tasks med episer kaldes **episodic tasks**
+Tasks med episoder kaldes **episodic tasks**.
+- I episodic tasks er _states ekslusiv terminal states_ skrevet $\mathcal S$
+- States _inklusiv terminal_ states er skrevet $\mathcal S^+$.
+- Time of termination $T$ er random og varierer fra episode til episode.
 
+Tasks der ikke kan brydes ned i episode (for eksempel en robot men en lang abrjedstid eller en kontinuer control process) kaldes **continuing tasks**.
+- Formlen for $G_t$ (return formulation) er svær for continuing tasks, da der ikke er et endeligt tidsskridt $T$.
 
 
 
