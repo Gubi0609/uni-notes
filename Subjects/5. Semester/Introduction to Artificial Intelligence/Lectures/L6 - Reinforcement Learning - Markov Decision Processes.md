@@ -204,7 +204,11 @@ $$q_*(s,a)\overset\cdot =\underset \pi \max q_\pi(s,a),\quad \forall s\in \mathc
 Vi kan skrive $q_*$ ved brug af $v_*$
 $$q_*(s,a)=\mathbb E[R_{t+1}+\gamma v_*(S_{t+1})|S_t=s, A_t=a]$$
 
+**Bellman optimality equation** for $q_*$ er
+$$q*(s,a)=\sum_{s',r}p(s',r|s,a)[r+\gamma \underset {a'}\max q_*(s',a')]$$
 
+
+Herunder ses backup diagram for bellman
 
 
 
