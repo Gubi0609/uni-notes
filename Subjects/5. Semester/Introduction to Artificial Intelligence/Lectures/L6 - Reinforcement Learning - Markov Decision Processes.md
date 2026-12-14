@@ -130,6 +130,11 @@ $$G_t\overset \cdot = R_{t+1}+\gamma G_{t+1}$$
 Dette fungerer for alle tidsskridt $t<T$ selv hvis termination opstår ved tidspunkt $t+1$ givet at $G_T=0$ er defineret.
 
 ### Unified Notation for Episodic and Continuing Tasks
+Vi vil gerne finde en notation der kan indkapsle både episodic og continuing tasks.
+
+Vi starter med at definere at hver episode må bestå at et afgrænset antal steps.
+- Det vil altså sige at for continuing tasks har vi ikke blot en lang sekvens af tidsskridt, men en sekvens af episoder på hver deres længde.
+
 
 
 
