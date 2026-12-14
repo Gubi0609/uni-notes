@@ -144,7 +144,17 @@ Vi referer nu ikke blot til state $S_t$, men til $S_{t,i}$ som er _state ved tid
 Når vi snakker episodiske tasks er det dog sjældent nødvendigt med denne adskillelse.
 - Vi kigger oftest kun på én bestemt episode eller på noget der gælder for alle episoder
 
-Før har vi skældnet mellem summen af rewards for episodic og continuing tasks, id
+Før har vi skældnet mellem summen af rewards for episodic og continuing tasks, idet den ene af dem ville fortsætte i uendelighed.
+Lad os nu antage at termination fører til en _absorbing state_ der altid giver reward 0
+![[Pasted image 20261214154210.png]]
+
+Så kan den altså køre her for evigt uden at vores reward bliver ændret over tid.
+$$G_t\overset \cdot = \sum_{k=t+1}^T \gamma^{k-t-1}R_k$$
+Her kan enten $T=\infty$ eller $\gamma = 1$ men ikke begge på samme tid da $G_t=\infty$ hvis hverken tiden stopper eller rewards konvergere og vi måske aldrig når vores absorbing state.
+
+### Policies and Value Functions
+Næsten alt reinforcement learning gør burg af _value functions_. Disse estimerer hvor god en state (eller state-action par) er for afenten.
+- Hvor godt er defineret i forhold til _future rewards_ som kan forventes. Eller _ex_
 
 
 
