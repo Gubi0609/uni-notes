@@ -189,6 +189,7 @@ Det kan ses som nedenstående tre hvor hvide cirkler er states, og sorte cirkler
 Bellman equation tager gennemsnittet over all muligheder og _lægger vægt til hver_ ift dens sandsynlighed for at opstå.
 - Value af start state på være ligmed (discounted) value af den forventede næste state plus forventet reward langs vejen.
 
+### Optimal Policies and Optimal Value Functions
 
 
 
