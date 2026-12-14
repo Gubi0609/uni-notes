@@ -183,6 +183,13 @@ Læg mærke til at nummer to sum faktisk er over to værdier.
 - Det er i virkeligheden en sum over alle værdier af de tre variable $a, s',$ og $r$.
 
 Bellman equation viser en _sammenhæng mellem value for en state_ og _values for dens efterkommende states_.
+Det kan ses som nedenstående tre hvor hvide cirkler er states, og sorte cirkler er state-action par
+![[Pasted image 20261214161334.png]]
+
+Bellman equation tager gennemsnittet over all muligheder og _lægger vægt til hver_ ift dens sandsynlighed for at opstå.
+- Value af start state på være ligmed (discounted) value af den forventede næste state plus forventet reward langs vejen.
+
+
 
 
 
