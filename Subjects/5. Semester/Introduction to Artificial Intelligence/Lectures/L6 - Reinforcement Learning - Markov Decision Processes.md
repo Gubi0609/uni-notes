@@ -69,6 +69,14 @@ Til sidst kan vi også udregne _expected reward_ for state-action-*next-state* s
 $$r(s,a,s')\overset \cdot =\mathbb E[R_t|S_{t-1}=s,A_{t-1}=a,S_t=s']=\sum_{r\in\mathcal R}\frac {p(s',r|s,a)}{p(s'|s,a)}$$
 Igen kan resultatet ligge i $r(s,a,s')\in\mathbb R$.
 
+States og actions kan være _lige det vi vil have dem til at være_
+- **Actions** kunne for eksempel være low level (voltage, angles etc) eller high level (om man skal have frokost eller ej etc). Det kan også være mere abstrakt som hvad agenten skal tænke eller fokusere på. Der er mange valg...
+- **States** kunne være placering i rummet, mental state, orientering, etc etc...
+
+Grænsen mellem agent og miljø er typisk ikke den samme som ses ved dyr (e.g. dyret og dets krop er agenten og miljøet er omgivelserne)
+- For en robot _kan led og motorer være en del af miljøet_ som agenten skal reagere og agere på.
+- Sensors er typisk også en del af miljøet.
+Den generelle regel er at _alt der ikke kan ændres arbitrært af agenten er en del af miljøet_.
 
 
 
