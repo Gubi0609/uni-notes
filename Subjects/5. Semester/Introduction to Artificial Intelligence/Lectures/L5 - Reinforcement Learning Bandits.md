@@ -192,6 +192,17 @@ Herunder ses hvordan UCB ser ud i forhold til $\varepsilon$-greedy
 _UCB kan godt være sværer at udvide til andre tilfælde end k-armed bandits end epsilon-greedy er_
 
 ### Gradint Bandit Algorithms
+I stedet for at estimere action-values, kan vi tage en anden mulighed; en _numerical preference_ for hver action $a$, som vi skriver 
+$H_t(a)\in\mathbb R$.
+- Desto større preference, desto mere tages den action.
+- Preference har ingen betydning ift reward.
+	- Kun den relative preference af en action over en anden er relevant.
+
+Action probabilities bestemmes ved at bruge _soft-max distribution_ (Gibbs eller Boltzmann distribution)
+$$\text{Pr}\{A_t = a\}\overset \cdot = \frac {e^{H_t(a)}}{\sum_{b=1}^k e^{H_t(b)}}\overset \cdot = \pi_t(a)$$
+hvor $\pi_t(a)$ er _sandsynlighed for at tage action $a$ på tidspunkt $t$_.
+- Til at starte med er alle preferencer den samme ($H_1(a)=0$) så alle er lige sandsynlige at vælge.
+
 
 
 
