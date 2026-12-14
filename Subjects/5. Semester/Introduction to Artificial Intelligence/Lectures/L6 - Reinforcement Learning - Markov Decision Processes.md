@@ -44,7 +44,13 @@ og er så i en ny state $S_{t+1}$.
 Så giver agenten og MDP tilsammen en sekvens eller _trajectory_: $S_0,A_0,R_1,S_1,A_1,R_2,S_2,A_2,R_3,...$.
 
 I _finitie_ MDP har sættene af states, actions, og rewards ($\mathcal S$, $\mathcal A$, og $\mathcal R$) alle et _afgrænset antal elementer_.
-- I såfald har de tilfældige variable $
+- I såfald har de tilfældige variable $R_t$ og $S_t$ veldefineret _discrete probability distributions_ der er afhængige af kun den foregående state og action.
+
+Altså for random variables $s'\in\mathcal S$ og $r\in\mathcal R$ er der en sandsynlighed for at de værdier opstår til tiden $t$ givet specifikke værdier af foregående states og actions
+$$p(s',r|s,a)\overset \cdot = \Pr\{S_t=s',R_t=r|S_{t-1}=s,A_{t-1}=a\}$$
+for alle $s',s\in\mathcal S$, $r\in\mathcal R$ og $a\in\mathcal A(s)$. funktionen $p$ definerer _dynamikken af MDP_. $p$ ligger i intervallet $[0,1]$.
+For at inkludere alle kombinationer af $s$ og $a$ kan vi skrive
+$$\sum_{s'\in \mathcal S}\sum_{r\in\mathcal R}p(s',r|s,a)=1,\quad \forall s\in\mathcal S,\, a\in \mathcal A(s)$$
 
 
 
