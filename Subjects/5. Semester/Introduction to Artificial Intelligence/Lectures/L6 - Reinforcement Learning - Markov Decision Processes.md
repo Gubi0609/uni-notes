@@ -134,5 +134,6 @@ Dette fungerer for alle tidsskridt $t<T$ selv hvis termination opstår ved tidsp
 
 
 
+
 ---
 #lecture 
