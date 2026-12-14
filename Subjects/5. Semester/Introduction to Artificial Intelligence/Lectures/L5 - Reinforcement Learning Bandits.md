@@ -203,6 +203,14 @@ $$\text{Pr}\{A_t = a\}\overset \cdot = \frac {e^{H_t(a)}}{\sum_{b=1}^k e^{H_t(b)
 hvor $\pi_t(a)$ er _sandsynlighed for at tage action $a$ på tidspunkt $t$_.
 - Til at starte med er alle preferencer den samme ($H_1(a)=0$) så alle er lige sandsynlige at vælge.
 
+For hvert tidsskridt, når man vælger action $A_t$ og får reward $R_t$ opdateres preferences via
+$$H_{t+1}(A_t)\overset \cdot = H_t(A_t)+\alpha(R_t-\bar R_t)(1-\pi_t(A_t))$$
+og
+$$H_{t+1}(a)\overset \cdot = H_t(a)-\alpha(R_t-\bar R_t)\pi_t(a),\quad \forall a\neq A_t$$
+hvor $\alpha >0$ er en step-size parameter og $\bar R_t\in \mathbb R$ er _average af rewards op til, men ikke inklusiv tidspunktet $t$_.
+- $\bar R_t$ er en form for baseline, som vi sammenligner med.
+	- Hvis nuværende reward er højere end $\bar R_t$ bliver sandsynligheden for at tage action $A_t$ større i fremtiden
+
 
 
 
