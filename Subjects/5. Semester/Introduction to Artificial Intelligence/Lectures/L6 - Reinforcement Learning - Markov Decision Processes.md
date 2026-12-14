@@ -163,8 +163,14 @@ Value functions er defineret i forhold til _bestemte måder at agere_, kaldet **
 Reinforcement learning metoder specificerer hvordan agentens _policy ændres_ baseret på dens _erfaring_.
 
 _Value function_ af en state $s$ under en _policy_ $\pi$ kan skrives
-$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t|S_t=s]= E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1}\right]
+$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t|S_t=s]= E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1}|S_t=s\right],\quad \forall\in\mathcal S$$
+Hvor $\mathbb E_\pi$ definerer _expected value_ af en random variabel givet at agenten følger policy $\pi$. $t$ er et hvilket som helst tidskridt.
+- _Value_ af en _terminal state_ er altid $0$.
+Ovenstående kaldes **state-value function for policy $\pi$**.
 
+Vi kan også definere value for at tage action $a$ i state $s$ under en policy $\pi$. Dette skriver vi som
+$$q_\pi(s,a)\overset \cdot = \mathbb E_\pi[G_t ± S_t=s,A_t=a]=\mathbb E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1} | S_t=s, A_t=a\right]$$
+Vi kalder dette **action-value function for policy $\pi$**.
 
 
 
