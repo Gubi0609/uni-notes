@@ -195,7 +195,17 @@ Med andre ord
 $$\pi\geq \pi'\Leftrightarrow v_\pi(s)\geq v_{\pi'}(s),\quad \forall s \in \mathcal S$$
 Der er _altid en policy_ der er _bedre end_ eller ligmed alle _andre policies_
 - Dette er en **optimal policy**
-- Selvom der kan være mere end en, skrives _alle optim_
+- Selvom der kan være mere end en, skrives _alle optimal policies_ som $\pi_*$.
+
+Alle optimal policies har samme state-value functions kaldet **optimal state-value function** og skrives
+$$v_*(s)\overset \cdot=\underset \pi \max v_\pi (s), \quad \forall s \in \mathcal S$$
+Optimal policies har også samme **optimal action-value function**
+$$q_*(s,a)\overset\cdot =\underset \pi \max q_\pi(s,a),\quad \forall s\in \mathcal S, a\in\mathcal A$$
+Vi kan skrive $q_*$ ved brug af $v_*$
+$$q_*(s,a)=\mathbb E[R_{t+1}+\gamma v_*(S_{t+1})|S_t=s, A_t=a]$$
+
+
+
 
 
 ---
