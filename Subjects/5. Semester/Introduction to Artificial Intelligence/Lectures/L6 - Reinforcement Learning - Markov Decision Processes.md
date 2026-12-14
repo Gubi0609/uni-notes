@@ -214,6 +214,9 @@ Herunder ses backup diagram for bellman equation (venstre) og bellman optimality
 Hvis man har optimal state-value function $v_*$, vil de _actions_ der ser _bedst_ ud efter en et-trins søgning være _optimal actions_. **Ud fra dette kan man få optimal policy**, da den så vil vægte de actions højest, som er bedst i henhold til optimal state-value function.
 > Enhver policy der er **greedy** i henhold til den optimale state-value function er en **optimal policy**
 
+Det er endnu _nemmere_ at vælge den mest _optimale action_ hvis man har den optimalle _action-value_ funktion $q_*(s,a)$ idet den funktion egentlig gemmer resultatet af den forrigt nævnte et-trins søgning. Man skal så bare finde max action value for en given state.
+- Man kan således vælge udelukkende fra $q_*$ uden at vide noget om miljøet eller de efterfølgende/forekommende states.
+
 
 
 
