@@ -91,8 +91,16 @@ Til hvert tidspunkt $t$ får en agent en reward $R_t\in\mathbb R$ for dens handl
 Vi kan skrive det i **reward hypotesen**
 > Alt vi mener med _goals_ og _formål_ kan tænkes på som en maximering af forventede værdi af den kummulative sum af modtaget skalar signal (kaldet _reward_)
 
+Det er vigtigt at man ikke giver agenten rewards for _sub-goals_, men kun for det reelle mål.
+- For en skak-agent for eksempel er det reelle mål at _vinde_ mens sub-goals kunne være at tage modstanderens brikker.
+	- Hvis man giver rewards for disse sub-goals kunne agenten finde på bare at gå efter dem uden at gå efter det reelle mål, hvilket ville gå imod vores ide.
 
+Reward signal, beskriver _hvad man vil opnå_ og _ikke hvordan_ man vil opnå det.
 
+### Returns and Episodes
+For en reward sekvens $R_{t+1}, R_{t+2}, R_{t+3},...$ vil vi gerne _maksimere expected return_.
+Vi kan skrive return som $G_t$
+$$G_t\overset \cdot = R_{t+1}
 
 
 
