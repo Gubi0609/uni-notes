@@ -19,6 +19,9 @@
 
 # Notes
 
+## Finite Markov Decision Processes (finite MDPs)
+Er en klassisk formalisering af _sequential decision making_ hvor actions ikke kun påvirker en hurtig reward men også efterfølgende situatione
+
 
 ---
 #lecture 

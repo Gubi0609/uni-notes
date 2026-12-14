@@ -5,7 +5,7 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Chapter 1 - 2 in [[RLbook2020.pdf]]
+>- [x] Chapter 1 - 2 in [[RLbook2020.pdf]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -224,7 +224,13 @@ Generelt set i reinforcement learning er der _mere end en situation_ og _målet 
 - En policy er en _mapping fra situation til actions som er bedst_ i disse situationer.
 - Dette er en _associative task_
 
+Herunder ses en sammenligning af de forskellige metoder gennemgået og hvordan de klarer sig på et bandit problem
+![[Pasted image 20261214110053.png]]
 
+Ud af x-aksen er hver deres variabel. Op af y-aksen er deres gennemsnitlige reward over 1000 steps.
+Vi se at for dem alle sammen klarer de sig bedst lige omkring midterområdet af deres graf.
+
+Dette kaldes _parameter study_ fordi vi studerer hvordan metoderne klarer sig med forskellige parametre.
 
 
 ---
