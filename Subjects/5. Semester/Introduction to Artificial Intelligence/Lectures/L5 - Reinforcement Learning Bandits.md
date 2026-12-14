@@ -181,9 +181,17 @@ Hvis $N_t(a)=0$, så er $a$ antaget at være en _maximizing action_.
 - At man tager max fungerer som _upper bound_ på den mulige sande værdi af action $a$
 - $c$ er _confidence level_
 
-Hver gang $a$ vælges, bliver usikkerheden 
+Hver gang $a$ vælges, bliver usikkerheden formindsket.
+- Hver gang $a$ _ikke vælges_ bliver usikkerheden større
+- Se at når $a$ vælges stiger $N_t(a)$ (nævneren), mens når den ikke vælges, stiger $\ln t$ (tælleren)
 
 
+Herunder ses hvordan UCB ser ud i forhold til $\varepsilon$-greedy
+![[Pasted image 20261213095450.png]]
+
+_UCB kan godt være sværer at udvide til andre tilfælde end k-armed bandits end epsilon-greedy er_
+
+### Gradint Bandit Algorithms
 
 
 
