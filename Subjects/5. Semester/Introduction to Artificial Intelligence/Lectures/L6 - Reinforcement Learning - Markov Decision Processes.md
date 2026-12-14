@@ -154,7 +154,16 @@ Her kan enten $T=\infty$ eller $\gamma = 1$ men ikke begge på samme tid da $G_t
 
 ### Policies and Value Functions
 Næsten alt reinforcement learning gør burg af _value functions_. Disse estimerer hvor god en state (eller state-action par) er for afenten.
-- Hvor godt er defineret i forhold til _future rewards_ som kan forventes. Eller _ex_
+- Hvor godt er defineret i forhold til _future rewards_ som kan forventes. Eller _exptected return_ for at sige det kortere.
+
+Value functions er defineret i forhold til _bestemte måder at agere_, kaldet **policies**.
+- Formelt set er policies _mapping fra states til sandsynligheder for at vælge hver mulig action_.
+- Hvis agenten følger en policy $\pi$ ved tidspunkt $t$, så er $\pi(a|s)$ sandsynligheden for at $A_t=a$ hvis $S_t=s$.
+
+Reinforcement learning metoder specificerer hvordan agentens _policy ændres_ baseret på dens _erfaring_.
+
+_Value function_ af en state $s$ under en _policy_ $\pi$ kan skrives
+$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t|S_t=s]= E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1}\right]
 
 
 
