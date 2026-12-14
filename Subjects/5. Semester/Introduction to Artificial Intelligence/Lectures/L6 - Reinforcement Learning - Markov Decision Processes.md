@@ -121,7 +121,13 @@ $$G_t\overset \cdot = R_{t+1}+\gamma R_{t+2}+\gamma^2 R_{t+3}+...=\sum_{k=0}^\in
 hvor $0\leq \gamma\leq 1$ kaldes _discount rate_.
 - Den styrer indflydelsen af fremtidige rewards på det nuværende tidsskridt. 
 	- Således vil en reward modtaget $k$ skridt ud i fremtiden kun være $\gamma^{k-1}$ værd hvis den blev _modtaget nu._
-- Hvis $\gamma < 1$ har ovenstående formel en værdi mindre end $\infty$, givet at reward sekvensen $\{}
+- Hvis $\gamma < 1$ har ovenstående formel en værdi mindre end $\infty$, givet at reward sekvensen $\{R_k\}$ er afgrænset.
+- Hvis $\gamma = 0$ er agenten _myopic_, og vil kun _maksimere nuværende/immediate rewards_.
+- Når $\gamma$ går mod $1$ vil agenten blive mere _farsighted_ og værdsætte fremtidige rewards mere og mere.
+
+Vi kan se at de individuelle tidsskridt hører sammen
+$$G_t\overset \cdot = R_{t+1}+\gamma G_{t+1}$$
+Dette fungerer for alle tidsskridt $t<T$ selv hvis termination opstår ved tidspunkt $t+1$ givet at $G_T=0$ er defineret.
 
 
 
