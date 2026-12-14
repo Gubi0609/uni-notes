@@ -100,7 +100,13 @@ Reward signal, beskriver _hvad man vil opnå_ og _ikke hvordan_ man vil opnå de
 ### Returns and Episodes
 For en reward sekvens $R_{t+1}, R_{t+2}, R_{t+3},...$ vil vi gerne _maksimere expected return_.
 Vi kan skrive return som $G_t$
-$$G_t\overset \cdot = R_{t+1}
+$$G_t\overset \cdot = R_{t+1}+R_{t+2}+R_{t+3}+...+R_T$$
+hvor $T$ er det endelige tidsskridt.
+Dette giver mening at bruge, hvis interaktionen mellem agent og miljø har en afslutning, eller bryder ned i _naturlige subsekvenser_. Dette kaldes **episodes**.
+- Hver episode slutter i en speciel state, der hedder _terminal state_ hvorefter agenten returneres til en starting state.
+- Hvordan den forrige episode sluttede har ingen indflydelse på hvordan den næste startes.
+
+Tasks med episer kaldes **episodic tasks**
 
 
 
