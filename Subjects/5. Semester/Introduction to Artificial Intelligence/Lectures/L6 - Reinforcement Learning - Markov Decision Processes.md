@@ -86,6 +86,12 @@ Der kan godt være flere agenter der arbejder sammen på samme miljø men _med f
 	- Hver af disse sub-agenter behøver ikke vide mere end hvad der er nødvendigt for at operere motorerne, så deres miljø er mere afgrænset.
 - Generelt set er grænsen bestemt ved at man vælger de nødvendige states, actions og rewards for en agent.
 
+### Goals and Rewards
+Til hvert tidspunkt $t$ får en agent en reward $R_t\in\mathbb R$ for dens handling. Dens _mål_ er at maksimere den _samlede reward_ over tid.
+Vi kan skrive det i **reward hypotesen**
+> Alt vi mener med _goals_ og _formål_ kan tænkes på som en maximering af forventede værdi af den kummulative sum af modtaget skalar signal (kaldet _reward_)
+
+
 
 
 
