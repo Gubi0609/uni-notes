@@ -78,6 +78,15 @@ Grænsen mellem agent og miljø er typisk ikke den samme som ses ved dyr (e.g. d
 - Sensors er typisk også en del af miljøet.
 Den generelle regel er at _alt der ikke kan ændres arbitrært af agenten er en del af miljøet_.
 
+Agenten kan godt _kende til alle dele af miljøet_ og stadigvæk stå over for et problem den _først må lære_ at løse.
+- Ligesom at vi kan vide præcis hvordan en rubiks terning fungere og stadigvæk have svært ved at løse den.
+
+Der kan godt være flere agenter der arbejder sammen på samme miljø men _med forskellige grænser på deres individuelle miljø_
+- Tag en robot igen. Der kan være en agent der vælger high-level valg såsom position, og så er der _sub-agenter_ der fører de valg ud i verden ved mere low-level valg såsom motor hastighed.
+	- Hver af disse sub-agenter behøver ikke vide mere end hvad der er nødvendigt for at operere motorerne, så deres miljø er mere afgrænset.
+- Generelt set er grænsen bestemt ved at man vælger de nødvendige states, actions og rewards for en agent.
+
+
 
 
 
