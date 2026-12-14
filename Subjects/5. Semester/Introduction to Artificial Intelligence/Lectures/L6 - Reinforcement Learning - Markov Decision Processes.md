@@ -114,6 +114,15 @@ Tasks med episoder kaldes **episodic tasks**.
 Tasks der ikke kan brydes ned i episode (for eksempel en robot men en lang abrjedstid eller en kontinuer control process) kaldes **continuing tasks**.
 - Formlen for $G_t$ (return formulation) er svær for continuing tasks, da der ikke er et endeligt tidsskridt $T$.
 
+Fordi continuing tasks ikke kan bruge den forrige formel for $G_t$ skrifter vi nu i stedet til en med **discounting**.
+- Således vil agenten _maksimere_ summen af _discounted rewards_ som den modtager over tid.
+- I særdeleshed vælger den $A_t$ for at maksimere _forventet discounted return_
+$$G_t\overset \cdot = R_{t+1}+\gamma R_{t+2}+\gamma^2 R_{t+3}+...=\sum_{k=0}^\infty \gamma^k R_{t+k+1}$$
+hvor $0\leq \gamma\leq 1$ kaldes _discount rate_.
+- Den styrer indflydelsen af fremtidige rewards på det nuværende tidsskridt. 
+	- Således vil en reward modtaget $k$ skridt ud i fremtiden kun være $\gamma^{k-1}$ værd hvis den blev _modtaget nu._
+- Hvis $\gamma < 1$ har ovenstående formel en værdi mindre end $\infty$, givet at reward sekvensen $\{}
+
 
 
 ---
