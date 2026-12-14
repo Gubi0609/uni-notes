@@ -218,7 +218,12 @@ Herunder ses resultat fra gradient bandit algorithm med og uden en baseline på 
 
 ### Associative Search (Contectual Bandits)
 Indtil videre har vi bare kigget på situationer hvor der ikke er nogen grund til at associere forskellige actiosn med forskellige situationer. Dette kaldes _nonassociative tasks_.
-- I disse
+- I disse tilfædle prøver man enten at lære den bedste acvtion (stationary) eller tracke den bedste action idet den ændrer sig over tid (nonstationary)
+
+Generelt set i reinforcement learning er der _mere end en situation_ og _målet er at lære en **policy**_.
+- En policy er en _mapping fra situation til actions som er bedst_ i disse situationer.
+- Dette er en _associative task_
+
 
 
 
