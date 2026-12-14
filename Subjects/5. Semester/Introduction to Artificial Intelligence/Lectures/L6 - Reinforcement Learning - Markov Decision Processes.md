@@ -172,7 +172,9 @@ Vi kan også definere value for at tage action $a$ i state $s$ under en policy $
 $$q_\pi(s,a)\overset \cdot = \mathbb E_\pi[G_t ± S_t=s,A_t=a]=\mathbb E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1} | S_t=s, A_t=a\right]$$
 Vi kalder dette **action-value function for policy $\pi$**.
 
-Hvis en agent følger policy $\pi$ og holder styr på gennemsnittet af returns for hver state  der følger hver state den løber igennem, vil genne
+Hvis en agent følger policy $\pi$ og holder styr på gennemsnittet af returns for hver state  der følger hver state den løber igennem, vil gennemsnittet konvergere til den states value $v_\pi(s)$ som antallet af gange den state mødes går mod uendelig.
+Hvis separate gannemsnit holdes for hver action der tages i hver state, vil disse gennemsnit konvergere mod action value $q_\pi(s,a)$.
+- Disse estimationsmetoder kaldes **Monte Carlo metoder** fordi de involvere at tage gennesmnit over mange tilfældige samples af faktiske returns.
 
 
 
