@@ -137,9 +137,14 @@ Vi starter med at definere at hver episode må bestå at et afgrænset antal ste
 - Tidsskridt for hver episode starter fra 0.
 
 Vi referer nu ikke blot til state $S_t$, men til $S_{t,i}$ som er _state ved tidsskridt $t$ i episode $i$_.
-- Det samme gælder for de andre: $A_{t,i}$, $R_{t,i}$, $\pi_{t,i}$, $T_i$.
-	- Husk at $\pi_{t,i}(a)$ er sandsynligheden for at tage action $a$ på et bestem
+- Det samme gælder for de andre: $A_{t,i}$, $R_{t,i}$, $\pi_{t,i}$, $T_i$ osv
+	- Husk at $\pi_{t,i}(a)$ er sandsynligheden for at tage action $a$ på et bestemt tidspunkt i en bestemt episode.
+- Når vi skriver ser vi dog ofte bort fra $i$ leddet...
 
+Når vi snakker episodiske tasks er det dog sjældent nødvendigt med denne adskillelse.
+- Vi kigger oftest kun på én bestemt episode eller på noget der gælder for alle episoder
+
+Før har vi skældnet mellem summen af rewards for episodic og continuing tasks, id
 
 
 
