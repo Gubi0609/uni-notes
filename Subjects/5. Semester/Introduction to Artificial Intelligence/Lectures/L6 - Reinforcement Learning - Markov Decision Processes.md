@@ -51,6 +51,15 @@ $$p(s',r|s,a)\overset \cdot = \Pr\{S_t=s',R_t=r|S_{t-1}=s,A_{t-1}=a\}$$
 for alle $s',s\in\mathcal S$, $r\in\mathcal R$ og $a\in\mathcal A(s)$. funktionen $p$ definerer _dynamikken af MDP_. $p$ ligger i intervallet $[0,1]$.
 For at inkludere alle kombinationer af $s$ og $a$ kan vi skrive
 $$\sum_{s'\in \mathcal S}\sum_{r\in\mathcal R}p(s',r|s,a)=1,\quad \forall s\in\mathcal S,\, a\in \mathcal A(s)$$
+Sandsynlighederne givet af $p$ karakteriserer _miljøets dynamik_ af en MDP.
+- Det betyder at sandsynlighederne for hver mulig værdi af $S_t$ og $R_t$ er givet af den (og kun den) foregående state og action $S_{t-1}$ og $A_{t-1}$ og slet ikke på tidligere states og actions.
+- Dette er en _restriktion på state_ og ikke på decission process.
+
+Hvis en state har _information om alle aspekter af det foregående agent-enviroment interaction_ siges det at den state har **Markov property**.
+
+Ved at bruge dynamik function $p$ fra ovenover kan vi udregne hvad end vi ellers vil vide om miljøet, som for eksempel _state-transition probabilities_ (læg mærke til at der kun er tre inputs nu i modsætning til de fire fra før)
+$$p(s'|s,a) \overset \cdot =\p
+
 
 
 
