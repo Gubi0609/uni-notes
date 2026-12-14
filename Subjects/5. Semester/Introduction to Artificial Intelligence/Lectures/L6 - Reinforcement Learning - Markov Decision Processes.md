@@ -134,7 +134,11 @@ Vi vil gerne finde en notation der kan indkapsle både episodic og continuing ta
 
 Vi starter med at definere at hver episode må bestå at et afgrænset antal steps.
 - Det vil altså sige at for continuing tasks har vi ikke blot en lang sekvens af tidsskridt, men en sekvens af episoder på hver deres længde.
+- Tidsskridt for hver episode starter fra 0.
 
+Vi referer nu ikke blot til state $S_t$, men til $S_{t,i}$ som er _state ved tidsskridt $t$ i episode $i$_.
+- Det samme gælder for de andre: $A_{t,i}$, $R_{t,i}$, $\pi_{t,i}$, $T_i$.
+	- Husk at $\pi_{t,i}(a)$ er sandsynligheden for at tage action $a$ på et bestem
 
 
 
