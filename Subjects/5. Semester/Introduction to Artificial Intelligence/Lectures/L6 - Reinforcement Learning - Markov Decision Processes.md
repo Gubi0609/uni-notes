@@ -163,7 +163,7 @@ Value functions er defineret i forhold til _bestemte måder at agere_, kaldet **
 Reinforcement learning metoder specificerer hvordan agentens _policy ændres_ baseret på dens _erfaring_.
 
 _Value function_ af en state $s$ under en _policy_ $\pi$ kan skrives
-$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t|S_t=s]= E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1}|S_t=s\right],\quad \forall\in\mathcal S$$
+$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t|S_t=s]= E_\pi\left[\sum_{k=0}^\infty \gamma^k R_{t+k+1}|S_t=s\right],\quad \forall s\in\mathcal S$$
 Hvor $\mathbb E_\pi$ definerer _expected value_ af en random variabel givet at agenten følger policy $\pi$. $t$ er et hvilket som helst tidskridt.
 - _Value_ af en _terminal state_ er altid $0$.
 Ovenstående kaldes **state-value function for policy $\pi$**.
@@ -175,6 +175,14 @@ Vi kalder dette **action-value function for policy $\pi$**.
 Hvis en agent følger policy $\pi$ og holder styr på gennemsnittet af returns for hver state  der følger hver state den løber igennem, vil gennemsnittet konvergere til den states value $v_\pi(s)$ som antallet af gange den state mødes går mod uendelig.
 Hvis separate gannemsnit holdes for hver action der tages i hver state, vil disse gennemsnit konvergere mod action value $q_\pi(s,a)$.
 - Disse estimationsmetoder kaldes **Monte Carlo metoder** fordi de involvere at tage gennesmnit over mange tilfældige samples af faktiske returns.
+
+Vi kan skrive **Bellman equation** for state-value function for policy $\pi$ som
+$$v_\pi(s)\overset \cdot = \sum_a \pi(a|s)\sum_{s',r}p(s',r|s,a)[r+\gamma v_\pi(s')],\quad \forall s \in \mathcal S$$
+Læg mærke til at nummer to sum faktisk er over to værdier.
+- Det kan læses som _expected value_
+- Det er i virkeligheden en sum over alle værdier af de tre variable $a, s',$ og $r$.
+
+Bellman equation viser en _sammenhæng mellem value for en state_ og _values for dens efterkommende states_.
 
 
 
