@@ -208,7 +208,13 @@ $$q_*(s,a)=\mathbb E[R_{t+1}+\gamma v_*(S_{t+1})|S_t=s, A_t=a]$$
 $$q*(s,a)=\sum_{s',r}p(s',r|s,a)[r+\gamma \underset {a'}\max q_*(s',a')]$$
 
 
-Herunder ses backup diagram for bellman
+Herunder ses backup diagram for bellman equation (venstre) og bellman optimality equation (højre).
+![[Pasted image 20261214163914.png]]
+
+Hvis man har optimal state-value function $v_*$, vil de _actions_ der ser _bedst_ ud efter en et-trins søgning være _optimal actions_. **Ud fra dette kan man få optimal policy**, da den så vil vægte de actions højest, som er bedst i henhold til optimal state-value function.
+> Enhver policy der er **greedy** i henhold til den optimale state-value function er en **optimal policy**
+
+
 
 
 
