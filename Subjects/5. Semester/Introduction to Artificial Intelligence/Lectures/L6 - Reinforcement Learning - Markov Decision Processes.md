@@ -58,7 +58,18 @@ Sandsynlighederne givet af $p$ karakteriserer _miljøets dynamik_ af en MDP.
 Hvis en state har _information om alle aspekter af det foregående agent-enviroment interaction_ siges det at den state har **Markov property**.
 
 Ved at bruge dynamik function $p$ fra ovenover kan vi udregne hvad end vi ellers vil vide om miljøet, som for eksempel _state-transition probabilities_ (læg mærke til at der kun er tre inputs nu i modsætning til de fire fra før)
-$$p(s'|s,a) \overset \cdot =\p
+$$p(s'|s,a) \overset \cdot =\Pr\{S_t=s´|S_{t-1}=s,A_{t-1}=a\}=\sum_{r\in\mathcal R}p(s',r|s,a)$$
+Igen er intervallet $[0,1]$.
+
+Vi kan også udregne _expected rewards_ for state-action par som en funktion af to argumenter
+$$r(s,a)\overset \cdot = \mathbb E[R_t|S_{t-1}=s,A_{t-1}=a]=\sum_{r\in \mathcal R}r\sum_{s'\in\mathcal S}p(s',r|s,a)$$
+her kan resultatet ligge i $r(s,a)\in\mathbb R$.
+
+Til sidst kan vi også udregne _expected reward_ for state-action-*next-state* som en tre argument funktion.
+$$r(s,a,s')\overset \cdot =\mathbb E[R_t|S_{t-1}=s,A_{t-1}=a,S_t=s']=\sum_{r\in\mathcal R}\frac {p(s',r|s,a)}{p(s'|s,a)}$$
+Igen kan resultatet ligge i $r(s,a,s')\in\mathbb R$.
+
+
 
 
 
