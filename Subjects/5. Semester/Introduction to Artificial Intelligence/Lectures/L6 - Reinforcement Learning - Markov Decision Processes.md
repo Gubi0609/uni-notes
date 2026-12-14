@@ -190,8 +190,12 @@ Bellman equation tager gennemsnittet over all muligheder og _lægger vægt til h
 - Value af start state på være ligmed (discounted) value af den forventede næste state plus forventet reward langs vejen.
 
 ### Optimal Policies and Optimal Value Functions
-
-
+En policy $\pi$ vurderes at være bedre end eller ligmed en anden policy $\pi'$ hvis dens _exptected return_ er større end eller ligmed den for $\pi'$ for alle states.
+Med andre ord
+$$\pi\geq \pi'\Leftrightarrow v_\pi(s)\geq v_{\pi'}(s),\quad \forall s \in \mathcal S$$
+Der er _altid en policy_ der er _bedre end_ eller ligmed alle _andre policies_
+- Dette er en **optimal policy**
+- Selvom der kan være mere end en, skrives _alle optim_
 
 
 ---
