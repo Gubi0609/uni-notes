@@ -129,6 +129,9 @@ Vi kan se at de individuelle tidsskridt hører sammen
 $$G_t\overset \cdot = R_{t+1}+\gamma G_{t+1}$$
 Dette fungerer for alle tidsskridt $t<T$ selv hvis termination opstår ved tidspunkt $t+1$ givet at $G_T=0$ er defineret.
 
+### Unified Notation for Episodic and Continuing Tasks
+
+
 
 
 ---
