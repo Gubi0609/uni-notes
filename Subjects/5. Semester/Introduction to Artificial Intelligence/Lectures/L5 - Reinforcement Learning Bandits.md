@@ -210,8 +210,15 @@ $$H_{t+1}(a)\overset \cdot = H_t(a)-\alpha(R_t-\bar R_t)\pi_t(a),\quad \forall a
 hvor $\alpha >0$ er en step-size parameter og $\bar R_t\in \mathbb R$ er _average af rewards op til, men ikke inklusiv tidspunktet $t$_.
 - $\bar R_t$ er en form for baseline, som vi sammenligner med.
 	- Hvis nuværende reward er højere end $\bar R_t$ bliver sandsynligheden for at tage action $A_t$ større i fremtiden
+	- De actions der ikke bliver taget rykker i modsat retning
 
 
+Herunder ses resultat fra gradient bandit algorithm med og uden en baseline på $\bar R_t\neq 0$.
+![[Pasted image 20261214105009.png]]
+
+### Associative Search (Contectual Bandits)
+Indtil videre har vi bare kigget på situationer hvor der ikke er nogen grund til at associere forskellige actiosn med forskellige situationer. Dette kaldes _nonassociative tasks_.
+- I disse
 
 
 
