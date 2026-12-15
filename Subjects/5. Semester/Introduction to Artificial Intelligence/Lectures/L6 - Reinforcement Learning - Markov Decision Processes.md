@@ -229,7 +229,5 @@ Man må altså derfor tit nøjes med løsninger der nærmer sig optimale funktio
 
 
 
-
-
 ---
 #lecture 
