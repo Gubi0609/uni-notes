@@ -310,5 +310,7 @@ Det skal forresten siges at det vi har kigget på har taget udgangspunkt i _dete
 ### Policy Iteration
 
 
+
+
 ---
 #lecture 
