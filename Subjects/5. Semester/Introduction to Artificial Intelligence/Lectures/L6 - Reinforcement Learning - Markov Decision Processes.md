@@ -227,6 +227,9 @@ For at løse Bellman optimality equation skal tre antagelser være sande:
 
 Man må altså derfor tit nøjes med løsninger der nærmer sig optimale funktioner $v_*$ og $q_*$.
 
+## Dynamic Programming
+
+
 
 
 ---
