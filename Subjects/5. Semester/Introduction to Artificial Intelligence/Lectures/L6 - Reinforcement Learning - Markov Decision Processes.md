@@ -261,7 +261,10 @@ Det kan siges at sekvensen $\{v_k\}$ konvergerer mod $v_\pi$ som $k\rightarrow \
 - Kaldes **iterative policy evaluation**
 
 For at producere $v_{k+1}$ fra $v_k$ bliver samme operation pålagt hver state $s$:
-- Den gamle værdi for $s$ erstattes af en ny værdi, der opnås fra de gamle værdier af de efterfølgende states af $s$ _og forventet immediate reward_ sammen med alle et-trins skift mulige under den policy der bliver 
+- Den gamle værdi for $s$ erstattes af en ny værdi, der opnås fra de gamle værdier af de efterfølgende states af $s$ _og forventet immediate reward_ sammen med alle et-trins skift mulige under den policy der bliver evalueret.
+- Kaldes **expected update**
+- Alle opdateringer gjort i DP algoritmer kaldes _expected_ updates fordi de er baseret på en forventning over alle mulige næste states i stedet for en sample next state.
+
 
 
 
