@@ -249,7 +249,14 @@ Husk at
 $$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t\, |\, S_t=s]=\sum_a \pi(a|s)\sum_{s',r}p(s', r|s,a)[r+\gamma v_\pi(s')],\quad \forall s\in \mathcal S$$
 hvor $\pi(a|s)$ er sandsynligheden for at tage action $a$ i state $s$ under policy $\pi$.
 
-Det garanteres a
+Det garanteres at $v_\pi$ eksisterer så længe $\gamma < 1$ eller der er garanteret en termination fra alle states under policy $\pi$.
+Hvis man kender systemets dynamik fuldstændig er ovenstående funktion et system af $|\mathcal S|$ simultane lineære ligninger i $|\mathcal S|$ ukendte..
+
+Vi kigger på en _sekvens af approksimerede value functions_ $v_0, v_1, v_2,...$ som hver mapper $\mathcal S^+$ til $\mathbb R$.
+- Start gæt $v_0$ vælges _arbirtrert_. (med undtagelse af at terminal state skal være $0$).
+- Hver følgende approksimering opnås ved at bruge ovenstående funktion for $v_\pi$ (Bellman equation) som en _update rule_.
+Vi kan så omskrive det til
+$$v_{k+1}(s)\overset \cdot = \mathbb E_
 
 
 
