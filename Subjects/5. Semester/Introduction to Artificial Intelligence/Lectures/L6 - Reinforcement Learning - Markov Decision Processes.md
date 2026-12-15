@@ -239,7 +239,19 @@ $$v_*(s)=\underset a \max \sum_{s',r}p(s'r|s,a)[r+\gamma v_*(s')],\quad \forall 
 $$q_*(s,a)=\sum_{s',r}p(s',r|s,a)[r+\gamma \underset a \max q_*(s',a')],\quad \forall s, s'\in \mathcal S,a\in \mathcal A$$
 > Optimal functions kan findes via DP
 
-DP algoritmer fås ved at lave Bellman equations om til _assignen_
+DP algoritmer fås ved at lave Bellman equations om til _assignments_. Det vil sige lave dem til _update rules_ ofr at forbedre approksimeringer af de ønskede value functions.
+
+### Policy Evaluation (Prediction)
+Vi kigger på hvordan man udregner state-value function $v_\pi$ for en arbirtrer policy $\pi$.
+- Kaldes **policy evaluation** elller _prediction problem_.
+
+Husk at
+$$v_\pi(s)\overset \cdot = \mathbb E_\pi[G_t\, |\, S_t=s]=\sum_a \pi(a|s)\sum_{s',r}p(s', r|s,a)[r+\gamma v_\pi(s')],\quad \forall s\in \mathcal S$$
+hvor $\pi(a|s)$ er sandsynligheden for at tage action $a$ i state $s$ under policy $\pi$.
+
+Det garanteres a
+
+
 
 
 ---
