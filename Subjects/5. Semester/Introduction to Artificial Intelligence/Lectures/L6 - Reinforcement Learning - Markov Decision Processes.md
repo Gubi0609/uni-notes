@@ -271,7 +271,11 @@ En in-place (brug et array og overskriv gamle værdier med det samme) version af
 Læg mærke til at algoritmen ikke stopper når vi har optimal policy (da det ville tage alt for lang tid) men når forskellen mellem gamle og nye estimat er tilpas småt.
 - Okay det virker lidt forvirrende så lad mig prøve at forklare: Vi sætter et threshold for hvornår vi synes vi er tæt nok på $\theta$. Til at starte med vil forskellen  $v-V(s)$ være stor, men når vi nærmer os den reelle value vil forskellen blive mindre, til den til sidst faktisk bliver negativ (fordi vi overskyder lidt). Her vil $\Delta=0$  være størst, og vi stopper så, da vi så har nærmet os optimal policy tilstrækkeligt.
 
+Vi kan se hvordan iterative policy evaluation virker på en grid world her (grå er terminal)
+![[Pasted image 20261215105620.png]]
 
+### Policy Improvement
+Grunden til at vi finder value function for en policy er så vi nemmere kan finde _bedre policies_.
 
 
 ---
