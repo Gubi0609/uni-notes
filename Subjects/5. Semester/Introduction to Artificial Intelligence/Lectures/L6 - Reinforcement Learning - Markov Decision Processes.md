@@ -333,7 +333,9 @@ I teorien stopper value iteration først (ligesom policy evaluation) efter uende
 Sådan set _kombinerer_ value iteration i hver af dens sweeps et sweep af _policy evaluation_ og et sweep af _policy improvement_.
 
 ### Asynchronous Dynamic Programming
+Det største problem ved de metoder vi har nævnt her er at de skal lave operationer på _hele state set_ af MDP. Hvis vores problem har et tilpas stort state set (f.eks. backgammon der har $10^{20}$ states) ville de tage ufattelig lang tid at gennemføre DP på dette.
 
+Asynchronous DP algoritmer opdaterer values for states i en hvilken somhelst rækkefølge de vil og ud fra de værdier der er tilgængelige på det givne tidspunkt.
 
 
 ---
