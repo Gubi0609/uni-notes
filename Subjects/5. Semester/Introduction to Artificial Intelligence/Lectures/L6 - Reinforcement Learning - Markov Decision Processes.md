@@ -308,7 +308,9 @@ Det skal forresten siges at det vi har kigget på har taget udgangspunkt i _dete
 - Derfra skal det også siges at for nogle states $s$ er det muligt at der er flere actions der medfører maksimum. Det kan for eksempel ses på ovenstående billede, hvor nogle felter har to pile i sig. I stokastiske policies behøver vi ikke udelukke den ene, men begge står frit åbent.
 
 ### Policy Iteration
-
+Ved at forbedre $\pi$ ved brug af $v_\pi$ får vi en bedre policy $\pi'$. Vi kan så finde $v_{\pi'}$ og gentage processen for at få $\pi''$.
+Vi får så en sekvens af at forbedre policies og value functions
+$$\pi_i\overset E\rightarrow v_{\pi_0}\overset I \rightarrow \pi_1 \overset E \rightarrow v_{\pi_1}\overset I \rightarrow \pi_2 \overset E \rightarrow ... \$$
 
 
 
