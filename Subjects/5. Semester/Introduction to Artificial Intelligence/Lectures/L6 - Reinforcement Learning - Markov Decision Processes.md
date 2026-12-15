@@ -327,8 +327,12 @@ Det kan skrives som en simpel update operation som kombinerer policy improvement
 $$v_{k+1}(s)\overset \cdot = \underset a \max \mathbb E[R_{t+1}+\gamma v_k(S_{t+1})\, | \, S_t=s,A_t=a]=\underset a \max \sum_{s', r} p(s', r|s,a)[r+\gamma v_k(s')],\quad \forall s\in \mathcal S$$
 For en arbitrer $v_0$ kan sekvensen $\{v_k\}$ vises at konvergere til $v_*$ under samme forhold som garanterer at $v_*$ findes.
 
+I teorien stopper value iteration først (ligesom policy evaluation) efter uendelig mange iterationer at have konvergeret til præcis $v_*$. I praksis gør vi dog ligesom de forrige algoritmer og lader den stoppe, når forskellen mellem gammelt og nyt estimat er småt nok.
+![[Pasted image 20261215161521.png]]
 
+Sådan set _kombinerer_ value iteration i hver af dens sweeps et sweep af _policy evaluation_ og et sweep af _policy improvement_.
 
+### Asynchronous Dynamic Programming
 
 
 
