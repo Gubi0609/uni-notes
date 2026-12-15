@@ -276,6 +276,14 @@ Vi kan se hvordan iterative policy evaluation virker på en grid world her (grå
 
 ### Policy Improvement
 Grunden til at vi finder value function for en policy er så vi nemmere kan finde _bedre policies_.
+Lad os sige vi har en value function $v_\pi$ for en arbitrer deterministisk policy $\pi$. Vi vil så gerne vide for nogen states $s$ om vi burde ændre vores policy til deterministisk at vælge en action $a\neq\pi(s)$.
+Vi ved hvor godt det er at følge vores nuværende policy (det er $v_\pi$) men vil gerne vide om det er bedre at ændre til den nye policy.
+- En måde at gøre det på er at vælge $a$ i state $s$ og derefter følge den gamle policy $\pi$.
+Værdien af denne opførsel er
+$$q_\pi(s,a)\overset \cdot = \mathbb E[R_{t+1}+\gamma v_\pi(S_{t+1})\, |\, S_t=s, A_t=a]=\sum_{s',r}p(s',r|s,a)[r+\gamma v_\pi(s')]$$
+Det vi leder efter er så om dette er større end eller mindre end $v_pi(s)$.
+- Hvis det er større (det vil sige bedre) at vælge $a$ i $s$ og derefter følge $\pi$, kunne man forvente at det _altid ville være bedre_ at vælge $a$ i $s$.
+- Fra dette kan det så siges at den nye policy der vælger $a$ i $s$ er bedre end de
 
 
 ---
