@@ -338,8 +338,8 @@ Det største problem ved de metoder vi har nævnt her er at de skal lave operati
 Asynchronous DP algoritmer opdaterer values for states i en hvilken somhelst rækkefølge de vil og ud fra de værdier der er tilgængelige på det givne tidspunkt.
 - For at konvergere skal _alle values af alle states opdateres_ løbende. Altså kan algoritmen ikke bare lade en værdi ligge.
 
-### Generalized Policy Iteration
-
+### Generalized Policy Iteration (GPI)
+![[Pasted image 20261215202858.png]]
 
 
 
