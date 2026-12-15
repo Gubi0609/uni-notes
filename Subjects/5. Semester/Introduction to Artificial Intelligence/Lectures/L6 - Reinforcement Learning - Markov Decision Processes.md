@@ -283,7 +283,14 @@ Værdien af denne opførsel er
 $$q_\pi(s,a)\overset \cdot = \mathbb E[R_{t+1}+\gamma v_\pi(S_{t+1})\, |\, S_t=s, A_t=a]=\sum_{s',r}p(s',r|s,a)[r+\gamma v_\pi(s')]$$
 Det vi leder efter er så om dette er større end eller mindre end $v_pi(s)$.
 - Hvis det er større (det vil sige bedre) at vælge $a$ i $s$ og derefter følge $\pi$, kunne man forvente at det _altid ville være bedre_ at vælge $a$ i $s$.
-- Fra dette kan det så siges at den nye policy der vælger $a$ i $s$ er bedre end de
+- Fra dette kan det så siges at den nye policy der vælger $a$ i $s$ er bedre end den gamle policy der ikke gjorde.
+- Dette er et special case af det, der kaldes **policy improvement theorem**
+	- Dette kan formaliseres i to ligninger hvor $\pi$ og $\pi'$ er to forskellige policies, hvoraf $\pi'$ er afledt af $\pi$. ($\pi'=\pi$ bortset fra $\pi'(s)=a\neq \pi(s)$)
+$$q_\pi(s,\pi'(s))\geq v_\pi(s)\quad \text{ og }\quad v_{\pi'}(s)\geq v_\pi(s),\quad \forall s\in\mathcal S$$
+- Så kan vi altså sige at $\pi'$ er bedre end eller ligmed $\pi$.
+- Ydermere, hvis der er en ulighed i første ligning ved en hvilken som helst state, så må der også være det ved samme state i den anden ligning.
+
+
 
 
 ---
