@@ -290,7 +290,12 @@ $$q_\pi(s,\pi'(s))\geq v_\pi(s)\quad \text{ og }\quad v_{\pi'}(s)\geq v_\pi(s),\
 - Så kan vi altså sige at $\pi'$ er bedre end eller ligmed $\pi$.
 - Ydermere, hvis der er en ulighed i første ligning ved en hvilken som helst state, så må der også være det ved samme state i den anden ligning.
 
-
+Vi har nu kigget på at ændre en action i én state ved at evaluere ens policy. Kunne det ikke være smart at kunne gøre det i _alle states_? Det kunne vi gøre ved at vælge den action der ser bedst ud i følge $q_\pi(s,a)$ i hver state.
+- Med andre ord: at finde den nye _greedy_ policy $\pi'$ givet af
+$$\pi'(s)\overset \cdot = \underset a \max q_\pi(s,a)$$
+(se ovenstående formler for $q_\pi$ for udvidet version)
+hvor $\max_a$ er value af $a$ hvor udtrykket der følger efter er maksimeret.
+- Altså tager denne greedy policy det valg der ser bedst ud _i det korte løb_ (et-trins lookahead) .
 
 
 ---
