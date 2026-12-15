@@ -302,7 +302,12 @@ Hvis vi antager at den nye policy er lige så god, men ikke bedre end den nye po
 $$v_{\pi'}(s)=\underset a \max \mathbb E[R_{t+1}+\gamma v_{\pi'}(S_{t+1})\, |\, S_t =s, A_t=a]=\underset a \max \sum_{s',r}p(s',r|s,a)[r+\gamma v_{pi'}(s')],\quad \forall s\in \mathcal S$$
 Vi lægger mærke til at _dette er Bellman optimality equation_. Derfor må $v_{\pi'}$ være $v_*$ og både $\pi$ og $\pi'$ må være _optimal policies_.
 Policy improvement må altså derfor give også en bedre policy bortset fra de tilfælde hvor den _originale policy allerede er optimal_.
-- Læg mærke til at det jo kun var fordi $v_\pi=v_{\pi}
+- Læg mærke til at det jo kun var fordi $v_\pi=v_{\pi'}$ at både $\pi$ og $\pi'$ var optimal policies.
+
+Det skal forresten siges at det vi har kigget på har taget udgangspunkt i _deterministiske policies_, men kan lige så let overføres til _stoastiske policies_.
+- Derfra skal det også siges at for nogle states $s$ er det muligt at der er flere actions der medfører maksimum. Det kan for eksempel ses på ovenstående billede, hvor nogle felter har to pile i sig. I stokastiske policies behøver vi ikke udelukke den ene, men begge står frit åbent.
+
+### Policy Iteration
 
 
 ---
