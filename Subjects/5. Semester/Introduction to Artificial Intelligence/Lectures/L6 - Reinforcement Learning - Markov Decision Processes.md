@@ -314,7 +314,10 @@ $$\pi_i\overset E\rightarrow v_{\pi_0}\overset I \rightarrow \pi_1 \overset E \r
 hvor $\overset E\rightarrow$ er en _evaluation_ og $\overset I \rightarrow$ er en _policy improvement_.
 Hver policy er garanteret at være en forbedrelse af den forrige (medmindre den allerede er optimal).
 - Eftersom miljøet har _Markov Property_ er systemet en MDP. En finite MDP har et afgrænset antal determinisitkse policies. Derfor må processen konvergere mod en optimal policy og den optimale value function i et afgrænset antal iterationer.
+- Dette kaldes **policy iteration**
 
+En algoritme af policy iteration er givet i nedenstående boks. Læg mærke til at hver policy evaluation startes med value function fra forrige policy. Dette gør at det konvergerer mod optimal policy hurtigere
+![[Pasted image 20261215154332.png]]
 
 
 
