@@ -268,6 +268,9 @@ For at producere $v_{k+1}$ fra $v_k$ bliver samme operation pålagt hver state $
 En in-place (brug et array og overskriv gamle værdier med det samme) version af _iterative policy evaluation_ kan ses her
 ![[Pasted image 20261215104718.png]]
 
+Læg mærke til at algoritmen ikke stopper når vi har optimal policy (da det ville tage alt for lang tid) men når forskellen mellem gamle og nye estimat er tilpas småt.
+- Okay det virker lidt forvirrende så lad mig prøve at forklare: Vi sætter et threshold for hvornår vi synes vi er tæt nok på $\theta$. Til at starte med vil forskellen  $v-V(s)$ være stor, men når vi nærmer os den reelle value vil forskellen blive mindre, til den til sidst faktisk bliver negativ (fordi vi overskyder lidt). Her vil $\Delta=0$  være størst, og vi stopper så, da vi så har nærmet os optimal policy tilstrækkeligt.
+
 
 
 
