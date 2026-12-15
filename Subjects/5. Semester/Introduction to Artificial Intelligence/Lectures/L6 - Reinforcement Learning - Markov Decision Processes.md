@@ -265,6 +265,9 @@ For at producere $v_{k+1}$ fra $v_k$ bliver samme operation pålagt hver state $
 - Kaldes **expected update**
 - Alle opdateringer gjort i DP algoritmer kaldes _expected_ updates fordi de er baseret på en forventning over alle mulige næste states i stedet for en sample next state.
 
+En in-place (brug et array og overskriv gamle værdier med det samme) version af _iterative policy evaluation_ kan ses her
+![[Pasted image 20261215104718.png]]
+
 
 
 
