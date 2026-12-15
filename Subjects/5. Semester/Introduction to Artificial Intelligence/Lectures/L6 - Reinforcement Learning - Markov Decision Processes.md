@@ -268,8 +268,8 @@ For at producere $v_{k+1}$ fra $v_k$ bliver samme operation pålagt hver state $
 En in-place (brug et array og overskriv gamle værdier med det samme) version af _iterative policy evaluation_ kan ses her
 ![[Pasted image 20261215104718.png]]
 
-Læg mærke til at algoritmen ikke stopper når vi har optimal policy (da det ville tage alt for lang tid) men når forskellen mellem gamle og nye estimat er tilpas småt.
-- Okay det virker lidt forvirrende så lad mig prøve at forklare: Vi sætter et threshold for hvornår vi synes vi er tæt nok på $\theta$. Til at starte med vil forskellen  $v-V(s)$ være stor, men når vi nærmer os den reelle value vil forskellen blive mindre, til den til sidst faktisk bliver negativ (fordi vi overskyder lidt). Her vil $\Delta=0$  være størst, og vi stopper så, da vi så har nærmet os optimal policy tilstrækkeligt.
+Læg mærke til at algoritmen ikke stopper når vi har optimal policy, men når forskellen mellem gamle og nye estimat er tilpas småt.
+- Okay det virker lidt forvirrende så lad mig prøve at forklare: Vi sætter et threshold for hvornår vi synes vi er tæt nok på $\theta$. Til at starte med vil forskellen  $v-V(s)$ være stor, men når vi nærmer os den reelle value vil forskellen blive mindre og mindre,  Her vil $\Delta<\theta$ , og vi stopper så, da vi så har nærmet os optimal policy tilstrækkeligt.
 
 Vi kan se hvordan iterative policy evaluation virker på en grid world her (grå er terminal)
 ![[Pasted image 20261215105620.png]]
@@ -319,7 +319,10 @@ Hver policy er garanteret at være en forbedrelse af den forrige (medmindre den 
 En algoritme af policy iteration er givet i nedenstående boks. Læg mærke til at hver policy evaluation startes med value function fra forrige policy. Dette gør at det konvergerer mod optimal policy hurtigere
 ![[Pasted image 20261215154332.png]]
 
+For at forstå hvorfor vi stopper når $\Delta <\theta$ så kig på ovenstående algoritme.
 
+### Value Iteration
+_Value iteration_ er når policy evaluation stoppes efter blot ét trin.
 
 
 
