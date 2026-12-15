@@ -234,7 +234,12 @@ Dynamic Programming (DP) omhandler en samling af algoritmer der kan bruges til a
 
 DP ideen kan bruges på problemer med continuous state og action spaces, men præcise løsninger kan kun opnås i specifikke cases.
 
+Når man har fundet optimal state-value funktion $v_*(s)$ og optimal action-value funktion $q_*$ via **Bellman** kan man nemt finde _optimal policy_.
+$$v_*(s)=\underset a \max \sum_{s',r}p(s'r|s,a)[r+\gamma v_*(s')],\quad \forall s, s'\in \mathcal S,a\in \mathcal A$$
+$$q_*(s,a)=\sum_{s',r}p(s',r|s,a)[r+\gamma \underset a \max q_*(s',a')],\quad \forall s, s'\in \mathcal S,a\in \mathcal A$$
+> Optimal functions kan findes via DP
 
+DP algoritmer fås ved at lave Bellman equations om til _assignen_
 
 
 ---
