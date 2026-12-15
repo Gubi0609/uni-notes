@@ -310,7 +310,12 @@ Det skal forresten siges at det vi har kigget på har taget udgangspunkt i _dete
 ### Policy Iteration
 Ved at forbedre $\pi$ ved brug af $v_\pi$ får vi en bedre policy $\pi'$. Vi kan så finde $v_{\pi'}$ og gentage processen for at få $\pi''$.
 Vi får så en sekvens af at forbedre policies og value functions
-$$\pi_i\overset E\rightarrow v_{\pi_0}\overset I \rightarrow \pi_1 \overset E \rightarrow v_{\pi_1}\overset I \rightarrow \pi_2 \overset E \rightarrow ... \$$
+$$\pi_i\overset E\rightarrow v_{\pi_0}\overset I \rightarrow \pi_1 \overset E \rightarrow v_{\pi_1}\overset I \rightarrow \pi_2 \overset E \rightarrow ... \overset I \rightarrow \pi_*\overset E \rightarrow v_*$$
+hvor $\overset E\rightarrow$ er en _evaluation_ og $\overset I \rightarrow$ er en _policy improvement_.
+Hver policy er garanteret at være en forbedrelse af den forrige (medmindre den allerede er optimal).
+- Eftersom miljøet har _Markov Property_ er systemet en MDP. En finite MDP har et afgrænset antal determinisitkse policies. Derfor må processen konvergere mod en optimal policy og den optimale value function i et afgrænset antal iterationer.
+
+
 
 
 
