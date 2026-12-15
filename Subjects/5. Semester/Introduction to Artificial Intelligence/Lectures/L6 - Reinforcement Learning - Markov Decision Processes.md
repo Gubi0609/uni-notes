@@ -295,7 +295,14 @@ Vi har nu kigget på at ændre en action i én state ved at evaluere ens policy.
 $$\pi'(s)\overset \cdot = \underset a \max q_\pi(s,a)$$
 (se ovenstående formler for $q_\pi$ for udvidet version)
 hvor $\max_a$ er value af $a$ hvor udtrykket der følger efter er maksimeret.
-- Altså tager denne greedy policy det valg der ser bedst ud _i det korte løb_ (et-trins lookahead) .
+- Altså tager denne greedy policy det valg der ser bedst ud _i det korte løb_ (et-trins lookahead) i følge $v_\pi$.
+- At lave en ny policy ved at gøre den gamle _greedy_ i følge value function af den originale policy kaldes **policy improvement**.
+
+Hvis vi antager at den nye policy er lige så god, men ikke bedre end den nye policy, så følger at $v_\pi=v_{\pi'}$ og derfra følger at
+$$v_{\pi'}(s)=\underset a \max \mathbb E[R_{t+1}+\gamma v_{\pi'}(S_{t+1})\, |\, S_t =s, A_t=a]=\underset a \max \sum_{s',r}p(s',r|s,a)[r+\gamma v_{pi'}(s')],\quad \forall s\in \mathcal S$$
+Vi lægger mærke til at _dette er Bellman optimality equation_. Derfor må $v_{\pi'}$ være $v_*$ og både $\pi$ og $\pi'$ må være _optimal policies_.
+Policy improvement må altså derfor give også en bedre policy bortset fra de tilfælde hvor den _originale policy allerede er optimal_.
+- Læg mærke til at det jo kun var fordi $v_\pi=v_{\pi}
 
 
 ---
