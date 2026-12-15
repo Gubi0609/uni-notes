@@ -228,6 +228,11 @@ For at løse Bellman optimality equation skal tre antagelser være sande:
 Man må altså derfor tit nøjes med løsninger der nærmer sig optimale funktioner $v_*$ og $q_*$.
 
 ## Dynamic Programming
+Dynamic Programming (DP) omhandler en samling af algoritmer der kan bruges til at _udregne optimal policies_ givet en perfekt model af miljøet som en MDP.
+- Klassisk DP bruges ikke super meget fordi de har en antagelse af en perfekt model og fordi de koster meget computer kraft.
+- Stadig teoretisk vigtige
+
+DP ideen kan bruges på problemer med continuous state og action spaces, men præcise løsninger kan kun opnås i specifikke cases.
 
 
 
