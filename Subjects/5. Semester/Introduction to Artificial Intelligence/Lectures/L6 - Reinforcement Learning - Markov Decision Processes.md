@@ -342,6 +342,12 @@ Asynchronous DP algoritmer opdaterer values for states i en hvilken somhelst ræ
 ![[Pasted image 20261215202858.png]]
 
 
+### Efficiency of DP
+Er ikke særlig praktisk for større problemer, men sammenlignet med andre metoder for at løse MDP's så er DP ret effektivt.
+- Tiden det tager at finde en optimal policy via DP er _i worst case_ polynomial i antal af states og actions
+
+Linear programming metoder kan bruges i stedet for DP til at løse MDP's, og er i nogle tilfælde hurtigere end DP.
+
 
 ---
 #lecture 
