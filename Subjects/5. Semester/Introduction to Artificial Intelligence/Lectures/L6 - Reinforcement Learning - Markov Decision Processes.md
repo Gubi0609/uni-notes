@@ -322,7 +322,9 @@ En algoritme af policy iteration er givet i nedenstående boks. Læg mærke til 
 For at forstå hvorfor vi stopper når $\Delta <\theta$ så kig på ovenstående algoritme.
 
 ### Value Iteration
-_Value iteration_ er når policy evaluation stoppes efter blot ét trin.
+_Value iteration_ er når policy evaluation trinnet af ovenstående policy iteration stoppes efter blot ét trin. (en opdatering af hver state)
+Det kan skrives som en simpel update operation som kombinerer policy improvement og afkortet policy evaluation trin
+$$v_{k+1}(s)\overset \cdot = \underset a \max \mathbb E[R_{t+1}+\gamma v_k(S_{t+1})\, | \,]
 
 
 
