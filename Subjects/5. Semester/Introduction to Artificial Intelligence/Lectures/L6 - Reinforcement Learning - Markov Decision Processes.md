@@ -256,8 +256,12 @@ Vi kigger på en _sekvens af approksimerede value functions_ $v_0, v_1, v_2,...$
 - Start gæt $v_0$ vælges _arbirtrert_. (med undtagelse af at terminal state skal være $0$).
 - Hver følgende approksimering opnås ved at bruge ovenstående funktion for $v_\pi$ (Bellman equation) som en _update rule_.
 Vi kan så omskrive det til
-$$v_{k+1}(s)\overset \cdot = \mathbb E_
+$$v_{k+1}(s)\overset \cdot = \mathbb E_\pi[R_{t+1}+\gamma v_k(S_{t+1})\, |\, S_t=s]=\sum_a \pi(a|s)\sum_{s',r}p(s',r|s,a)[r+\gamma v_k(s')],\quad \forall s,s'\in \mathcal S$$
+Det kan siges at sekvensen $\{v_k\}$ konvergerer mod $v_\pi$ som $k\rightarrow \infty$ under samme forhold som garanterer $v_\pi$.
+- Kaldes **iterative policy evaluation**
 
+For at producere $v_{k+1}$ fra $v_k$ bliver samme operation pålagt hver state $s$:
+- Den gamle værdi for $s$ erstattes af en ny værdi, der opnås fra de gamle værdier af de efterfølgende states af $s$ _og forventet immediate reward_ sammen med alle et-trins skift mulige under den policy der bliver 
 
 
 
