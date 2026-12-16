@@ -130,7 +130,18 @@ Vi kan godt nok ikke have uendeligt mange episoder, men hvis vi beholder vores e
 
 ### Monte Carlo Control _without Exploring Starts_
 For at undgå exploring starts er den eneste generelle metode at sørge for at _alle actions vælges uendeligt ofte_ at agenten blvier ved med at vælge dem.
-- **On-policy metoder**: Forsøger at evaluere eller forbedre 
+- **On-policy metoder**: Forsøger at evaluere eller forbedre den policy som bruges til at tage beslutninger
+- **Off-policy metoder:** Evaluerer eller forbedre en _policy der er anderledes_ fra den som bruges til at genere dataen.
+
+Ovenstående _Monte Carlo ES_ er _on-policy_.
+
+Vi vil gerne finde en _on-policy_ der _ikke bruger ES_.
+
+I on-policy metoder er _policy ofte **soft**_.
+- Det vil sige $\pi(a|s)>0, \quad \forall s\in \mathcal S,a\in \mathcal A(s)$.
+- Rykker dog tættere og _tættere_ på en _deterministisk optimal policy_.
+
+En mulighed til ovenstående er _epsilon-greedy_ ($\varepsilon$-greedy) policies
 
 
 
