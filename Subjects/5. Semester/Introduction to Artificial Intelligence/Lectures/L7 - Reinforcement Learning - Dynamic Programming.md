@@ -240,6 +240,9 @@ Herunder ses algoritmen for _episode-til-episode inkremental Monte Carlo policy 
 Algoritmen er for _off-policy case der bruger weighted importance sampling_, men kan overføres til on-policy case ved bare at vælge target og behaviour policies til at være den samme ($\pi=b$) og at $W=1$ altid.
 Approksimeringen $Q$ konvergerer mod $q_\pi$, mens actions vælges ifølge en (muligivis) anderledes policy $b$.
 
+### Off-policy Monte Carlo Control
+
+
 
 ---
 #lecture 
