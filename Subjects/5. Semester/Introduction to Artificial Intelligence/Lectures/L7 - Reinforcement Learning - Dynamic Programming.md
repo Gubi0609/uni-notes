@@ -73,6 +73,11 @@ En vigtig forskel mellem DP og Monte Carlo er at Monte Carlo estimater for hver 
 
 Fordi Monte Carlo estimater for states ikke bygger på andre states, kan Monte Carlo fokusere på nogle states man synes er vigtige, og derved ikke behøve at beregne estimater for values for andre ligegyldige states.
 
+### Monte Carlo Estimation of Action Values
+Hvis man ikke har adgang til en model er det især brugbart at estimare _actions values_ (value af state-action par) i stedet for blot state values.
+- Hvis man har en model kan man bare se på de(n) næste state(s) og vælge den action der ser bedst ud.
+- Hvis man ikke har en model må man beskrive hvilken action er bedst i hver state.
+
 
 
 
