@@ -146,6 +146,8 @@ En mulighed til ovenstående er _epsilon-greedy_ ($\varepsilon$-greedy) policies
 Vi kan nu skrive en _On-policy first visit MC_ (for $\varepsilon$-soft) algoritme ved at bruge GPI ideer og rykke vores policy _mod greedy_ men altså ikke hele vejen (hvilket er derfor vi har $\varepsilon$).
 ![[Pasted image 20261216142456.png]]
 
+Igen kan vi bruge policy improvement theorem (se [[RLbook2020.pdf#page=123|bunden af side 101]]) til at vise at $\pi'\geq \pi$ og derved $v_{\pi'}(s)\geq v_\pi(s)$.
+
 
 
 
