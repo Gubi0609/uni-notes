@@ -40,7 +40,16 @@ Monte Carlo sampler og tager gennemsnit af _returns_ for hver _state-action_-par
 Fordi action valg er en del af læring, bliver problemet _nonstationary_ set fra tidligere states.
 - For at løse dette gør vi brug af GPI [[L6 - Reinforcement Learning - Markov Decision Processes#Generalized Policy Iteration (GPI)]]
 - I stedet for at udregne value functions fra viden om MDP (som ved DP) _lærer_ vi nu value functions ud fra sample returns med MDP'en.
+- Value functions og de dertilhørende policies interagerer ligesom i GPI stadigvæk for at optimere hele tiden.
 
+### Monte Carlo Prediction
+Vi vil gerne lære _state-value function_ for en given policy.
+- Value af en state er expected return (forventet samlet fremtidige discounted reward) startende fra den state.
+- En simpel måde at estimere det på er bare at tage gennemsnit af returns observeret efter at have besøgt den state.
+	- Som flere returns opleves, burde den gennemsnitlige værdi konvergere mod den forventede værdi.
+
+Vi vil finde $v_\pi(s)$ (value af en state $s$ under policy $\pi$). Hver gang vi støder på $s$ kaldes et _visit_ til $s$.
+- $s$ kan sagtens 
 
 
 
