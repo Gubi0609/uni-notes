@@ -125,7 +125,12 @@ Policy improvement theorem gælder så for det ovenstående (se [[RLbook2020.pdf
 På den måde kan Monte Carlo metoder bruges til at finde _optimal policy kun givet sample episodes_ og ingen anden kendskab til miljøets dynamik.
 - **Givet at vi har exploring starts og at policy evaluation har uendeligt mange episoder**
 
-Vi kan godt nok ikke have uendeligt mange episoder, men hvis vi beholder vores exploring starts for nu, kan vi skrive en algoritme for **Monte Carlo** med **ex
+Vi kan godt nok ikke have uendeligt mange episoder, men hvis vi beholder vores exploring starts for nu, kan vi skrive en algoritme for **Monte Carlo** med **Exploring Starts**
+![[Pasted image 20261216132111.png]]
+
+### Monte Carlo Control _without Exploring Starts_
+For at undgå exploring starts er den eneste generelle metode at sørge for at _alle actions vælges uendeligt ofte_ at agenten blvier ved med at vælge dem.
+- **On-policy metoder**: Forsøger at evaluere eller forbedre 
 
 
 
