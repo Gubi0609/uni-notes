@@ -151,5 +151,8 @@ Igen kan vi bruge policy improvement theorem (se [[RLbook2020.pdf#page=123|bunde
 ### Off-policy Prediction via Importance Sampling
 
 
+
+
+
 ---
 #lecture 
