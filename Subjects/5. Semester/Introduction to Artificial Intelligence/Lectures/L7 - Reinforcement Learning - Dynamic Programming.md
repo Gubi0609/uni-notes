@@ -35,7 +35,13 @@ Monte Carlo methods er en måde at løse reinforcement learning baseret på _gen
 Først når en episode er færdig opdateres value estimater og policies.
 - Er så inkrementel i en _episode-til-episode_ men ikke i en step-til-step (online) sans.
 
-Monte Carlo sampler og tager gennemsnit af _returns_ for hver _state-action_-par (lidt ligesom bandit metoderne ([[L5 - Reinforcement Learning Bandits]]) der tager sa)
+Monte Carlo sampler og tager gennemsnit af _returns_ for hver _state-action_-par (lidt ligesom bandit metoderne ([[L5 - Reinforcement Learning Bandits]]) der tager gennemsnit af return for hver action.)
+
+Fordi action valg er en del af læring, bliver problemet _nonstationary_ set fra tidligere states.
+- For at løse dette gør vi brug af GPI [[L6 - Reinforcement Learning - Markov Decision Processes#Generalized Policy Iteration (GPI)]]
+- I stedet for at udregne value functions fra viden om MDP (som ved DP) _lærer_ vi nu value functions ud fra sample returns med MDP'en.
+
+
 
 
 ---
