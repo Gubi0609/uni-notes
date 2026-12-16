@@ -29,6 +29,13 @@ At lære fra simulering er også kraftfuldt, men kræver at man har en model af 
 - Simuleringen behøver dog ikke at skulle udregne og genere sandsynlighederne for forskellige transitions, men skal bare lave sample transitions.
 	- DP skal for eksempel bruge sandsynlighed af transitions
 
+Monte Carlo methods er en måde at løse reinforcement learning baseret på _gennemsnit af sample returns_.
+- Vi kigger kun på Monte Carlo for _episodic tasks_.
+
+Først når en episode er færdig opdateres value estimater og policies.
+- Er så inkrementel i en _episode-til-episode_ men ikke i en step-til-step (online) sans.
+
+Monte Carlo sampler og tager gennemsnit af _returns_ for hver _state-action_-par (lidt ligesom bandit metoderne ([[L5 - Reinforcement Learning Bandits]]) der tager sa)
 
 
 ---
