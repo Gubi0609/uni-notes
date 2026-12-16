@@ -62,6 +62,12 @@ Begge metoder konvergerer mod $v_\pi(s)$ som antallet af visits (eller first vis
 
 Monte Carlo er oftest nemmere end DP fordi vi ikke skal udregne sandsynligheder for forskellige states. Disse udregninger kan desuden ofte være fejlbare og svære at udregne.
 
+En form for backup diagram for Monte Carlo methods kan ses her
+![[Pasted image 20261216102337.png]]
+
+Vi lægger mærke til den tydelige forskel fra DP backup diagrammer, der have flere grene og viste alle mulige transitions, mens dette diagram kun viser de transitions der samples. Vi ser også at Monte Carlo diagrammet går hele vejen til terminal state, mens DP diagrammet kun viste one-step transitions.
+
+En vigtig forskel mellem DP og Monte Carlo er at Monte Carlo estimater for hver states er _uafhængige_
 
 
 
