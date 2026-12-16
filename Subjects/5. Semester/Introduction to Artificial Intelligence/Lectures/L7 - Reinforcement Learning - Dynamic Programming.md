@@ -67,7 +67,14 @@ En form for backup diagram for Monte Carlo methods kan ses her
 
 Vi lægger mærke til den tydelige forskel fra DP backup diagrammer, der have flere grene og viste alle mulige transitions, mens dette diagram kun viser de transitions der samples. Vi ser også at Monte Carlo diagrammet går hele vejen til terminal state, mens DP diagrammet kun viste one-step transitions.
 
-En vigtig forskel mellem DP og Monte Carlo er at Monte Carlo estimater for hver states er _uafhængige_
+En vigtig forskel mellem DP og Monte Carlo er at Monte Carlo estimater for hver states er _uafhængige_ af andre states.
+- I DP bygger estimatet for en state på andre states.
+- Altså _bootstrapper_ Monte Carlo _ikke_.
+
+Fordi Monte Carlo estimater for states ikke bygger på andre states, kan Monte Carlo fokusere på nogle states man synes er vigtige, og derved ikke behøve at beregne estimater for values for andre ligegyldige states.
+
+
+
 
 
 
