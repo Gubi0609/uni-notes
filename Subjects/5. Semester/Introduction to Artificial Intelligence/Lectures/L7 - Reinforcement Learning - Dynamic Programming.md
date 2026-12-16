@@ -83,6 +83,13 @@ Det primære mål for Monte Carlo metoder er så at estimere $q_*$.
 - For at gøre dette må vi kunne lave _policy evaluation for action values_.
 - Altså skal vi estimere $q_\pi(s,a)$, som er expected return når man starter i state $s$, tager action $a$ og derefter følger policy $\pi$.
 
+Monte Carlo metoderne for estimering af action values er nærmest det samme som dem for state values ([[#Monte Carlo Prediction|ovenover]]) bortset fra at vi nu snakker om _besøg til state-action par_ i stedet for blot en state.
+- Det siges at et state action par $s,a$ er besøgt i en episode, hvis state $s$ besøges og action $a$ tages.
+- Ligesom før er der **Every-visit MC** og **First-visit MC**
+	- First visit: Man tager kun højde for første gang et state-action par $s,a$ besøges i en episode.
+	- Every visit: Man tager højde for alle gange et state-action par $s,a$ besøges i en episode.
+- Metoderne _konvergerer kvadratisk_ ligesom før til den forventede værdi som antallet af visits ti
+
 
 
 
