@@ -150,7 +150,16 @@ Igen kan vi bruge policy improvement theorem (se [[RLbook2020.pdf#page=123|bunde
 
 ### Off-policy Prediction via Importance Sampling
 Alle learning control methods står overfor et dilemma: De vil gerne _lære action values_ afhængigt af efterfølgende _optimal opførsel_, men de må opføre sig _ikke-optimalt_ for at _udforske_ alle actions (for at finde den optimale action).
--
+- Den foregående on-policy løsning er et kompromis, da den lærer action values for en næsten-optimal policy, som stadig udforsker.
+- En anden løsning er at bruge _to policies_
+	- Én policy, som læres og som ender med at blive _optimal policy_
+		- **Target policy**
+	- Og én policy som er mere _udforskende_ og bruges til at generere opførsel/data.
+		- **Behaviour policy**
+
+Det hedder _off_-policy fordi man lærer fra data der er _off vores target policy_.
+
+Off-policy metoder er ofte langsommere til at konvergere, fordi dataen er fra en anden policy end target policy.
 
 
 
