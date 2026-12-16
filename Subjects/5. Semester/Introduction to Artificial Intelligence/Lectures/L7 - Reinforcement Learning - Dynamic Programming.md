@@ -173,6 +173,10 @@ For at kunne bruge $b$ til at estimere values for $\pi$ må det gælde at _hver 
 
 I control er target policy typisk en _deterministisk greedy policy_ med henhold til de nuværende estimater for action-value function.
 
+Næsten alle off-policy metoder bruger **importance sampling** som er en generel teknik til at estimere forventede values under en distribution givet samples fra en anden.
+- Vi gør det ved at _vægte returns_ i henhold til relativ sandsynligheder af at deres trajectories opstår under både target og behaviour policies.
+	- Dette kaldes **importance sampling ratio**
+
 
 
 
