@@ -112,7 +112,15 @@ Vi har altså hele tiden en approksimeret policy og en approksimeret value funct
 
 Vi kigger på en Monte Carlo version af _policy iteration_. Vi skifter mellem at _evaluere_ og _improve/forbedre_ vores policy.
 Vi starter med en arbitrer policy $\pi_0$
-$$\pi_0\overset E \rightarrow q_{\pi_0}\overset I \rightarrow \pi_1\overset E \rightarrow q_{\pi_1}\overset I \rightarrow \pi_2\overset E \rightarrow ... \overset I \rightarrow \pi_0\overset E \rightarrow q_{\pi_0}\overset I \rightarrow
+$$\pi_0\overset E \rightarrow q_{\pi_0}\overset I \rightarrow \pi_1\overset E \rightarrow q_{\pi_1}\overset I \rightarrow \pi_2\overset E \rightarrow ... \overset I \rightarrow \pi_*\overset E \rightarrow q_{*}$$
+hvor $\overset E \rightarrow$ betegner _complete policy evaluation_ og $\overset I \rightarrow$ betegnet _complete policy improvement_.
+- Policy evaluation gøres præcist som beskrevet før.
+
+Policy improvement gøres ved at gøre _policy greedy_ i følge den nuværende value function. (Vi har her en _action_-value function, og skal derfor ikke bruge nogen model).
+$$\pi_{\text{greedy}}\overset \cdot = \underset a \max q(s,a),\quad \forall s\in \mathcal S$$
+Vi udregner så den greedy policy $\pi_{k+1}$ ud fra $q_k$.
+
+Policy improvement theorem gælder så for det ovenstå
 
 
 
