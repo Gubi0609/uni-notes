@@ -18,6 +18,7 @@
 
 
 # Notes
+Se [[L7 - Reinforcement Learning - Dynamic Programming#]]
 
 
 ---

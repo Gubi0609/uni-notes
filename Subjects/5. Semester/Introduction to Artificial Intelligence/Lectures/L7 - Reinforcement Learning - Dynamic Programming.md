@@ -5,7 +5,7 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Chapter 4 -5 (5.8  - 5.9 can be skipped) in [[RLbook2020.pdf]]
+>- [x] Chapter 4 -5 (5.8  - 5.9 can be skipped) in [[RLbook2020.pdf]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -241,7 +241,13 @@ Algoritmen er for _off-policy case der bruger weighted importance sampling_, men
 Approksimeringen $Q$ konvergerer mod $q_\pi$, mens actions vælges ifølge en (muligivis) anderledes policy $b$.
 
 ### Off-policy Monte Carlo Control
+Algoritmen herunder viser en off-policy Monte Carlo control method baseret på GPI og weighted importance sampling til at estimere $\pi_*$ og $q_*$.
+Target policy $\pi\approx\pi_*$ er en greedy policy i følge $Q$ hvilket er et estimat af $q_\pi$.
+- “ehaviour policy $b$ kan være hvad som helst, men for at sikre konvergering af $\pi$ til den optimale policy, skal vi have et uendeligt antal af returns for hver state-action par. Dette kan opnås ved at $b$ er _epsilon-soft_.
 
+![[Pasted image 20261216162232.png]]
+
+Off-policy Monte Carlo kan godt være virkelig langsomt til at lære (især de tidligere states, hvis efterfølgende valg er dårlige). Der har dog ikke været nok undersøgelse i dette problem, men det kan måske løses med Temporal Difference Learning og hvis $\gamma<1$, så kan Temporal Difference Learning også hjælpe en hel del.
 
 
 ---
