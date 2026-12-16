@@ -160,6 +160,13 @@ Alle learning control methods står overfor et dilemma: De vil gerne _lære acti
 Det hedder _off_-policy fordi man lærer fra data der er _off vores target policy_.
 
 Off-policy metoder er ofte langsommere til at konvergere, fordi dataen er fra en anden policy end target policy.
+- Er dog mere kraftige og generelle end on-policy.
+
+Vi starter med at kigge på **prediction problem** hvori både target og behaviour policies er fastsat.
+- Altså vi vil gerne estimere $v_\pi$ og $q_\pi$, men vi har kun episoder der følger en policy $b$, hvor det gælder at $b\neq \pi$. Her er $\pi$ target policy og $b$ er behaviour policy. _Begge policies er fastsat og givet_.
+
+For at kunne bruge $b$ til at estimere values for $\pi$ må det gælde at _hver action taget under $\pi$ også tages en gang i mellem under $b$_.
+- Altså $\pi(a|s)>0$ forudsæt
 
 
 
