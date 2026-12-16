@@ -177,7 +177,9 @@ Næsten alle off-policy metoder bruger **importance sampling** som er en generel
 - Vi gør det ved at _vægte returns_ i henhold til relativ sandsynligheder af at deres trajectories opstår under både target og behaviour policies.
 	- Dette kaldes **importance sampling ratio**
 
-
+Givet en starting state $S_t$, så er sandsynligheden for at den efterfølgende state-action trajectory $A_t,S_{t+1},A_{t+1},...,S_T$ opstår under en hvilken som helst policy $\pi$
+$$\Pr\{A_t,S_{t+1},A_{t+1},...,S_t\,|\, S_t, A_{t:T-1}\sim \pi\}=\prod_{k=t}^{T-1}\pi(A_k|S_k)p(S_{k+1}\,|\,S_k,A_k)$$
+hvor $p$ er _state-transition probability_ funktionen.
 
 
 ---
