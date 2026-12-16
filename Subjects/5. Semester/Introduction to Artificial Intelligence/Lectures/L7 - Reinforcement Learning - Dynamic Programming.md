@@ -88,7 +88,10 @@ Monte Carlo metoderne for estimering af action values er nærmest det samme som 
 - Ligesom før er der **Every-visit MC** og **First-visit MC**
 	- First visit: Man tager kun højde for første gang et state-action par $s,a$ besøges i en episode.
 	- Every visit: Man tager højde for alle gange et state-action par $s,a$ besøges i en episode.
-- Metoderne _konvergerer kvadratisk_ ligesom før til den forventede værdi som antallet af visits ti
+- Metoderne _konvergerer kvadratisk_ ligesom før til den forventede værdi som antallet af visits til hver state-action par går mod uendelighed.
+
+Den eneste komplikatation er at nogle eller mange state-action par aldrig bliver besøgt.
+- Hvis $\pi$ er en _deterministisk policy_, så vil man opleve kun at få returns for _én action fra hver state_.
 
 
 
