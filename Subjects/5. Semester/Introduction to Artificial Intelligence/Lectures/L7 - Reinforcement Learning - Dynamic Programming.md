@@ -191,7 +191,10 @@ $$\mathbb E[\rho_{t:T-1}G_t\, |\, S_t=s]=v_\pi(s)$$
 
 Vi kan nu give en Monte Carlo algoritme der tager gennemsnit af returns fra episodes der følger policy $b$ og bruge det til at finde $v_\pi$.
 - Vi begynder at _nummere time steps på tværs af episoder_, således at hvis en episode $i$ slutter på tidspunkt $t=100$, begynder episode $i+1$ på tidspunkt $t=101$. Så kan vi nemt bruge disse tids-numre til at reffere til specifikke steps i udvalgte episodes.
-- 
+	- Vi kan faktisk _definere sættet af alle tidsskridt hvor $s$ besøges_ som $\mathcal T(s)$.
+		- Dette er kun for _every-visit MC_, da $\mathcal T(s)$ for first-visit kun ville indeholde tidsskridt hvor$s$ blev besøgt første gang i en episode
+
+Vi lader $T(t)$ betegne første termination ifølge tiden $t$
 
 
 ---
