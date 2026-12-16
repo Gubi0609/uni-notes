@@ -218,7 +218,14 @@ Monete Carlo kan implementeres inkrementelt på en episode-til-episode basis.
 **Ordinary importance sampling:**
 Returns er skaleret med importance sampling ratio $\rho_{t:T(t)-1}$ og gennemsnit tage så. For disse metoder kan vi igen bruge [[L5 - Reinforcement Learning Bandits#Incremental Implementation]] _men ved at bruge de skalerede returns i stedet for rewards_.
 
-**Weighted importance sampling:**
+##### Weighted importance sampling
+Vi skal lave en vægtede gennemsnit af returns og vi bruger en lidt anden inkrementel algoritme.
+
+Vi har en sekvens af returns $G_1, G_2, ..., G_{n-1}$ som alle starter i den samme state og hver især har en tilhørende random vægt $W_i$ (f.eks. $W_i=\rho_{t_i:T(t_i)-1}$).
+Vi vil gerne lave estimatet
+$$V_n\overset \cdot = \frac {\sum_{k=1}^{n-1}W_kG_k}{\sum_{k=1}^{n-1}W_k}, \quad n\geq 2$$
+og holde den opdateret som vi får en ekstra return $G_n$.
+Udover at holde styr på $V_n$ skal vi holde styr på for hver state den _kumulative sum_ $C_n$ af de vægte givet af de første $n$ returns
 
 
 
