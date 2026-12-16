@@ -92,7 +92,12 @@ Monte Carlo metoderne for estimering af action values er nærmest det samme som 
 
 Den eneste komplikatation er at nogle eller mange state-action par aldrig bliver besøgt.
 - Hvis $\pi$ er en _deterministisk policy_, så vil man opleve kun at få returns for _én action fra hver state_.
+- Hvis der ikke er nogen returns for de andre actions, så vil gennemsnit for disse actions aldrig forbedres med erfaring.
 
+Hvis policy evaluation skal virke for action values skal vi sørge for _kontinuer exploration_.
+- En måde at gøre dette på er at specifivere at en _episode starter i et state-action par_ og at hvert _par har en ikke-nul sandsynlighed_ for at vælges ved start.
+	- Dette garanterer at alle state-action par besøges et uendeligt antal gange i et limit på uendelig antal episoder.
+- Dette kaldes 
 
 
 
