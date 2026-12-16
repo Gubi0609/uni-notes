@@ -22,6 +22,9 @@
 For kapitel 4 se [[L6 - Reinforcement Learning - Markov Decision Processes#Dynamic Programming]]
 
 ## Monte Carlo Methods
+Monte Carlo metoder kræver _ikke fuldt kendskab_ til miljøet, men er afhængig af **erfaring** (prøve sekvenser af states, actions og rewards fra virkelig eller simuleret interaktion med miljøet).
+
+
 
 
 ---
