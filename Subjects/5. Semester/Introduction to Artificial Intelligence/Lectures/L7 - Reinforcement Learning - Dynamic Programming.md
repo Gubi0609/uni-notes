@@ -102,9 +102,17 @@ Hvis policy evaluation skal virke for action values skal vi sørge for _kontinue
 En anden måde at sørge for at alle state-action par besøges, er at man _kun_ kigger på _stokastiske policies_ med en ikke-nul sandsynlighed for at vælge alle actions i hver state.
 
 ### Monte Carlo Control
+Vi kan nu se hvordan Monte Carlo Estimation kan bruges til at approksimere optimal policies og ud fra det kontrollere.
+- Vi bruger samme mønster som ved DP, altså ifølge GPI ideen
 
+![[Pasted image 20261216130714.png]]
 
+Vi har altså hele tiden en approksimeret policy og en approksimeret value function.
+- Value function forbedres konstant så den bedre approksimerer de reelle værdier, og policy opdateres konstant ud fra den forbedrede value function.
 
+Vi kigger på en Monte Carlo version af _policy iteration_. Vi skifter mellem at _evaluere_ og _improve/forbedre_ vores policy.
+Vi starter med en arbitrer policy $\pi_0$
+$$\pi_0\overset E \rightarrow q_{\pi_0}\overset I \rightarrow \pi_1\overset E \rightarrow q_{\pi_1}\overset I \rightarrow \pi_2\overset E \rightarrow ... \overset I \rightarrow \pi_0\overset E \rightarrow q_{\pi_0}\overset I \rightarrow
 
 
 
