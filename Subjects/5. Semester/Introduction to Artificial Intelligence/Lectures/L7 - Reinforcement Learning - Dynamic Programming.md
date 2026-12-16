@@ -58,7 +58,7 @@ Vi vil finde $v_\pi(s)$ (value af en state $s$ under policy $\pi$). Hver gang vi
 _First-visit MC_ algoritmen vises her. Det ville være det samme for Every-visit MC bortset fra at vi så ikke tjekker om vi er stødt på $S_t$ i en tidligere episode.
 ![[Pasted image 20261216095611.png]]
 
-
+Begge metoder konvergerer mod $v_\p
 
 
 
