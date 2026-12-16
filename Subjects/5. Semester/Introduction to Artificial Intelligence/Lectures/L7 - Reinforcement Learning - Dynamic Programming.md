@@ -185,7 +185,13 @@ Så er den relative sandsynlighed af trajectory under target og behaviour polici
 $$\rho_{t:T-1}\overset \cdot = \prod_{k=t}^{T-1}\frac {\pi(A_k|S_k)}{b(A_k|S_k)}$$
 Vi ser altså at det ikke er afhængigt af MDP'en men blot af de to policies og sekvensen.
 
+Vi husker at vi gerne vil estimere expected returns (values) under vores target policy, men det eneste vi har er returns $G_t$ fra vores behaviour policy.
+Disse returns har den forkerte forventing $\mathbb E[G_t\,|\, S_t=s]=v_b(s)$ og kan altså ikke give gennemsnit til at opnå $v_\pi$. _Det er her importance sampling kommer ind_. Ratioen $\rho_{t:T-1}$ omformer $G_t$ fra $b$ til at have de rigtige værdier
+$$\mathbb E[\rho_{t:T-1}G_t\, |\, S_t=s]=v_\pi(s)$$
 
+Vi kan nu give en Monte Carlo algoritme der tager gennemsnit af returns fra episodes der følger policy $b$ og bruge det til at finde $v_\pi$.
+- Vi begynder at _nummere time steps på tværs af episoder_, således at hvis en episode $i$ slutter på tidspunkt $t=100$, begynder episode $i+1$ på tidspunkt $t=101$. Så kan vi nemt bruge disse tids-numre til at reffere til specifikke steps i udvalgte episodes.
+- 
 
 
 ---
