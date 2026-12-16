@@ -60,6 +60,8 @@ _First-visit MC_ algoritmen vises her. Det ville være det samme for Every-visit
 
 Begge metoder konvergerer mod $v_\pi(s)$ som antallet af visits (eller first visits) til $s$ går mod uendelig.
 
+Monte Carlo er oftest nemmere end DP fordi vi ikke skal udregne sandsynligheder for forskellige states. Disse udregninger kan desuden ofte være fejlbare og svære at udregne.
+
 
 
 
