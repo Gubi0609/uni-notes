@@ -195,7 +195,15 @@ Vi kan nu give en Monte Carlo algoritme der tager gennemsnit af returns fra epis
 		- Dette er kun for _every-visit MC_, da $\mathcal T(s)$ for first-visit kun ville indeholde tidsskridt hvor$s$ blev besøgt første gang i en episode
 
 Vi lader $T(t)$ betegne første termination ifølge tiden $t$, og $G_t$ betegner _return efter $t$_ op gennem $T(t)$.
-- Så er $\{G_t\}_{t\in\mathcal T(s)}$ returns som hører til state $s$ og $\{\rho_{t:T(t)-1}\}_{t\in \mathcal T(s)}$ er den tilhørende
+- Så er $\{G_t\}_{t\in\mathcal T(s)}$ returns som hører til state $s$ og $\{\rho_{t:T(t)-1}\}_{t\in \mathcal T(s)}$ er de tilhørende importance-sampling ratios.
+
+For at estimere $v_\pi(s)$ skalerer vi returns med ration og tager gennemsnit af resultaterne
+$$V(s)\overset \cdot = \frac {\sum_{t\in\mathcal T(s)}\rho_{t:T(t)-1}G_t}{|\mathcal T(s)|}$$
+Dette kaldes **ordinary importance sampling**
+
+Et alternativt til dette er **weighted importance sampling** som bruger _vægtede gennemsnit_
+$$V(s)\overset \cdot = \frac {\sum_{t\in\mathcal T(s)}\rho_{t:T(t)-1}G_t}{\sum_{t\in\mathcal T(s)}\rho_{t:T(t)-1}}$$
+eller nul, hvis nævneren er nul.
 
 
 ---
