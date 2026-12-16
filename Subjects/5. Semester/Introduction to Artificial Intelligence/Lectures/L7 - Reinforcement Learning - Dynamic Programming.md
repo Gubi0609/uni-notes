@@ -97,8 +97,11 @@ Den eneste komplikatation er at nogle eller mange state-action par aldrig bliver
 Hvis policy evaluation skal virke for action values skal vi sørge for _kontinuer exploration_.
 - En måde at gøre dette på er at specifivere at en _episode starter i et state-action par_ og at hvert _par har en ikke-nul sandsynlighed_ for at vælges ved start.
 	- Dette garanterer at alle state-action par besøges et uendeligt antal gange i et limit på uendelig antal episoder.
-- Dette kaldes 
+- Dette kaldes antagelsen om _exploring starts_.
 
+En anden måde at sørge for at alle state-action par besøges, er at man _kun_ kigger på _stokastiske policies_ med en ikke-nul sandsynlighed for at vælge alle actions i hver state.
+
+### Monte Carlo Control
 
 
 
