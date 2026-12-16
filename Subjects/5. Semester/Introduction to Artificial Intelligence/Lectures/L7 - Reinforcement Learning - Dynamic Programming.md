@@ -49,7 +49,16 @@ Vi vil gerne lære _state-value function_ for en given policy.
 	- Som flere returns opleves, burde den gennemsnitlige værdi konvergere mod den forventede værdi.
 
 Vi vil finde $v_\pi(s)$ (value af en state $s$ under policy $\pi$). Hver gang vi støder på $s$ kaldes et _visit_ til $s$.
-- $s$ kan sagtens 
+- $s$ kan sagtens besøges/visit _flere gange i en episode_.
+	- Første gang vi støder på $s$ kalder vi *first visit*.
+
+**First-visit MC Method** estimerer $v_\pi(s)$ som et gennemsnit af returns efter _first visits_ til $s$.
+**Every-visit MC Method** tager gennemsnit af returns efter _alle visits_ til $s$.
+
+_First-visit MC_ algoritmen vises her. Det ville være det samme for Every-visit MC bortset fra at vi så ikke tjekker om vi er stødt på $S_t$ i en tidligere episode.
+![[Pasted image 20261216095611.png]]
+
+
 
 
 
