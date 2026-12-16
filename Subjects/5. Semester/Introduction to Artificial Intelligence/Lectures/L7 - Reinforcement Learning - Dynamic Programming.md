@@ -76,7 +76,13 @@ Fordi Monte Carlo estimater for states ikke bygger på andre states, kan Monte C
 ### Monte Carlo Estimation of Action Values
 Hvis man ikke har adgang til en model er det især brugbart at estimare _actions values_ (value af state-action par) i stedet for blot state values.
 - Hvis man har en model kan man bare se på de(n) næste state(s) og vælge den action der ser bedst ud.
-- Hvis man ikke har en model må man beskrive hvilken action er bedst i hver state.
+- Hvis man ikke har en model må man beskrive hvilken action er bedst i hver state ved at finde values for disse actions.
+	- Ellers kan man ikke finde en policy
+
+Det primære mål for Monte Carlo metoder er så at estimere $q_*$.
+- For at gøre dette må vi kunne lave _policy evaluation for action values_.
+- Altså skal vi estimere $q_\pi(s,a)$, som er expected return når man starter i state $s$, tager action $a$ og derefter følger policy $\pi$.
+
 
 
 
