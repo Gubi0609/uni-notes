@@ -166,7 +166,12 @@ Vi starter med at kigge på **prediction problem** hvori både target og behavio
 - Altså vi vil gerne estimere $v_\pi$ og $q_\pi$, men vi har kun episoder der følger en policy $b$, hvor det gælder at $b\neq \pi$. Her er $\pi$ target policy og $b$ er behaviour policy. _Begge policies er fastsat og givet_.
 
 For at kunne bruge $b$ til at estimere values for $\pi$ må det gælde at _hver action taget under $\pi$ også tages en gang i mellem under $b$_.
-- Altså $\pi(a|s)>0$ forudsæt
+- Altså $\pi(a|s)>0$ forudsætter at $b(a|s)>0$.
+- Kaldes antagelsen om **coverage**/**dækning**.
+	- Det følger herfra at _$b$ må være stokastisk i states hvor den ikke er ens med $\pi$_.
+	- Target policy $\pi$ må derimod gerne være deterministisk.
+
+I control er target policy typisk en _deterministisk greedy policy_ med henhold til de nuværende estimater for action-value function.
 
 
 
