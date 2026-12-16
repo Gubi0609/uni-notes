@@ -5,7 +5,7 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Chapter 3 - 4 in [[RLbook2020.pdf]]
+>- [x] Chapter 3 - 4 in [[RLbook2020.pdf]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -347,6 +347,9 @@ Er ikke særlig praktisk for større problemer, men sammenlignet med andre metod
 - Tiden det tager at finde en optimal policy via DP er _i worst case_ polynomial i antal af states og actions
 
 Linear programming metoder kan bruges i stedet for DP til at løse MDP's, og er i nogle tilfælde hurtigere end DP.
+- Er dog upraktisk ved en meget mindre antal states ift DP (med en faktor på omkring 100).
+- For de største problemer er kun DP metoder mulig
+
 
 
 ---

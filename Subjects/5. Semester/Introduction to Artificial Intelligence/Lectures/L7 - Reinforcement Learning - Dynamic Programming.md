@@ -19,6 +19,10 @@
 
 # Notes
 
+For kapitel 4 se [[L6 - Reinforcement Learning - Markov Decision Processes#Dynamic Programming]]
+
+## Monte Carlo Methods
+
 
 ---
 #lecture 
