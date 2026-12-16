@@ -120,7 +120,14 @@ Policy improvement gøres ved at gøre _policy greedy_ i følge den nuværende v
 $$\pi_{\text{greedy}}\overset \cdot = \underset a \max q(s,a),\quad \forall s\in \mathcal S$$
 Vi udregner så den greedy policy $\pi_{k+1}$ ud fra $q_k$.
 
-Policy improvement theorem gælder så for det ovenstå
+Policy improvement theorem gælder så for det ovenstående (se [[RLbook2020.pdf#page=120|bogen]]), og vi kan sige at hver $\pi_{k+1}$ er _bedre end_ $\pi_k$ medmindre $\pi_k$ allerede er en optimal policy, hvor $\pi_{k+1}=\pi_k$.
+
+På den måde kan Monte Carlo metoder bruges til at finde _optimal policy kun givet sample episodes_ og ingen anden kendskab til miljøets dynamik.
+- **Givet at vi har exploring starts og at policy evaluation har uendeligt mange episoder**
+
+Vi kan godt nok ikke have uendeligt mange episoder, men hvis vi beholder vores exploring starts for nu, kan vi skrive en algoritme for **Monte Carlo** med **ex
+
+
 
 
 
