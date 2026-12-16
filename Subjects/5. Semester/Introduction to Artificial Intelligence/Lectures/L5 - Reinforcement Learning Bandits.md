@@ -191,7 +191,7 @@ Herunder ses hvordan UCB ser ud i forhold til $\varepsilon$-greedy
 
 _UCB kan godt være sværer at udvide til andre tilfælde end k-armed bandits end epsilon-greedy er_
 
-### Gradint Bandit Algorithms
+### Gradient Bandit Algorithms
 I stedet for at estimere action-values, kan vi tage en anden mulighed; en _numerical preference_ for hver action $a$, som vi skriver 
 $H_t(a)\in\mathbb R$.
 - Desto større preference, desto mere tages den action.

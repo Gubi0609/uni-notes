@@ -210,6 +210,15 @@ Ordinary importance sampling er _unbiased_ (da den ikke bruger nogen vægte), me
 Da weighted importance samlping i praksis har meget lavere varians end ordinary importance sampling, vælges den oftest.
 
 ### Incremental Implementation
+Monete Carlo kan implementeres inkrementelt på en episode-til-episode basis.
+- I stedet for at tage gennemsnit af rewards, tager vi gennemsnit af _returns_
+- For _on-policy_ kan metoderne fra [[L5 - Reinforcement Learning Bandits#Incremental Implementation]] bruges
+- For _off-policy_ må vi skelne mellem ordinary og weighted importance sampling.
+
+**Ordinary importance sampling:**
+Returns er skaleret med importance sampling ratio $\rho_{t:T(t)-1}$ og gennemsnit tage så. For disse metoder kan vi igen bruge [[L5 - Reinforcement Learning Bandits#Incremental Implementation]] _men ved at bruge de skalerede returns i stedet for rewards_.
+
+**Weighted importance sampling:**
 
 
 
