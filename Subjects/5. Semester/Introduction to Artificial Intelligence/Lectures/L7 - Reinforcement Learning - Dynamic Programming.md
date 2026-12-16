@@ -205,6 +205,13 @@ Et alternativt til dette er **weighted importance sampling** som bruger _vægted
 $$V(s)\overset \cdot = \frac {\sum_{t\in\mathcal T(s)}\rho_{t:T(t)-1}G_t}{\sum_{t\in\mathcal T(s)}\rho_{t:T(t)-1}}$$
 eller nul, hvis nævneren er nul.
 
+Ordinary importance sampling er _unbiased_ (da den ikke bruger nogen vægte), mens weighted importance sampling er _biased_ (selvom bias konvergerer mod nul).
+
+Da weighted importance samlping i praksis har meget lavere varians end ordinary importance sampling, vælges den oftest.
+
+### Incremental Implementation
+
+
 
 ---
 #lecture 
