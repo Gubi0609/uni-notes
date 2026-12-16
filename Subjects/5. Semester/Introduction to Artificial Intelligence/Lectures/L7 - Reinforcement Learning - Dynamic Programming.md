@@ -149,7 +149,8 @@ Vi kan nu skrive en _On-policy first visit MC_ (for $\varepsilon$-soft) algoritm
 Igen kan vi bruge policy improvement theorem (se [[RLbook2020.pdf#page=123|bunden af side 101]]) til at vise at $\pi'\geq \pi$ og derved $v_{\pi'}(s)\geq v_\pi(s)$.
 
 ### Off-policy Prediction via Importance Sampling
-
+Alle learning control methods står overfor et dilemma: De vil gerne _lære action values_ afhængigt af efterfølgende _optimal opførsel_, men de må opføre sig _ikke-optimalt_ for at _udforske_ alle actions (for at finde den optimale action).
+-
 
 
 
