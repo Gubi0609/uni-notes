@@ -181,6 +181,12 @@ Givet en starting state $S_t$, så er sandsynligheden for at den efterfølgende 
 $$\Pr\{A_t,S_{t+1},A_{t+1},...,S_t\,|\, S_t, A_{t:T-1}\sim \pi\}=\prod_{k=t}^{T-1}\pi(A_k|S_k)p(S_{k+1}\,|\,S_k,A_k)$$
 hvor $p$ er _state-transition probability_ funktionen.
 
+Så er den relative sandsynlighed af trajectory under target og behaviour policies (importance-sampling ratio)
+$$\rho_{t:T-1}\overset \cdot = \prod_{k=t}^{T-1}\frac {\pi(A_k|S_k)}{b(A_k|S_k)}$$
+Vi ser altså at det ikke er afhængigt af MDP'en men blot af de to policies og sekvensen.
+
+
+
 
 ---
 #lecture 
