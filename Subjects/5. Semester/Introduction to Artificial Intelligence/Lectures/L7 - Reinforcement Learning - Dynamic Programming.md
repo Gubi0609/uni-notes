@@ -194,7 +194,7 @@ Vi kan nu give en Monte Carlo algoritme der tager gennemsnit af returns fra epis
 	- Vi kan faktisk _definere sættet af alle tidsskridt hvor $s$ besøges_ som $\mathcal T(s)$.
 		- Dette er kun for _every-visit MC_, da $\mathcal T(s)$ for first-visit kun ville indeholde tidsskridt hvor$s$ blev besøgt første gang i en episode
 
-Vi lader $T(t)$ betegne første termination ifølge tiden $t$
+Vi lader $T(t)$ betegne første termination ifølge tiden $t$, og $G_t$ betegner _return efter $t$_ op gennem $T(t)$.
 
 
 ---
