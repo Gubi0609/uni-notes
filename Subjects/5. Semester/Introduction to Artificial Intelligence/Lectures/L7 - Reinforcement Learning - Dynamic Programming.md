@@ -141,7 +141,9 @@ I on-policy metoder er _policy ofte **soft**_.
 - Det vil sige $\pi(a|s)>0, \quad \forall s\in \mathcal S,a\in \mathcal A(s)$.
 - Rykker dog tættere og _tættere_ på en _deterministisk optimal policy_.
 
-En mulighed til ovenstående er _epsilon-greedy_ ($\varepsilon$-greedy) policies
+En mulighed til ovenstående er _epsilon-greedy_ ($\varepsilon$-greedy) policies.
+
+Vi kan nu skrive en _On-policy first visit MC_ 
 
 
 
