@@ -225,8 +225,20 @@ Vi har en sekvens af returns $G_1, G_2, ..., G_{n-1}$ som alle starter i den sam
 Vi vil gerne lave estimatet
 $$V_n\overset \cdot = \frac {\sum_{k=1}^{n-1}W_kG_k}{\sum_{k=1}^{n-1}W_k}, \quad n\geq 2$$
 og holde den opdateret som vi får en ekstra return $G_n$.
-Udover at holde styr på $V_n$ skal vi holde styr på for hver state den _kumulative sum_ $C_n$ af de vægte givet af de første $n$ returns
+Udover at holde styr på $V_n$ skal vi holde styr på for hver state den _kumulative sum_ $C_n$ af de vægte givet af de første $n$ returns.
+Update rule for $V_n$ er
+$$V_{n+1}\overset\cdot = V_n+\frac {W_n}{C_n}{G_n-V_n},\quad n\geq 1$$
+og for $C_n$
+$$C_{n+1}\overset \cdot = C_n+W_{n+1}$$
+Hvor $C_0\overset \cdot = 0$. 
+$V_1$ er arbitrer.
 
+
+Herunder ses algoritmen for _episode-til-episode inkremental Monte Carlo policy evaluation_
+![[Pasted image 20261216161158.png]]
+
+Algoritmen er for _off-policy case der bruger weighted importance sampling_, men kan overføres til on-policy case ved bare at vælge target og behaviour policies til at være den samme ($\pi=b$) og at $W=1$ altid.
+Approksimeringen $Q$ konvergerer mod $q_\pi$, mens actions vælges ifølge en (muligivis) anderledes policy $b$.
 
 
 ---
