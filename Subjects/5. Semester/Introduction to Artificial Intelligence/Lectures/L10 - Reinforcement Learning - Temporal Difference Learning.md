@@ -1,0 +1,71 @@
+
+---
+**Date:** 2026-11-05
+
+## Preparation
+
+>[!TODO] HOMEWORK
+>- [ ] Chapter 6 of [[RLbook2020.pdf]]
+
+> [!DANGER] EXERCISES
+> - [ ] 
+
+---
+# Relevant documents
+[[2026-11-05 - Reinforcement Learning 6 - Temporal Difference.pdf]]
+
+# Topics
+
+
+# Notes
+**Importance Sampling Intuition**
+Vi antager at $f(x)$ er virkelig svær eller umilig at udregne, men vi kan nemt udregne $g(x)$. Vi kender ratioen mellem $f$ og $g$.
+Hvis $f$ og $g$ altid er positive, can vi udregne $f(x)$ som
+$$f(x)=f(x)\frac {g(x)}{g(x)}=\frac {f(x)}{g(x)}g(x)$$
+Ligesom hvis vi nu ved hvor hurtigt jeg løber i forhold til underviseren, kan _jeg_ løbe 5km og på den måde kan vi estimere hvor hurtigt underviseren kan løbe samme distance.
+Se også [[L7 - Reinforcement Learning - Dynamic Programming#Off-policy Prediction via Importance Sampling]]
+
+## Temporal-Difference Learning
+Temporal Difference (TD) learning er en af de centrale ideer bag reinforcement learning.
+- Er en kombination af Monte Carlo ideer og DP ideer.
+
+Ligesom med Monte Carlo, kan TD lære direkte fra erfaring uden en model af miljøets dynamik
+Ligeom DP _bootstrapper_ TD, hvilket vil sige at de opdaterer estimater til dels baseret på andre lærte estimater uden at vente på endeligt udfald.
+
+Vi starter med at fokusere på _evaluation_ eller sagt med andre ord _prediction_.
+- At esstimere value function $v_\pi$ for en given policy $\pi$.
+
+For _control_ problemet, bruger DP, TD, og Monte Carlo alle en variation af GPI.
+- Forskellen liggeer primært i deres tilgang til prediction problemmet.
+
+### TD Prediction
+Bruger _experience/erfaring_ ligesom Monte Carlo.
+- Givet noget erfaring ved at følge en policy $\pi$ opdateres estimatet $V$ af $v_\pi$ for de states, der ikke er terminal, $S_t$, som opstår i den erfaring.
+	- Groft sagt så venter Monte Carlo på at få return der følger efter besøget af state, og bruger så den return som et mål for $V(S_t)$. (se [[L7 - Reinforcement Learning - Dynamic Programming#Monte Carlo Prediction]])
+	- Monte Carlo venter til slutningen af en episode for at inkrementere $V(S_t)$ (da $G_t$ først er kendt der), mens _TD metoder venter kun indtil næste tidsskridt før estimatet $V(S_t)$ inkrementeres_.
+
+Den simpleste TD metode opdaterer sit estimat ved tiden $t+1$ ved at bruge den observerede reward $R_{t+1}$ og estimatet for $V(S_{t+1})$
+$$V(S_t)\leftarrow V(S_t)+\alpha[R_{t+1}+\gamma V(S_{t+1})-V(S_t)]$$
+med det samme når den går til $S_{t+1}$ og modtager $R_{t+1}$-
+Denne TD metode kaldes **one-step TD** eller _TD(0)_.
+Vi kan se TD(0) algoritmen herunder
+![[Pasted image 20261217092022.png]]
+
+Fordi TD(0) baserer dens opdatering på et eksisterende estimat, siger vi at det er en _bootstrapping method_ ligesom DP.
+
+Vi ser her et backup diagram af TD(0)
+![[Pasted image 20261217092400.png]]
+
+Både TD og Monte Carlo er _sample updates_ fordi de involverer at kigge fremad på en sample efterfølgende state (eller state-action par) og bruger værdien af efterfølgeren og reward langs vejen til at udregne backed-up value og derfra opdatere value af den original state (eller state-action par).
+- _Sample updates_ er anderledes fra expected updates som DP bruger, idet de er baseret på en _enkel efterfølger_ i stedet for en komplet distribution af alle mulige efterfølgere.
+
+Vi lægger mærke til at udtrykket i parantes i ovenstående algoritme er en form for forskel eller error mellem den estimerede værdi af $S_t$ og det bedre estimat $R_{t+1}+\gamma V(S_{t+1})$. Vi kalder denne størrelse **TD error** og den opstår i flere formater i reinforement learning
+$$\delta_t\overset \cdot = R_{t+1}+\gamma V(S_{t+1})-V(S_t)$$
+Fordi TD error udregnes med den næste state og den næste reward, er den faktisk først tilgengælig efter ét tidsskridt senere.
+- Altså er $\delta_t$ tilgengælig ved tidsskridt $t+1$.
+
+
+
+
+---
+#lecture 
