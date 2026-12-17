@@ -147,6 +147,18 @@ Q-learning algoritmen vises her
 Backup diagrammet ses her
 ![[Pasted image 20261217102530.png]]
 
+### Expected SARSA
+Vi forestiller en algoritmer der er ligesom Q-learning, men i stedet for at bruge max over det næste state-action par, bruger vi _expected value_ og tager højde for hvor sandsynlig hver action er under den nuværende policy.
+Denne algoritme har følgende update rule
+$$\begin{align}
+Q(S_t, A_t) &\leftarrow Q(S_t, A_t) + \alpha [R_{t+1} + \gamma \mathbb E_\pi[Q(S_{t+1},A_{t+1})\, | \, S_{t+1}]-Q(S_t, A_t)] \\
+&=Q(S_t,A_t)+\alpha[R_{t+1}+\gamma \sum_a \pi(a\,|\, S_{t+1})Q(S_{t+1},a)-Q(S_t,A_t)]
+\end{align}$$
+Ellers følges skemaet fra Q-learning.
+Givet en næste state $S_{t+1}$ bevæger denn algoritme sige _deterministisk_ i samme retnign som SARSA bevæger sig _in expectation_ og hedder derfor **Expected SARSA**.
+
+Backup diagrammet ses her
+![[Pasted image 20261217103210.png]]
 
 
 
