@@ -165,8 +165,15 @@ Expected SARSA er mere kompleks end SARSA, men eliminerer tilgengæld variansen 
 ### Maximization Bias and Double Learning
 I alle de eksempler vi har kigget på indtil videre har _max_ været en del på en eller anden måde.
 - For Q-learning indgik max direkte i valget
-- For SARS
+- For SARSA og Expected SARSA var max en del af epsilon-greedy.
+- _Dette kan føre til en signifikant positivt bias_. Dette kaldes **maximization bias**
 
+For dette eksempel er det en dårlig ide at vælge at gå til venstre. På trods af dette går der lang tid før vores Q-learning algoritme lærer dette. Det er på grund af _maximization bias_
+![[Pasted image 20261217104018.png]]
+
+Lad os forestille os et bandit problem hvor vi har et usikkert estimat af values af hver action, som vi har fået gennem sample averages af rewards modtaget på alle valg af hver action.
+- Der vil så være et positivt maximization bias hvis vi bruger maximum af estimaterne som et estimat 
+ 
 
 
 
