@@ -64,7 +64,12 @@ $$\delta_t\overset \cdot = R_{t+1}+\gamma V(S_{t+1})-V(S_t)$$
 Fordi TD error udregnes med den næste state og den næste reward, er den faktisk først tilgengælig efter ét tidsskridt senere.
 - Altså er $\delta_t$ tilgengælig ved tidsskridt $t+1$.
 
-
+Det skal også pointeres at hvis arrayet $V$ ikke ændres i løbet af en episode (som det jo ikke gør ved Monte Carlo), så kan Monte Carlo fejlen beskrives som en sum af TD errors
+$$\begin{align}
+G_t-V(S_t)&=R_{t+1}+\gamma G_{t+1}-V(S_t)+\gamma V(S_{t+1})-\gamma V(S_{t+1}) \\
+&= \delta_t+\gamma(G_{t+1}-V(S_{t+1})) \\
+&= \delta_t+\gamma \delta_{t+1}
+\end{align}$$
 
 
 ---
