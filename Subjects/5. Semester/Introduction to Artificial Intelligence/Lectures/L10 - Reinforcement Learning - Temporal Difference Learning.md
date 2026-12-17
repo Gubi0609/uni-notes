@@ -84,7 +84,14 @@ TD metoder har en fordel over Monte Carlo idet de er naturligt implementerert p�
 
 Det er bevist at TD(0) konvergerer mod $v_\pi$ for en hver fastsat policy $\pi$, _så længe step-size parametren er lille nok_.
 
-Det er ikke matematisk bevist, men observeres ofte at TD 
+Det er ikke matematisk bevist, men observeres ofte at TD konvergerer hurtigere end constant-$\alpha$ Monte Carlo.
+Det kan ses på dette eksempel også
+![[Pasted image 20261217094546.png|715]]
+
+### Optimality of TD(0)
+
+
+
 
 
 ---
