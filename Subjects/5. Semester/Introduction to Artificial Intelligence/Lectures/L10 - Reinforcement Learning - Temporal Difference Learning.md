@@ -172,8 +172,18 @@ For dette eksempel er det en dårlig ide at vælge at gå til venstre. På trods
 ![[Pasted image 20261217104018.png]]
 
 Lad os forestille os et bandit problem hvor vi har et usikkert estimat af values af hver action, som vi har fået gennem sample averages af rewards modtaget på alle valg af hver action.
-- Der vil så være et positivt maximization bias hvis vi bruger maximum af estimaterne som et estimat 
- 
+- Der vil så være et positivt maximization bias hvis vi bruger maximum af estimaterne som et estimat for den maxmimum værdi af de sande values.
+
+En måde at se dette problem er at det er fordi vi bruger de samme samples (valg) til både at bestemme maximizing action og til at bestemme dens value.
+- Hvis vi nu delte samples op i to sæt og brugte dem til at lære to uafhængige estimater, som vi kalder $Q_1(a)$ og $Q_2(a)$. Begge to er et estimat af den sande værdi $q(a)$ for alle actions $a\in \mathcal A$.
+
+Vi kunne så bruge et estimat ($Q_1$) til at bestemme maximizing action $A^*=\underset a \max Q_1(a)$ og den anden ($Q_2)$ til at give et estimat på dens værdi $Q_2(A^*)=Q_2(\underset a \max Q_1(a))$.
+- Så vil dette estimat være unbiased, idet $\mathbb E[Q_2(A^*)]=q(A^*)$.
+- Dette er ideen bag **double learning**
+
+Selvom vi lærer to estimater er kun det ene af dem opdateret på hver sample.
+
+_Double learning_ algoritmen for Q-learning hedder **Doubl
 
 
 
