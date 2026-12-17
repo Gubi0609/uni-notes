@@ -106,7 +106,25 @@ Vi følger som sædvanligt mønsteret fra GPI, denne gang bruger vi bare TD meto
 Ligesom med Monte Carlo skal vi balancere exploration og exploitation, og vi lander igen i de to kategorier **On-policy** og **off-policy** (se [[L7 - Reinforcement Learning - Dynamic Programming#Monte Carlo Control _without Exploring Starts_|Monte Carlo Control without ES]]).
 Vi kigger først på en _on-policy TD_ metode.
 
-Vi starter med at skulle lære en _action-value_ function $q_ \pi(s,a)$-
+Vi starter med at skulle lære en _action-value_ function $q_ \pi(s,a)$ for den nuværende behaviour policy $\pi$ og for alle states $s$ og actions $a$.
+- Vi kan gøre dette på næsten samme måde som vi lige har brugt til at lære $v_\pi$.
+
+En episode består af en skiftende sekvens af sates, actions, og rewards
+![[Pasted image 20261217101244.png]]
+
+Før kiggede vi på skfit fra state til state, nu kigger vi på skift fra state-action par til state-action par og at lære values af state-action par.
+- Formelt set er disse processer ens idet de begge er Markov kæder med en reward process.
+- Teorien om konvergering af state-values under TD(0) gælder også her
+$$Q(S_t,A_t)\leftarrow Q(S_t, A_t)+\alpha [R_{t+1}+\gamma Q(S_{t+1}, A_{t+1}) - Q(S_t,A-t)]$$
+Denne opdatering gøres efter hver skift fra en ikke-terminal state $S_t$
+Hvis $S_{t+1}$ er en terminal er $Q(S_{t+1},A_{t+1})\overset \cdot = 0$.
+
+Vi lægger så mærke til den sekvens vi kigger på $(S_t, A_)
+
+Backup diagrammet kan ses her
+![[Pasted image 20261217101522.png]]
+
+Læg mærke til at vi før kiggede på states i backup diagrammet, og nu kigger vi på state-action par.
 
 
 
