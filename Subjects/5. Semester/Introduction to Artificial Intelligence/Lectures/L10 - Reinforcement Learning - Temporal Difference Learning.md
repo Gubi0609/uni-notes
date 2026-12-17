@@ -94,7 +94,10 @@ Hvis vi kun har et bestemt antal erfaring for eksempel 10 episoder, eller 100 ti
 - Efter dette processeres alt den tilgængelige erfaring igen med den nye value function for at producere nye inkrementeringer, og sådan fortsætter det indtil værdien konvergerer.
 - Dette kaldes **batch updating** fordi opdateringerne kun laves efter at have processeret hver komplette _batch_ af trænings data.
 
+Under batch updating konvergerer TD(0) deterministisk mod et enkelt svar uanset hvad step-size parametren $\alpha$ er, _så længe $\alpha$ er tilpas lille_.
+- Constant-$\alpha$ MC konvergerer også under de samme forhold til et deterministisk svar, _men ikke det samme svar_-
 
+Batch MC finder altid estimater der 
 
 
 
