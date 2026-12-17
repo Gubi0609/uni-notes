@@ -77,8 +77,14 @@ Ovenstående identetitet er ikke præcis hvis $V$ opdateres i løbet af en episo
 Genneraliseringer af denne identitet spiller en vigtig rolle i teorierne og algoritmerne af TD learning.
 
 ### Advantages of TD Prediction Methods
-TD metoder har en 
+TD metoder har en fordel over DP fordi de ikke kræver en model af miljøet, af dets rewards og next-state sandsynligheds fordeling.
 
+TD metoder har en fordel over Monte Carlo idet de er naturligt implementerert på en online, fult inkrementel måde.
+- Ved Monte Carlo må man vente til episoden er slut, da man først kender return der, men med TD opdateres estimatet langs vejen (vi skal kun vente ét tidsskridt).
+
+Det er bevist at TD(0) konvergerer mod $v_\pi$ for en hver fastsat policy $\pi$, _så længe step-size parametren er lille nok_.
+
+Det er ikke matematisk bevist, men observeres ofte at TD 
 
 
 ---
