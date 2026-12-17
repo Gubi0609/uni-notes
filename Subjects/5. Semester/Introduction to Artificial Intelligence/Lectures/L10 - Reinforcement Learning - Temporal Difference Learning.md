@@ -26,7 +26,22 @@ Ligesom hvis vi nu ved hvor hurtigt jeg løber i forhold til underviseren, kan _
 Se også [[L7 - Reinforcement Learning - Dynamic Programming#Off-policy Prediction via Importance Sampling]]
 
 ## Temporal-Difference Learning
-Temporal Difference (TD) learning er 
+Temporal Difference (TD) learning er en af de centrale ideer bag reinforcement learning.
+- Er en kombination af Monte Carlo ideer og DP ideer.
+
+Ligesom med Monte Carlo, kan TD lære direkte fra erfaring uden en model af miljøets dynamik
+Ligeom DP _bootstrapper_ TD, hvilket vil sige at de opdaterer estimater til dels baseret på andre lærte estimater uden at vente på endeligt udfald.
+
+Vi starter med at fokusere på _evaluation_ eller sagt med andre ord _prediction_.
+- At esstimere value function $v_\pi$ for en given policy $\pi$.
+
+For _control_ problemet, bruger DP, TD, og Monte Carlo alle en variation af GPI.
+- Forskellen liggeer primært i deres tilgang til prediction problemmet.
+
+### TD Prediction
+Bruger _experience/erfaring_ ligesom Monte Carlo.
+- Givet noget erfaring ved at følge en policy $\pi$ opdateres estimatet $V$ af $v_\pi$ for de states, der ikke er terminal, $
+
 
 
 ---
