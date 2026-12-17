@@ -119,13 +119,25 @@ $$Q(S_t,A_t)\leftarrow Q(S_t, A_t)+\alpha [R_{t+1}+\gamma Q(S_{t+1}, A_{t+1}) - 
 Denne opdatering gøres efter hver skift fra en ikke-terminal state $S_t$
 Hvis $S_{t+1}$ er en terminal er $Q(S_{t+1},A_{t+1})\overset \cdot = 0$.
 
-Vi lægger så mærke til den sekvens vi kigger på $(S_t, A_)
+Vi lægger så mærke til den sekvens vi kigger på $(S_t, A_t, R_{t+1}, S_{t+1}, A_{t+1})$, som giver navnet **SARSA**.
 
 Backup diagrammet kan ses her
 ![[Pasted image 20261217101522.png]]
-
 Læg mærke til at vi før kiggede på states i backup diagrammet, og nu kigger vi på state-action par.
 
+Som for alle on-policy metoder estimerer vi konstant $q_\pi$ for behaviour policy $\pi$ og opdaterer samtidig $\pi$ mod _greedines_ i henhold til $q_\pi$.
+
+Man kan bruge både $\varepsilon$-greedy og $\varepsilon$-soft policies til SARSA.
+
+SARSA er garanteret at konvergere til en optimal policy og action-values under de sædvanlige antagelser om step size, så længe state-action par er besøgt et uendeligt antal gange og policy konvergerer i limit mod en greedy policy (hvilket kan garanteres med $\varepsilon$-greedy).
+
+Herunder ses pseudo kode for SARSA
+![[Pasted image 20261217102020.png]]
+
+### Q-learning: Off-policy TD control
+Q-learning er en off-policy metode for TD control
+$$Q(S_t,A_t)\leftarrow Q(S_t, A_t)+\alpha[R_{t+1}+\gamma \underset a \max Q(S_{t+1}, a)- Q(S_t, A_t)]$$
+I dette tilfælde vil den lærte action-value function $Q$ 
 
 
 
