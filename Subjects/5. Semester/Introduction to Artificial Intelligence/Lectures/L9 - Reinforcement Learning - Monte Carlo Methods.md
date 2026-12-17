@@ -5,7 +5,7 @@
 ## Preparation
 
 >[!TODO] HOMEWORK
->- [ ] Chapter 5 of [[RLbook2020.pdf]]
+>- [x] Chapter 5 of [[RLbook2020.pdf]]
 
 > [!DANGER] EXERCISES
 > - [ ] 
@@ -18,6 +18,7 @@
 
 
 # Notes
+Se [[L7 - Reinforcement Learning - Dynamic Programming#Monte Carlo Methods]]
 
 
 ---
