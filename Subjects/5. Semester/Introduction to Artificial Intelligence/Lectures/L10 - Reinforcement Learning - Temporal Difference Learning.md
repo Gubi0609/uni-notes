@@ -89,6 +89,11 @@ Det kan ses på dette eksempel også
 ![[Pasted image 20261217094546.png|715]]
 
 ### Optimality of TD(0)
+Hvis vi kun har et bestemt antal erfaring for eksempel 10 episoder, eller 100 tidsskridt, så ville en normal tilgang ved inkremental læring være at _præsentere erfaringen gang på gang indtil metoden konvergerer på et svar_.
+- Givet en approksimativ value function $V$, udregnes inkrementeringerne ([[#TD Prediction]]) for hvert tidsskridt $t$ hvor en ikke-terminal state er besøgt, _men value functionen ændres kun én gang_ af summen af alle inkrementeringerne.
+- Efter dette processeres alt den tilgængelige erfaring igen med den nye value function for at producere nye inkrementeringer, og sådan fortsætter det indtil værdien konvergerer.
+- Dette kaldes **batch updating** fordi opdateringerne kun laves efter at have processeret hver komplette _batch_ af trænings data.
+
 
 
 
