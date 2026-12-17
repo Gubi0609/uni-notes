@@ -183,7 +183,16 @@ Vi kunne så bruge et estimat ($Q_1$) til at bestemme maximizing action $A^*=\un
 
 Selvom vi lærer to estimater er kun det ene af dem opdateret på hver sample.
 
-_Double learning_ algoritmen for Q-learning hedder **Doubl
+_Double learning_ algoritmen for Q-learning hedder **Double Q-learning**.
+Herunder ses algoritmen
+![[Pasted image 20261217104845.png]]
+
+Det er denne algoritme der er brugt i ovenstående graf.
+
+### Games, Afterstates, and Other Special Cases
+Hvis vi foreksempel spiller mod en modstander, kunne det være praktisk at tage højde for hvad modstanderen spiller baseret på vores træk. Vi kalder denne form for at _kigge på states efter nuværende state_ for **afterstate** og man kan fra disse udregne **aftestate value functions**.
+
+
 
 
 
