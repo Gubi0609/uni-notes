@@ -101,7 +101,12 @@ Batch MC finder altid estimater der _minimerer mean square error_ på træningsd
 Batch TD(0) finder altider estimater der _ville være præcist rigtige for **maximum-likelihood** model_ af Markov processen.
 
 ### Sarsa: On-policy TD Control
+Vi følger som sædvanligt mønsteret fra GPI, denne gang bruger vi bare TD metoder til evaluation delen.
 
+Ligesom med Monte Carlo skal vi balancere exploration og exploitation, og vi lander igen i de to kategorier **On-policy** og **off-policy** (se [[L7 - Reinforcement Learning - Dynamic Programming#Monte Carlo Control _without Exploring Starts_|Monte Carlo Control without ES]]).
+Vi kigger først på en _on-policy TD_ metode.
+
+Vi starter med at skulle lære en _action-value_ function $q_ \pi(s,a)$-
 
 
 
