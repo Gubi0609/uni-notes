@@ -97,7 +97,11 @@ Hvis vi kun har et bestemt antal erfaring for eksempel 10 episoder, eller 100 ti
 Under batch updating konvergerer TD(0) deterministisk mod et enkelt svar uanset hvad step-size parametren $\alpha$ er, _så længe $\alpha$ er tilpas lille_.
 - Constant-$\alpha$ MC konvergerer også under de samme forhold til et deterministisk svar, _men ikke det samme svar_-
 
-Batch MC finder altid estimater der 
+Batch MC finder altid estimater der _minimerer mean square error_ på træningsdataen
+Batch TD(0) finder altider estimater der _ville være præcist rigtige for **maximum-likelihood** model_ af Markov processen.
+
+### Sarsa: On-policy TD Control
+
 
 
 
