@@ -68,8 +68,17 @@ Det skal også pointeres at hvis arrayet $V$ ikke ændres i løbet af en episode
 $$\begin{align}
 G_t-V(S_t)&=R_{t+1}+\gamma G_{t+1}-V(S_t)+\gamma V(S_{t+1})-\gamma V(S_{t+1}) \\
 &= \delta_t+\gamma(G_{t+1}-V(S_{t+1})) \\
-&= \delta_t+\gamma \delta_{t+1}
+&= \delta_t+\gamma \delta_{t+1}+\gamma^2(G_{t+2}-V(S_{t+2})) \\
+&= ... \\
+&= \sum_{k=t}^{T-1}\gamma^{k-t}\delta_k
 \end{align}$$
+For den fulde udledning se [[RLbook2020.pdf#page=143]].
+Ovenstående identetitet er ikke præcis hvis $V$ opdateres i løbet af en episode (som for eksempel ved TD(0)), men hvis step-size er lille nok, så holder det approksimativt.
+Genneraliseringer af denne identitet spiller en vigtig rolle i teorierne og algoritmerne af TD learning.
+
+### Advantages of TD Prediction Methods
+TD metoder har en 
+
 
 
 ---
