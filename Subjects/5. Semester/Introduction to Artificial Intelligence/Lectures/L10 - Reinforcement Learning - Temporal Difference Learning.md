@@ -40,7 +40,13 @@ For _control_ problemet, bruger DP, TD, og Monte Carlo alle en variation af GPI.
 
 ### TD Prediction
 Bruger _experience/erfaring_ ligesom Monte Carlo.
-- Givet noget erfaring ved at følge en policy $\pi$ opdateres estimatet $V$ af $v_\pi$ for de states, der ikke er terminal, $
+- Givet noget erfaring ved at følge en policy $\pi$ opdateres estimatet $V$ af $v_\pi$ for de states, der ikke er terminal, $S_t$, som opstår i den erfaring.
+	- Groft sagt så venter Monte Carlo på at få return der følger efter besøget af state, og bruger så den return som et mål for $V(S_t)$. (se [[L7 - Reinforcement Learning - Dynamic Programming#Monte Carlo Prediction]])
+	- Monte Carlo venter til slutningen af en episode for at inkrementere $V(S_t)$ (da $G_t$ først er kendt der), mens _TD metoder venter kun indtil næste tidsskridt før estimatet $V(S_t)$ inkrementeres_.
+
+Den simpleste TD metode opdaterer sit estimat ved tiden $t+1$ ved at bruge den observerede reward $R_{t+1}$ og estimatet for $V(S_{t+1})$
+$$V(S_t)\leftarrow V(S_t)+\alpha[R_{t+1}+\gamma V(S_{t+1})-V(S_t)]$$
+med det samme når den går til $S_{t+1}$ og modtager $R_{t+1}$
 
 
 
