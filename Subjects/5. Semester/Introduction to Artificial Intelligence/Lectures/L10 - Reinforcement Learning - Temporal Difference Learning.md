@@ -137,7 +137,17 @@ Herunder ses pseudo kode for SARSA
 ### Q-learning: Off-policy TD control
 Q-learning er en off-policy metode for TD control
 $$Q(S_t,A_t)\leftarrow Q(S_t, A_t)+\alpha[R_{t+1}+\gamma \underset a \max Q(S_{t+1}, a)- Q(S_t, A_t)]$$
-I dette tilfælde vil den lærte action-value function $Q$ 
+I dette tilfælde vil den lærte action-value function $Q$ direkte approksimere $q_*$ uanset af hvilken policy der følges.
+- Policy har stadig en effekt i det den bestemmer hvilke state-action par der besøges og opdateres.
+- Alt der skal til for at garantere konvergering er at alle state-action par hele tiden bliver besøgt og opdateret.
+
+Q-learning algoritmen vises her
+![[Pasted image 20261217102349.png]]
+
+Backup diagrammet ses her
+![[Pasted image 20261217102530.png]]
+
+
 
 
 
