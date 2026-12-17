@@ -160,6 +160,13 @@ Givet en næste state $S_{t+1}$ bevæger denn algoritme sige _deterministisk_ i 
 Backup diagrammet ses her
 ![[Pasted image 20261217103210.png]]
 
+Expected SARSA er mere kompleks end SARSA, men eliminerer tilgengæld variansen der er på grund af tilfældigt valg af $A_{t+1}$.
+
+### Maximization Bias and Double Learning
+I alle de eksempler vi har kigget på indtil videre har _max_ været en del på en eller anden måde.
+- For Q-learning indgik max direkte i valget
+- For SARS
+
 
 
 
