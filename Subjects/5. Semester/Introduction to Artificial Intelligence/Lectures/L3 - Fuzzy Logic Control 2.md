@@ -12,7 +12,9 @@
 
 ---
 # Relevant documents
-
+[[2026-09-17 - Fuzzy Logic Control 2.pdf]]
+[[2026-09-17 - Fuzzy Logic Control 2_with_notes.pdf]]
+[[Fuzzy control 2 - Exercises.pdf]]
 
 # Topics
 
