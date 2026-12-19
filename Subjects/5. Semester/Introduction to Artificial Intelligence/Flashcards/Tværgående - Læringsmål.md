@@ -59,6 +59,7 @@ Hvilke parametre tuner man i RL, og hvad er effekten?
 - $c$: exploration i UCB
 - $Q_1$: optimistisk startværdi giver tidlig exploration
 - $\gamma$: horisont (0: myopic, mod 1: farsighted)
+<!--SR:!2026-12-19,0,230-->
 
 Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 ?
@@ -92,6 +93,7 @@ Hvad er forskellen på $v_\pi$, $v_*$, $V$ og $q_\pi$, $q_*$, $Q$?
 - $v_\pi(s)$, $q_\pi(s,a)$: sande values under policy $\pi$
 - $v_*(s)$, $q_*(s,a)$: sande **optimale** values
 - $V(s)$, $Q(s,a)$: **estimater** (det algoritmerne opdaterer)
+<!--SR:!2026-12-22,3,250-->
 
 Hvad betyder $\pi$, $\pi_*$, $\pi'$ og $b$?
 ?
