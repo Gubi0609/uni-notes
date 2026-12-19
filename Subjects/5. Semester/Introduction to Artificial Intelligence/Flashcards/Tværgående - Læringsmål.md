@@ -1,4 +1,4 @@
-#flashcards/AI
+#flashcards/AI/Extra
 
 # Tværgående - Læringsmål og notation
 
