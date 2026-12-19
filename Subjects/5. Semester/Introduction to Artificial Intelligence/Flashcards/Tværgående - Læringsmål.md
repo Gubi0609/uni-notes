@@ -59,7 +59,7 @@ Hvilke parametre tuner man i RL, og hvad er effekten?
 - $c$: exploration i UCB
 - $Q_1$: optimistisk startværdi giver tidlig exploration
 - $\gamma$: horisont (0: myopic, mod 1: farsighted)
-<!--SR:!2026-12-19,0,230-->
+<!--SR:!2026-12-20,1,210-->
 
 Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 ?
