@@ -20,6 +20,7 @@ Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 - **DP**: miljøets dynamik $p$ er **kendt** og state-rummet er overkommeligt
 - **MC**: ingen model, **episodic** opgave, og det er acceptabelt at vente til episodens slutning
 - **TD** (Sarsa, Q-learning): ingen model, behov for **online** læring, også i continuing tasks
+<!--SR:!2026-12-22,1,230-->
 
 Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 ?
@@ -59,7 +60,7 @@ Hvilke parametre tuner man i RL, og hvad er effekten?
 - $c$: exploration i UCB
 - $Q_1$: optimistisk startværdi giver tidlig exploration
 - $\gamma$: horisont (0: myopic, mod 1: farsighted)
-<!--SR:!2026-12-20,1,210-->
+<!--SR:!2026-12-23,2,210-->
 
 Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 ?
@@ -87,6 +88,7 @@ Hvad betyder $S_t$, $A_t$, $R_{t+1}$, $G_t$ og $T$?
 - $R_{t+1}$: reward efter action $A_t$
 - $G_t$: (discounted) return fra $t$
 - $T$: sidste tidsskridt i en episode
+<!--SR:!2026-12-22,1,230-->
 
 Hvad er forskellen på $v_\pi$, $v_*$, $V$ og $q_\pi$, $q_*$, $Q$?
 ?
@@ -101,6 +103,7 @@ Hvad betyder $\pi$, $\pi_*$, $\pi'$ og $b$?
 - $\pi_*$: optimal policy
 - $\pi'$: forbedret policy (efter policy improvement)
 - $b$: **behaviour policy** (genererer data i off-policy; $\pi$ er så target)
+<!--SR:!2026-12-22,1,230-->
 
 Hvad betyder $\gamma$, $\alpha$, $\varepsilon$, $\theta$ og $c$?
 ?
