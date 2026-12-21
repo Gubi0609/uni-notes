@@ -13,6 +13,7 @@ Sammenlign **DP**, **Monte Carlo** og **TD** på model, bootstrapping, opdaterin
 | Opdaterer | sweeps over alle states | efter hver episode | efter hvert tidsskridt (online) |
 | Update-type | expected | sample (hele returnen) | sample (ét trin) |
 | Opgaver | episodic/continuing | kun episodic | episodic/continuing |
+<!--SR:!2026-12-22,1,230-->
 
 Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 ?
@@ -30,12 +31,14 @@ Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 | Target for $Q(S_t,A_t)$ | $R_{t+1}+\gamma Q(S_{t+1},A_{t+1})$ | $R_{t+1}+\gamma\max_aQ(S_{t+1},a)$ | $R_{t+1}+\gamma\sum_a\pi(a\mid S_{t+1})Q(S_{t+1},a)$ |
 | Estimerer | $q_\pi$ | $q_*$ | $q_\pi$ |
 | Bemærkning | varians fra valg af $A_{t+1}$ | maximization bias | ingen varians fra $A_{t+1}$, dyrere |
+<!--SR:!2026-12-21,0,230-->
 
 Hvad er forskellen på MC og TD i bias og varians?
 ?
 - **MC**: bruger den faktiske return, så **unbiased**, men **høj varians** (afhænger af mange tilfældige trin)
 - **TD**: bruger et estimat i target (**bootstrapping**), så **biased**, men **lavere varians**
 - Observeret: TD konvergerer ofte hurtigere. MC har lavest fejl på *tidligere* data, TD på *fremtidig* data
+<!--SR:!2026-12-23,2,230-->
 
 Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic initial values, UCB, gradient bandit)?
 ?
@@ -43,6 +46,7 @@ Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic in
 - **UCB**: eksplorerer efter usikkerhed, men er svær at udvide til generel RL
 - **Gradient bandit**: lærer preferences med baseline $\bar R_t$
 - Alle metoder har en optimal parameter-værdi i midten af deres interval (**parameter study**)
+<!--SR:!2026-12-21,0,230-->
 
 ## Evaluering og tuning
 
@@ -52,6 +56,7 @@ Hvordan sammenligner og evaluerer man RL-algoritmer?
 - **Parameter study**: performance som funktion af hver metodes parameter
 - **RMS-fejl** af value-estimater mod de sande values som funktion af episoder (fx TD vs. MC i random walk)
 - Resultater skal vises med figurer ved den mundtlige eksamen
+<!--SR:!2026-12-21,0,230-->
 
 Hvilke parametre tuner man i RL, og hvad er effekten?
 ?
@@ -70,6 +75,7 @@ Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 4. Vælg t-norm/s-norm og defuzzification (COG eller center average)
 5. Simulér og evaluér (overshoot, rise time, settling time, steady state error)
 6. **Tune**: input/output-gains, membership functions (placering og centre) og evt. flere regler
+<!--SR:!2026-12-22,1,230-->
 
 ## Valg af teknik
 
@@ -78,6 +84,7 @@ Hvornår bruger man klassisk kontrol, fuzzy control og reinforcement learning?
 - **Klassisk kontrol**: nøjagtig matematisk model (ODE'er) af processen
 - **Fuzzy control**: ingen god model, men en **ekspert eller operatør** kan beskrive reglerne, eller processen er nonlinear
 - **RL**: ingen model og ingen færdige regler, men der er et **reward-signal**, og agenten kan lære ved interaktion (fx robotter i ukendte miljøer)
+<!--SR:!2026-12-25,4,270-->
 
 ## Notation: reinforcement learning
 
@@ -112,6 +119,7 @@ Hvad betyder $\gamma$, $\alpha$, $\varepsilon$, $\theta$ og $c$?
 - $\varepsilon$: sandsynlighed for exploration
 - $\theta$: lille tærskel for stop ($\Delta<\theta$) i DP
 - $c$: exploration-parameter i UCB
+<!--SR:!2026-12-24,3,250-->
 
 Hvad betyder $\rho$, $\delta$, $\Delta$ og $\mathbb 1$?
 ?
@@ -119,12 +127,14 @@ Hvad betyder $\rho$, $\delta$, $\Delta$ og $\mathbb 1$?
 - $\delta_t$: TD error $R_{t+1}+\gamma V(S_{t+1})-V(S_t)$
 - $\Delta$: største ændring i en sweep
 - $\mathbb 1_{predicate}$: 1 hvis predikatet er sandt, ellers 0
+<!--SR:!2026-12-21,0,230-->
 
 Hvad betyder $\doteq$, $\leftarrow$ og $\arg\max$?
 ?
 - $\doteq$: "er pr. definition lig med"
 - $\leftarrow$: tildeling/opdatering (værdien til højre gemmes i variablen til venstre)
 - $\arg\max_a f(a)$: den $a$, der giver størst $f(a)$ (i modsætning til $\max_a f(a)$, som er værdien)
+<!--SR:!2026-12-24,3,250-->
 
 ## Notation: fuzzy logic
 
@@ -134,6 +144,7 @@ Hvad betyder $\mu_A(x)$, $\mathcal U$, $\tilde u$ og $\tilde A^j$?
 - $\mathcal U$: universe of discourse
 - $\tilde u$: linguistic variable
 - $\tilde A^j$: linguistic value (fx "possmall")
+<!--SR:!2026-12-21,0,230-->
 
 Hvad betyder $r(t)$, $y(t)$, $u(t)$, $e(t)$, $g_0$, $g_1$ og $h$ i fuzzy control?
 ?
