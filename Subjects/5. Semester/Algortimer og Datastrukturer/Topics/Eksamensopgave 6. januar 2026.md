@@ -1,0 +1,129 @@
+# Opgave 1.1
+Skriv en rekursiv algoritme, som kan returnere værdien af N! (N fakultet).
+Kaldt med N = 5, returneres 120 (5\*4\*3\*2\*1)
+
+## Kode
+```cpp
+#include <iostream>
+
+
+int fakultet(int N){
+
+    if (N <= 1) return 1;
+
+    return N*fakultet(N-1);
+}
+
+int main() {
+
+    int N = 5;
+
+    std::cout << fakultet(N) << std::endl;
+
+    return 0;
+}
+```
+
+## Output
+```
+120
+```
+
+# Opgave 1.2
+Skriv en rekursiv algoritme, som kan afgøre, om et array er sorteret eller ej. 
+Signaturforslag C++: `bool isSorted(int arr [], int index, int arrayLength)` 
+Signaturforslag Java og C#: `boolean isSorted(int[] arr, int index)` 
+
+- {23,44,61,90,112} returnerer **true**. 
+- {23,44,31,90,112} returnerer **false**.
+
+## Kode
+```cpp
+#include <iostream>
+
+bool isSorted(int arr[], int index, int arrayLength) {
+
+    if (index == arrayLength-1) return true;
+
+    return (arr[index] <= arr[index + 1]) * isSorted(arr, index+1, arrayLength);
+    
+}
+
+int main() {
+    int arr1[5] = {23, 44, 61, 90, 112};
+    int arr2[5] = {23, 44, 31, 90, 112};
+
+    std::cout << isSorted(arr1, 0, 5) << std::endl;
+    std::cout << isSorted(arr2, 0, 5) << std::endl;
+    
+    return 0;
+}
+```
+
+## Output
+```
+1
+0
+```
+
+# Opgave 2
+Beskriv følgende algoritme
+```java
+public static long myMethod(long N) 
+{ 
+	long x = 0; 
+	for (int i = 0; i < N; i++) 
+	{ 
+		for (int j = 0; j < N; j += j+1) 
+		{ 
+			for (int k = 0; k < N; k +=(i+j+5)) 
+			{ 
+				x++; 
+			} 
+		} 
+		if (i > 1024) i++; 
+	} 
+	return x; 
+}
+```
+
+Giv dit bedste bud på algoritmens tidskompleksitet i Store-O notationen. 
+Dit svar skal begrundes detaljeret, helst ved hjælp af testresultater.
+
+## Svar
+- `i` loop: $O(N)$, da loopet bare er et simpelt for loop der løber fra $i=0$ til $i=N$.
+- `j` loop: $O(\log N)$, da for hvert loop, ganges `j` egentlig med to (og lægges én til, men den ser vi bort fra) idet $j=j+j\rightarrow j=j\cdot 2$.
+- `k` loop: $O(\log N)$, da hver gang `k` forøges er det afhængigt af `i` og `j`. Det er en harmonisk stigning, og det tætteste vi har på dette er at det er en halvering af problemet, altså $O(\log N)$.
+
+Således
+$$O(N\cdot \log N \cdot \log N)=\boxed{O(N\log^2 N)}$$
+Der er indsat en `if (i > 1024) i++`, hvilket vil gøre `i` loopet til $O(2N)$ for $i>1024$, men da vi ser bort fra disse talværdier i O-notation, gør dette ingen forskel.
+
+# Opgave 3
+Et palindrom er et ord som staves ens, når man læser det forfra, og når man læser det bagfra. 
+Eksempler: 
+- otto mellem kajak 
+
+Længden på et palindrom antages at være minimum tre karakterer. Der skelnes mellem store og små bogstaver. **Otto** er således _ikke_ et palindrom. 
+
+Opgaven går ud på at skrive en algoritme, som kan tjekke en tekst for indholdet af palindromer og returnere antallet. Hvis teksten indeholder et eller flere ulovlige tegn, returneres -1. 
+Lovlige tegn: 
+- Store og små bogstaver i det engelske alfabet: a-z og A-Z 
+- Følgende tegn . , ; ! ? (punktum, komma, semikolon, udråbstegn og spørgsmålstegn) 
+
+Hvis der skal opnås fuld points, må der kun anvendes metoder fra `string/String`-klassen til fremfinding af enkeltkarakterer i en tekststreng: 
+- Java: charAT() 
+- C++: at() 
+- C#: kantet parentes med position, fx str[i] 
+
+Forslag til signatur:
+- Java: `public int antalPalindromer(String tekst)` 
+- C++ `int antalPalindromer(string tekst)` 
+- C# `public int AntalPalindromer(string tekst)` 
+
+Eksempler: 
+- ”Min hat, den har tre buler. Tre buler har min hat!” returner 0 – ingen palindromer. 
+- ”Anna betalte sine regninger” returnerer 1 (regninger); Anna er ikke et palindrom. 
+- ”Olfert+ roede en tur i sin kajak” returnerer -1; + er et ulovligt tegn. 
+
+Endelig skal du analysere din algoritmes tidskompleksitet og angive hvilken Store-O (Big-Oh), den tilhører.
