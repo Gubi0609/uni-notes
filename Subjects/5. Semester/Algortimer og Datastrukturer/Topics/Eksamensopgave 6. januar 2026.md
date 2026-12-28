@@ -93,4 +93,17 @@ Dit svar skal begrundes detaljeret, helst ved hjælp af testresultater.
 ## Svar
 - `i` loop: $O(N)$, da loopet bare er et simpelt for loop der løber fra $i=0$ til $i=N$.
 - `j` loop: $O(\log N)$, da for hvert loop, ganges `j` egentlig med to (og lægges én til, men den ser vi bort fra) idet $j=j+j\rightarrow j=j\cdot 2$.
-- `k` loop: 
+- `k` loop: $O(\log N)$, da hver gang `k` forøges er det afhængigt af `i` og `j`. Det er en harmonisk stigning, og det tætteste vi har på dette er at det er en halvering af problemet, altså $O(\log N)$.
+
+Således
+$$O(N\cdot \log N \cdot \log N)=\boxed{O(N\log^2 N)}$$
+Der er indsat en `if (i > 1024) i++`, hvilket vil gøre `i` loopet til $O(2N)$ for $i>1024$, men da vi ser bort fra disse talværdier i O-notation, gør dette ingen forskel.
+
+# Opgave 3
+Et palindrom er et ord som staves ens, når man læser det forfra, og når man læser det bagfra. 
+Eksempler: 
+- otto mellem kajak 
+
+Længden på et palindrom antages at være minimum tre karakterer. Der skelnes mellem store og små bogstaver. **Otto** er således _ikke_ et palindrom. 
+
+Opgaven går ud på at skrive en algoritme, som kan tjekke en tekst for indholdet af palindromer og returnere antallet. Hvis teksten indeholder et eller flere ulovlige tegn, returneres -1. Lovlige tegn: • Store og små bogstaver i det engelske alfabet: a-z og A-Z • Følgende tegn . , ; ! ? (punktum, komma, semikolon, udråbstegn og spørgsmålstegn) Hvis der skal opnås fuld points, må der kun anvendes metoder fra string/String-klassen til fremfinding af enkeltkarakterer i en tekststreng: Java: charAT() C++: at() C#: kantet parentes med position, fx str[i] Forslag til signatur: Java: public int antalPalindromer(String tekst) C++ int antalPalindromer(string tekst) C# public int AntalPalindromer(string tekst) Eksempler: ”Min hat, den har tre buler. Tre buler har min hat!” returner 0 – ingen palindromer. ”Anna betalte sine regninger” returnerer 1 (regninger); Anna er ikke et palindrom. ”Olfert+ roede en tur i sin kajak” returnerer -1; + er et ulovligt tegn. Endelig skal du analysere din algoritmes tidskompleksitet og angive hvilken Store-O (Big-Oh), den tilhører.
