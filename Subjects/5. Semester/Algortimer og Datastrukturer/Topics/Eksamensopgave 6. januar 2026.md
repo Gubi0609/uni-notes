@@ -36,3 +36,58 @@ Signaturforslag Java og C#: `boolean isSorted(int[] arr, int index)`
 
 - {23,44,61,90,112} returnerer **true**. 
 - {23,44,31,90,112} returnerer **false**.
+
+## Kode
+```cpp
+#include <iostream>
+
+bool isSorted(int arr[], int index, int arrayLength) {
+
+    if (index == arrayLength-1) return true;
+
+    return (arr[index] <= arr[index + 1]) * isSorted(arr, index+1, arrayLength);
+    
+}
+
+int main() {
+    int arr1[5] = {23, 44, 61, 90, 112};
+    int arr2[5] = {23, 44, 31, 90, 112};
+
+    std::cout << isSorted(arr1, 0, 5) << std::endl;
+    std::cout << isSorted(arr2, 0, 5) << std::endl;
+    
+    return 0;
+}
+```
+
+## Output
+```
+1
+0
+```
+
+# Opgave 2
+Beskriv følgende algoritme
+```java
+public static long myMethod(long N) 
+{ 
+	long x = 0; 
+	for (int i = 0; i < N; i++) 
+	{ 
+		for (int j = 0; j < N; j += j+1) 
+		{ 
+			for (int k = 0; k < N; k +=(i+j+5)) 
+			{ 
+				x++; 
+			} 
+		} 
+		if (i > 1024) i++; 
+	} 
+	return x; 
+}
+```
+
+Giv dit bedste bud på algoritmens tidskompleksitet i Store-O notationen. 
+Dit svar skal begrundes detaljeret, helst ved hjælp af testresultater.
+
+## Svar
