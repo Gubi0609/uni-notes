@@ -91,3 +91,6 @@ Giv dit bedste bud på algoritmens tidskompleksitet i Store-O notationen.
 Dit svar skal begrundes detaljeret, helst ved hjælp af testresultater.
 
 ## Svar
+- `i` loop: $O(N)$, da loopet bare er et simpelt for loop der løber fra $i=0$ til $i=N$.
+- `j` loop: $O(\log N)$, da for hvert loop, ganges `j` egentlig med to (og lægges én til, men den ser vi bort fra) idet $j=j+j\rightarrow j=j\cdot 2$.
+- `k` loop: 
