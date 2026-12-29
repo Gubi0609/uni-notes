@@ -619,3 +619,5 @@ Internal path length med blade:
 $$0\cdot 1 + 1\cdot 2 +2 \cdot 3 + 3 \cdot 5 + 4 \cdot 3 = 2+6+15+12=35$$
 Internal path length uden blade:
 $$0\cdot 1+1\cdot 2+2\cdot 3+3\cdot 5=23$$
+Post order traversering er _left_, _right_, _node_
+- Dette betyder at vi starter 
