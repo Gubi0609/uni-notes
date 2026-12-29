@@ -343,8 +343,8 @@ Så får vi denne tabel
 | Indeks | Værdi | Hop      |
 | ------ | ----- | -------- |
 | ...    | ...   | ...      |
-| 31     | A     | **1110** |
-| 32     | M     | **0001** |
+| 31     | A     | 1110 |
+| 32     | M     | 0001 |
 | 33     | J     | 0000     |
 | 34     | C     | 1000     |
 | 35     | I     | **0010** |
@@ -362,4 +362,55 @@ O indekser til 26, denne plads er fri, så vi indsætter bare O og opdaterer hop
 | ...    | ...   | ...  |
 
 #### P
-P indekser til 39, som er taget af E, så vi begynder at led
+P indekser til 39, som er taget af E, så vi begynder at lede efter en ny plads
+- Indeks 40 er frit og $40-39=1\leq 3$, altså placerer vi P her
+- Vi opdaterer hopmappet i indeks 39 for at reflektere P's plads: **1100**
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| ...    | ...   | ...      |
+| 39     | E     | **1100** |
+| 40     | P     | 0000     |
+| ...    | ...   | ...      |
+
+#### Q
+Q indekser til 27, som er taget af D. Vi kigger altså fremad
+- Plads 28 er taget af L
+- Plads 29 er taget af H
+- Plads 30 er fri og $30-27=3\leq 3$. Vi placerer Q her.
+- Vi opdaterer hopmappet i indeks 27 for at reflektere Q's plads: **1101**
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| ...    | ...   | ...      |
+| 27     | D     | **1101** |
+| 28     | L     | 0000     |
+| 29     | H     | 1000     |
+| 30     | Q     | 0000     |
+| ...    | ...   | ...      |
+
+#### Den endelige tabel
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| 22     |       | 0000     |
+| 23     | F     | 1000     |
+| 24     |       | 0000     |
+| 25     | B     | 1000     |
+| 26     | O     | 1000     |
+| 27     | D     | 1100     |
+| 28     | L     | **0000** |
+| 29     | H     | 1000     |
+| 30     |       | 0000     |
+| 31     | A     | 1110     |
+| 32     | M     | 0001     |
+| 33     | J     | 0000     |
+| 34     | C     | 1000     |
+| 35     | I     | 0010     |
+| 36     | K     | 1000     |
+| 37     | N     | 0000     |
+| 38     |       | 0000     |
+| 39     | E     | 1000     |
+| 40     |       | 0000     |
+| 41     | G     | 1000     |
+| 42     |       | 0000     |
