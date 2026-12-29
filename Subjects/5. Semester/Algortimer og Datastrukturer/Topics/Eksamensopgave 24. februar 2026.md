@@ -501,6 +501,20 @@ Jeg starter i node a
 | 8        | H   | F   | 4    |
 | 9        | I   | J   | 5    |
 
+```mermaid
+flowchart LR
+
+	A ===|1| C
+	A ====|2| D
+	D ===|3| B
+	B ===|2| G
+	A ===|8| E
+	G ===|8| H
+	E ===|2| I
+	H ===|4| F
+	I ===|5| J
+```
+
 ### Kruskal
 Jeg starter med at sortere alle grenene og deres vægt.
 ![[Pasted image 20261229163822.png]]
@@ -518,8 +532,8 @@ Jeg starter med at sortere alle grenene og deres vægt.
 | 8        | J   | I   | 5    |
 | 9        | A   | B   | 6    |
 | 10       | A   | E   | 8    |
-| 11       | E   | H   | 8    |
-| 12       | G   | H   | 8    |
+| 11       | G   | H   | 8    |
+| 12       | E   | H   | 8    |
 | 13       | H   | I   | 9    |
 | 14       | F   | I   | 9    |
 | 15       | E   | F   | 11   |
@@ -538,13 +552,22 @@ Jeg starter med at sortere alle grenene og deres vægt.
 | 5        | B   | D   | 3    |
 | 6        | H   | F   | 4    |
 | 7        | J   | I   | 5    |
-| 8        |     |     |      |
-| 9        |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
-|          |     |     |      |
+| 8        | A   | E   | 8    |
+| 9        | G   | H   | 8    |
+
+```mermaid
+flowchart LR
+	A ===|1| C
+	A ===|2| D
+	B ===|2| G
+	E ===|2| I
+	B ===|3| D
+	H ===|4| F
+	J ===|5| I
+	A ===|8| E
+	G ===|8| H
+```
+
+> Selvom grafen ser anderledes ud er forbindelserne de samme **ENDNU EN GRUND TIL AT TEGNE DET I HÅNDEN, DA MAN SÅ NEMMERE KAN SE SAMMENHÆNGEN DA POSITIONERNE IKKE ÆNDRER SIG**.
+
+# Opgave 6
