@@ -31,6 +31,9 @@ int main() {
 ```
 
 # Opgave 1.2
+
+
+# Opgave 2
 Betragt følgende algoritme
 ```java
 public static int myMethod(int N) 
@@ -52,3 +55,16 @@ public static int myMethod(int N)
 	return x; 
 }
 ```
+
+Giv dit bedste bud på algoritmens tidskompleksitet i Store-O notationen. 
+Dit svar skal begrundes detaljeret, gerne ved hjælp af testresultater
+
+## Svar
+- `i` loop: $O(N\sqrt N)$ da `i` loopet løber op til $N\sqrt N$.
+- `j` loop: $O(\log N)$ da for hver gennemgang af loopet ganges `j` med 2, hvilekt fører til en halvering af problemet.
+- `k` loop; $O(N)$ da loopet løber op til $N\cdot 10$, men vi ser bort fra tal-værdier i Store-O notation. Derfor bliver det bare $N$.
+
+I alt bliver det så
+$$O(N\sqrt N\cdot \log N\cdot N)=O(N^2\sqrt N\log N)=\boxed {O(\log N)}$$
+
+# Opgave 3
