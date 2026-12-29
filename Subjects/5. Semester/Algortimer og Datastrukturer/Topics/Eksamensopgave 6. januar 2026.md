@@ -331,3 +331,35 @@ Så får vi for denne ene værdi
 | ...    | ...   | ...      |
 
 #### N
+N indekser til 35, som vi lige har fyldt ud med I. Altså må vi kigge fremad.
+- Vi kigger efter første ledige plads
+	- Indeks 36 er fyldt (K)
+	- Indeks 37 er tomt og $37-35=2\leq 3$.
+- Vi placerer N er indeks 37
+- Vi opdaterer dernæst hopmap i indeks 35 for at reflektere N's nye plads: **0010**
+
+Så får vi denne tabel
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| ...    | ...   | ...      |
+| 31     | A     | **1110** |
+| 32     | M     | **0001** |
+| 33     | J     | 0000     |
+| 34     | C     | 1000     |
+| 35     | I     | **0010** |
+| 36     | K     | 1000     |
+| 37     | N     | 0000     |
+| ...    | ...   | ...      |
+
+#### O
+O indekser til 26, denne plads er fri, så vi indsætter bare O og opdaterer hopmappet for denne plads for at vise at O hører til der
+
+| Indeks | Værdi | Hop  |
+| ------ | ----- | ---- |
+| ...    | ...   | ...  |
+| 26     | O     | 1000 |
+| ...    | ...   | ...  |
+
+#### P
+P indekser til 39, som er taget af E, så vi begynder at led
