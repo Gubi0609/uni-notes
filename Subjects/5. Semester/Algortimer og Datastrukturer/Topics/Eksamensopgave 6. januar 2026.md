@@ -309,4 +309,5 @@ Altså er der kun én fejl at rette: L's hopscotchmap er forkert, da den tælder
 ![[Pasted image 20261229110746.png]]
 
 Vi starter bare fra toppen. Vi kan se at M indekser til 31 ligesom A og J
-- Eftersom A allerede har plads 32, tjekker vi de efterfølgende felter for frihed: 32, 33, 34 alle sammen fulde. **35 ledig**, men distancen fra 31 er $35-31=4>3$ (3 fordi det er det hopscotchmappet kan dække), så vi rykker I til 35
+- Eftersom A allerede har plads 32, tjekker vi de efterfølgende felter for frihed: 32, 33, 34 alle sammen fulde. **35 ledig**, men distancen fra 31 er $35-31=4>3$ (3 fordi det er det hopscotchmappet kan dække).
+- Vi kigger så igen fra 32 op til 34 og tjekker efter den første celle $k$ ($j-k\leq H-1$ hvor j er celle 35 og H er længden af hopmap, altså 4), hvis hopmap markerer en værdi $y$ som er gemt før $j$ ($\text{pos}(y)<j$). _Den første dette gælder for er I, da dens hopmap viser dens eget indeks, 32_. Vi rykker så **I til 35** og opdaterer hopmap
