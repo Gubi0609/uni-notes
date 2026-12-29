@@ -1689,6 +1689,7 @@ int main() {
 
 ```cpp
 vector<int> v = {5, 3, 9};  v.push_back(1);  v.pop_back();  v.size();  v.empty();  v.back();  v.front();
+vector<int> sv(v.begin() + 1, v.end() - 1) // subvector from index 1 to second to last
 v.insert(v.begin() + 1, 42);  v.erase(v.begin());               // O(N) in the middle
 sort(v.begin(), v.end());                                          // O(N log N)
 sort(v.begin(), v.end(), greater<int>());                          // descending
