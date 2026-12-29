@@ -620,4 +620,7 @@ $$0\cdot 1 + 1\cdot 2 +2 \cdot 3 + 3 \cdot 5 + 4 \cdot 3 = 2+6+15+12=35$$
 Internal path length uden blade:
 $$0\cdot 1+1\cdot 2+2\cdot 3+3\cdot 5=23$$
 Post order traversering er _left_, _right_, _node_
-- Dette betyder at vi starter 
+- Dette betyder at vi starter fra venstre og besøger derefter højre subtræ før vi besøger noden. Når en node er besøgt, og en anden node på samme niveau har subtræer, besøger vi disse subtrærer igen fra venstre mod højre
+
+Altså:
+25, 16, 42, 46, 55, 53, 62, 64, 63, 70, 65, 41, 74, 60
