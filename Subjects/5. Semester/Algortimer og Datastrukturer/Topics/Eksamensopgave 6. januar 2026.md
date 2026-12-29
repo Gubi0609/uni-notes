@@ -259,3 +259,6 @@ Du behøver kun at aflevere slutkonfigurationen af tabellen.
 ## Svar
 Eftersom det her er mig der øver mig til eksamen, uddyber jeg hele svaret.
 
+Jeg starter med at løbe kolonnerne af værdier og deres indeks igennem, og ser først om de er på den indeks plads i hopscotch tabellen, samt noterer hvis der er konflikt (altså flere der hasher til samme indeks).
+- **A**: Er på indeks 31, _correct_
+- **B**: 
