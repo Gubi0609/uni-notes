@@ -33,4 +33,22 @@ int main() {
 # Opgave 1.2
 Betragt følgende algoritme
 ```java
-public static int myMethod(int N) { int x = 0; for (int i = 0; i < N * Math.sqrt(N); i++) { for(int j = 0; j < N; j++) { for (int k = 0; k < N * 10; k++) { x++; } j *= 2; } } return x; }
+public static int myMethod(int N) 
+{ 
+	int x = 0; 
+	for (int i = 0; i < N * Math.sqrt(N); i++) 
+	{ 
+		for(int j = 0; j < N; j++) 
+		{ 
+			for (int k = 0; k < N * 10; k++) 
+			{ 
+				x++; 
+			} 
+				
+			j *= 2; 
+		} 
+	} 
+	
+	return x; 
+}
+```
