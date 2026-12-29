@@ -315,3 +315,4 @@ Vi kan se at funktionerne generelt set er meget ens...
 ```
 
 # Opgave 4
+Nedenstående array skal forestille en prioritetskø. I øverste række er prioriteterne angivet; i nederste række står de tilsvarende tabelindeks. Der er imidlertid to fejl (hvor heap order ikke er overholdt). Find fejlene og indsæt andre tal, så tabellen bliver en prioritetskø (heap order overholdt)
