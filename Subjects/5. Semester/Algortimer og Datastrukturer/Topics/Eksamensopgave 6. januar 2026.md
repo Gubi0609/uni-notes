@@ -589,15 +589,26 @@ For en prioritetskø gælder at en forælder er mindre end eller ligmed begge de
 
 Lad os derfor gennemgå og tjekke hvilke børn der passer til hvilken forælder og se om værdierne passer
 
-| Forælder | Barn 1 | Barn 2 | Kommentar |
-| -------- | ------ | ------ | --------- |
-| 11       | 17     | 28     |           |
-| 17       | 23     | 68     |           |
-| 28       | 49     | 29     |           |
-| 23       | 25     | 56     |           |
-| 68       | 97     | 106    |           |
-| 49       | 118    | **48** |           |
-| 29       | 65     | 76     |           |
-| 25       | 69     | 27     |           |
-| 56       | 68     | 62     |           |
+| Forælder | Barn 1 | Barn 2 | Kommentar                                                 |
+| -------- | ------ | ------ | --------------------------------------------------------- |
+| 11       | 17     | 28     |                                                           |
+| 17       | 23     | 68     |                                                           |
+| 28       | 49     | 29     |                                                           |
+| 23       | 25     | 56     |                                                           |
+| 68       | 97     | 106    |                                                           |
+| 49       | 118    | **48** | Barn 2 (indeks 13) er lavere end dets forælder (indeks 6) |
+| 29       | 65     | 76     |                                                           |
+| 25       | 69     | 27     |                                                           |
+| 56       | _68_   | 62     | 68 er allerede opstået                                    |
+
+Tabellen kan ikke være en prioritetskø da barnet på indeks 13 (værdi 48) er mindre end dets forælder på indeks 6 (værdi 49).
+68 opstår også to gange i tabellen. For nogle prioritetskøer gælder at der ikke må være den samme prioritet flere gange, men det er ikke gjort klart for denne opgave. Jeg vælger dog at tælle den med.
+
+# Opgave 6
+![[Pasted image 20261229131844.png]]
+
+Ovenfor ses et binært søgetræ. 
+Hvilke yderligere egenskaber har dette træ? 
+Hvad er træets internal path length med og uden blade? 
+Angiv nodernes rækkefølge i en post-order traversering.
 

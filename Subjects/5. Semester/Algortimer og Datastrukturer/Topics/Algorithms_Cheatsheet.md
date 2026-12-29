@@ -922,6 +922,9 @@ void minSortering(const std::vector<int>& arr) {
 - **n-ary tree** (files, XML, syntax trees, game trees): node = `element, firstChild, nextSibling`.
 - **Expression/syntax trees** are used in compilers (post-order evaluates an expression).
 
+Herunder ses et binært søgetræ
+![[Pasted image 20261229131948.png|554]]
+
 ### 11.2 Traversals
 | Order | Visit | Use |
 |---|---|---|
