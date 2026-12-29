@@ -127,3 +127,114 @@ Eksempler:
 - ”Olfert+ roede en tur i sin kajak” returnerer -1; + er et ulovligt tegn. 
 
 Endelig skal du analysere din algoritmes tidskompleksitet og angive hvilken Store-O (Big-Oh), den tilhører.
+
+## Kode
+```cpp
+#include <algorithm>
+#include <iostream>
+#include <string>
+#include <vector>
+
+bool isLetter(char c) {
+
+    if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z')) return true;
+
+    return false;
+
+}
+
+bool isLegalChar(char c) {
+
+    if (isLetter(c) || c == ' ' || c == '.' 
+        || c == ',' || c == ';' || c == '!' || c == '?') return true;
+
+    return false;
+}
+
+int numOfPalindromes(std::string str) {
+
+    int numOfPal = 0;
+
+    // Check for illegal characters
+    for (int i = 0; i < str.length(); i++) {
+
+        char currentChar = str.at(i);
+
+        if (!isLegalChar(currentChar)) return -1;
+
+    }
+
+    // Empty string to hold our current word
+    std::vector<char> currentWord = {};
+    std::vector<char> reverseCurrentWord = {};
+
+    // Run through the whole string
+    for (int i = 0; i < str.length(); i++) {
+
+        char currentChar = str.at(i);
+
+        if (isLetter(currentChar)) {
+            currentWord.push_back(currentChar);
+        } else if (currentWord.size() >= 3) {
+            // If currentWord is at least 3 characters, begin check of palindrome
+            reverseCurrentWord = currentWord;
+            std::reverse(reverseCurrentWord.begin(), reverseCurrentWord.end());
+
+            if (currentWord == reverseCurrentWord) numOfPal++;
+
+            // Reset current word and reverse for next word.
+            currentWord = {};
+            reverseCurrentWord = {};
+
+        }
+
+    }
+
+    // Check if last word is pallindrome
+    if (currentWord.size() >= 3) {
+            // If currentWord is at least 3 characters, begin check of palindrome
+            reverseCurrentWord = currentWord;
+            std::reverse(reverseCurrentWord.begin(), reverseCurrentWord.end());
+
+            if (currentWord == reverseCurrentWord) numOfPal++;
+
+            // Reset current word and reverse for next word.
+            currentWord = {};
+            reverseCurrentWord = {};
+        }
+
+    return numOfPal;
+}
+
+int main() {
+
+    std::string test = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ.,;!? ";
+    std::cout << numOfPalindromes(test) << std::endl;
+
+    std::string test1 = "Anna betalte sine regninger";
+    std::cout << numOfPalindromes(test1) << std::endl;
+
+    std::string test2 = "Min hat, den har tre buler. Tre buler har min hat!";
+    std::cout << numOfPalindromes(test2) << std::endl;
+
+    std::string test3 = "Olfert+ roede en tur i sin kajak";
+    std::cout << numOfPalindromes(test3) << std::endl;
+
+    return 0;
+}
+```
+## Output
+```
+0
+1
+0
+-1
+```
+
+## Store-O analyse
+Vi ser at der i starten af `numOfPalindromes` er et for-loop, der kører igennem hele string og checker for ulovlige karaktere.
+- Dette er altså $O(N)$ hvor $N$ er længden af string.
+
+Dernæst kommer endnu et for loop, der faktisk også kører igennem hele string, altså endnu en $O(N)$.
+
+Udover det er der ikke nogle loops. Jeg ved ikke hvad tidskompleksiteten er for `std::reverse
