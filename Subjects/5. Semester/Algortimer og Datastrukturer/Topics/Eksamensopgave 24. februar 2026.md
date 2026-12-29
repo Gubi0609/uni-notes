@@ -111,3 +111,207 @@ Eksempel 3: {13,6,67,55,44,55,89,95,69,74,36,19,6,71,44,61,16} to bjerge; det l�
 Et tal kan godt indgå i flere bjerge: 
 I denne tabel {17,29,12,6,7,12,10,8,25,23,38,17,19} indgår tallet 6 både i {17,29,12,6} og i {6,7,12,10,8}. 
 Hvis du løser opgaven i C++, er det tilladt at have størrelsen på arrayet med som parameter til metoden
+
+## Kode
+```cpp
+#include <algorithm>
+#include <iostream>
+#include <algorithm>
+
+bool isMountainInArray(int arr[], int sizeOfArray) {
+
+    bool ascending = false;
+    bool descending = false;
+
+    int previousEntry = 0;
+
+    bool mountains = false;
+    
+    int lengthOfAscend = 0;
+    int lengthOfDescend = 0;
+
+    for (int i = 0; i < sizeOfArray; i++) {
+
+        int currentEntry = arr[i];
+
+        if (currentEntry > previousEntry && !ascending) { // Starting ascend
+            if (descending) lengthOfAscend = 1; // Count previous entry as part of mountain
+            else lengthOfAscend = 0;
+
+            ascending = true;
+            descending = false;
+
+            lengthOfAscend = 0;
+            lengthOfAscend++;
+        } else if (currentEntry < previousEntry && !descending) { // Starting descend
+            ascending = false;
+            descending = true;
+
+            lengthOfDescend = 0;
+            lengthOfDescend++;
+        } else if (currentEntry > previousEntry && ascending) { // Continue ascend
+            lengthOfAscend++;
+        } else if (currentEntry < previousEntry && descending) { // Continue descend
+            lengthOfDescend++;
+        }
+
+        if (lengthOfAscend >= 2 && lengthOfDescend >= 2) mountains = true;
+
+        previousEntry = currentEntry;
+
+    }
+
+    return mountains;
+}
+
+int numOfMountainsInArray(int arr[], int sizeOfArray) {
+
+    bool ascending = false;
+    bool descending = false;
+
+    int previousEntry = 0;
+
+    int numOfMountains = 0;
+    bool mountain = false;
+    
+    int lengthOfAscend = 0;
+    int lengthOfDescend = 0;
+
+    for (int i = 0; i < sizeOfArray; i++) {
+
+        int currentEntry = arr[i];
+
+        if (currentEntry > previousEntry && !ascending) { // Starting ascend
+            if (descending) lengthOfAscend = 1; // Count previous entry as part of mountain
+            else lengthOfAscend = 0;
+
+            ascending = true;
+            descending = false;
+            mountain = false;
+
+            lengthOfAscend++;
+
+            lengthOfDescend = 0; // Since new ascend is started, ignore old descend
+            
+        } else if (currentEntry < previousEntry && !descending) { // Starting descend
+            ascending = false;
+            descending = true;
+
+            lengthOfDescend = 0;
+            lengthOfDescend++;
+        } else if (currentEntry > previousEntry && ascending) { // Continue ascend
+            lengthOfAscend++;
+        } else if (currentEntry < previousEntry && descending) { // Continue descend
+            lengthOfDescend++;
+        }
+
+        // Only increase number of mountains if not already on a registered mountain
+        if (lengthOfAscend >= 2 && lengthOfDescend >= 2 && !mountain) {
+            numOfMountains++;
+            mountain = true;
+        }
+
+        previousEntry = currentEntry;
+
+    }
+
+    return numOfMountains;
+}
+
+int lengthOfLongestMountainInArray(int arr[], int sizeOfArray) {
+    bool ascending = false;
+    bool descending = false;
+
+    int previousEntry = 0;
+
+    int longestMountain = 0;
+    bool mountain = false;
+    
+    int lengthOfAscend = 0;
+    int lengthOfDescend = 0;
+
+    for (int i = 0; i < sizeOfArray; i++) {
+
+        int currentEntry = arr[i];
+
+        if (currentEntry > previousEntry && !ascending) { // Starting ascend
+            if (descending) lengthOfAscend = 1; // Count previous entry as part of mountain
+            else lengthOfAscend = 0;
+
+            ascending = true;
+            descending = false;
+
+            lengthOfAscend++;
+
+            lengthOfDescend = 0; // Since new ascend is started, ignore old descend
+            
+        } else if (currentEntry < previousEntry && !descending) { // Starting descend
+            ascending = false;
+            descending = true;
+
+            lengthOfDescend = 0;
+            lengthOfDescend++;
+        } else if (currentEntry > previousEntry && ascending) { // Continue ascend
+            lengthOfAscend++;
+        } else if (currentEntry < previousEntry && descending) { // Continue descend
+            lengthOfDescend++;
+        }
+
+        // If currently on a mountain, check if it is the longest mountain
+        if (lengthOfAscend >= 2 && lengthOfDescend >= 2) {
+            longestMountain = std::max(longestMountain, lengthOfAscend + lengthOfDescend);
+        }
+
+        previousEntry = currentEntry;
+
+    }
+
+    return longestMountain;
+}
+
+int main() {
+
+    int arr1[17] = {12,34,56,1,3,19,12,55,78,34,48,6,53,19,20,7,11};
+    int arr2[18] = {6,4,11,17,19,9,5,2,99,11,66,4,14,51,6,7,88,76};
+    int arr3[17] = {13,6,67,55,44,55,89,95,69,74,36,19,6,71,44,61,16};
+
+    std::cout << isMountainInArray(arr1, 17) << std::endl;
+    std::cout << isMountainInArray(arr2, 18) << std::endl;
+    std::cout << isMountainInArray(arr3, 17) << std::endl;
+
+    std::cout << "=================" << std::endl;
+
+    std::cout << numOfMountainsInArray(arr1, 17) << std::endl;
+    std::cout << numOfMountainsInArray(arr2, 18) << std::endl;
+    std::cout << numOfMountainsInArray(arr3, 17) << std::endl;
+
+    std::cout << "=================" << std::endl;
+
+    std::cout << lengthOfLongestMountainInArray(arr1, 17) << std::endl;
+    std::cout << lengthOfLongestMountainInArray(arr2, 18) << std::endl;
+    std::cout << lengthOfLongestMountainInArray(arr3, 17) << std::endl;
+
+
+    return 0;
+
+}
+```
+
+Vi kan se at funktionerne generelt set er meget ens...
+
+## Output
+```
+0
+1
+1
+=================
+0
+1
+2
+=================
+0
+7
+5
+```
+
+# Opgave 4
