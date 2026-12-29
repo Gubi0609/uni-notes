@@ -308,6 +308,26 @@ Altså er der kun én fejl at rette: L's hopscotchmap er forkert, da den tælder
 ### Del 2: Indsæt i tabel
 ![[Pasted image 20261229110746.png]]
 
+#### M
 Vi starter bare fra toppen. Vi kan se at M indekser til 31 ligesom A og J
 - Eftersom A allerede har plads 32, tjekker vi de efterfølgende felter for frihed: 32, 33, 34 alle sammen fulde. **35 ledig**, men distancen fra 31 er $35-31=4>3$ (3 fordi det er det hopscotchmappet kan dække).
-- Vi kigger så igen fra 32 op til 34 og tjekker efter den første celle $k$ ($j-k\leq H-1$ hvor j er celle 35 og H er længden af hopmap, altså 4), hvis hopmap markerer en værdi $y$ som er gemt før $j$ ($\text{pos}(y)<j$). _Den første dette gælder for er I, da dens hopmap viser dens eget indeks, 32_. Vi rykker så **I til 35** og opdaterer hopmap
+- Vi kigger så igen fra 32 op til 34 og tjekker efter den første celle $k$ ($j-k\leq H-1$ hvor j er celle 35 og H er længden af hopmap, altså 4), hvis hopmap markerer en værdi $y$ som er gemt før $j$ ($\text{pos}(y)<j$). _Den første dette gælder for er I, da dens hopmap viser dens eget indeks, 32_. Vi rykker så **I til 35** og opdaterer hopmap i indeks 32.
+	- Først clearer vi det: **0000**
+	- Dernæst tjekker vi om I's nye plads, 35 er indenfor rækkevidde: $35-32=3\leq 3$. Altså indenfor rækkevidde.
+		- Vi kan så opdatere indeks 32's hopmap til **0001** da vi nu har en værdi 3 felter længere henne som mapper til indeks 32.
+- Vi placerer så M i indeks 32
+- Så skal hopmap i indeks 31 opdateres for at reflektere M's plads: **1110**
+
+Så får vi for denne ene værdi
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| ...    | ...   | ...      |
+| 31     | A     | **1110** |
+| 32     | M     | **0001** |
+| 33     | J     | 0000     |
+| 34     | C     | 1000     |
+| 35     | I     | 0000     |
+| ...    | ...   | ...      |
+
+#### N
