@@ -261,4 +261,19 @@ Eftersom det her er mig der øver mig til eksamen, uddyber jeg hele svaret.
 
 Jeg starter med at løbe kolonnerne af værdier og deres indeks igennem, og ser først om de er på den indeks plads i hopscotch tabellen, samt noterer hvis der er konflikt (altså flere der hasher til samme indeks).
 - **A**: Er på indeks 31, _correct_
-- **B**: 
+- **B**: Er på indeks 25, _correct_
+- **C**: Er på indeks 34, _correct_
+- **D**: Er på indeks 27, _correct_
+- **E**: Er på indeks 39, _correct_
+- **F**: Er på indeks 23, _correct_
+- **G**: Er på indeks 41, _correct_
+- **H**: Er på indeks 29, _correct_
+- **I**: Er på indeks 32, _correct_
+- **J**: Hasher til 31, men er på **33**, _conflict_ med A
+- **K**: Er på indeks 36, _correct_
+- **L**: Hasher til 27, men er på **28**, _conflict_ med D
+
+Så kan vi se at vi skal rette vores opmærksomhed mod **J** og **L** samt deres konflikt-partnere A og D.
+Vi kigger nu på hopscotch mappet ([[Algorithms_Cheatsheet#8.8 Hopscotch hashing (Herlihy, Shavit, Tzafrir; [Extra] p9-24)]]).
+- Det læses fra venstre mod højre, og siger "hvis noget indekses til denne plads, kan der findes entries på de her steder".
+- Så altså hvis noget indekses til 27, vil hopscotchtabellen sige "1000". Det kan vi se gælder for indeks 27, D.
