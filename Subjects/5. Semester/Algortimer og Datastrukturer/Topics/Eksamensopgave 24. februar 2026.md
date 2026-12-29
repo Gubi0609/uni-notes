@@ -99,3 +99,15 @@ $$O(N\sqrt N\cdot \log N\cdot N)=O(N^2\sqrt N\log N)=\boxed {O(\log N)}$$
 # Opgave 3
 I en tabel/array af heltal definerer vi et bjerg, som en række af tal, hvor minimum to stigende tal er efterfulgt af minimum to faldende, fx {12,17,14,11}. 
 Opgaven går ud på at skrive tre algoritmer med følgende egenskaber
+
+1. Indeholder arrayet et bjerg (true/false)? (5 %) 
+2. Hvor mange bjerge indeholder arrayet? (10 %) 
+3. Hvad er længden på det længste bjerg i arrayet? (15 %)
+
+Eksempel 1: {12,34,56,1,3,19,12,55,78,34,48,6,53,19,20,7,11} ingen bjerge 
+Eksempel 2: {6,4,11,17,19,9,5,2,99,11,66,4,14,51,6,7,88,76} ét bjerg; længde: 7 
+Eksempel 3: {13,6,67,55,44,55,89,95,69,74,36,19,6,71,44,61,16} to bjerge; det længste: 5
+
+Et tal kan godt indgå i flere bjerge: 
+I denne tabel {17,29,12,6,7,12,10,8,25,23,38,17,19} indgår tallet 6 både i {17,29,12,6} og i {6,7,12,10,8}. 
+Hvis du løser opgaven i C++, er det tilladt at have størrelsen på arrayet med som parameter til metoden
