@@ -321,3 +321,126 @@ Der er imidlertid to fejl (hvor heap order ikke er overholdt).
 
 Find fejlene og indsæt andre tal, så tabellen bliver en prioritetskø (heap order overholdt)
 ![[Pasted image 20261229161215.png]]
+
+## Svar
+For en prioritetskø gælder at en forælder er mindre end eller ligmed begge dens børn. Altså `a[i]<=a[i*2]` og `a[i]<=a[i*2+1]`.
+Jeg har skrevet en algoritme nedenunder som finder fejlene og foreslår nye værdier.
+
+Fejlene er følgende:
+- Barnet på indeks 8 (værdi 22) er mindre end dets forældre på indeks 4 (værdi 23). Foreslåede nye værdi er 24
+- Barnet på indeks 19 (værdi 54) er mindre end dets forældre på indeks 9 (værdi 56). Foreslåede nye værdi er 57.
+
+Så bliver tabellen
+
+|     | 11  | 17  | 28  | 23  | 68  | 49  | 29  | 24  | 56  | 97  | 106 | 118 | 60  | 65  | 76  | 69  | 27  | 67  | 57  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  | 13  | 14  | 15  | 16  | 17  | 18  | 19  |
+
+## Kode
+```cpp
+#include <vector>
+#include <iostream>
+
+std::vector<int> findErrorsInPriority(std::vector<int> priorityQueue) {
+
+    bool child1OutOfRange = false;
+    bool child2OutOfRange = false;
+
+    std::vector<int> suggestedPriorityQueue = priorityQueue;
+
+    for (int i = 0; i < priorityQueue.size(); i++) {
+        for (int j = i + 1; j < priorityQueue.size(); j++) {
+            if (priorityQueue[i] == priorityQueue[j]) {
+                std::cout << "Duplicates spotted: " << priorityQueue[i] << " (" << i << "), "
+                                                    << priorityQueue[j] << " (" << j << ")." 
+                          << std::endl;
+            }
+        }
+    }
+
+    for (int i = 1; i < priorityQueue.size(); i++) {
+
+        int currentParent = priorityQueue[i];
+        int currentChild1 = 0;
+        int currentChild2 = 0;
+
+        if (i*2 > priorityQueue.size() - 1) child1OutOfRange = true;;
+        if (i*2 + 1 > priorityQueue.size() - 1) child2OutOfRange = true;
+
+        if (!child1OutOfRange) currentChild1 = priorityQueue[i*2];
+        if (!child2OutOfRange) currentChild2 = priorityQueue[i*2 + 1];
+
+        if (currentChild1 < currentParent && !child1OutOfRange) {
+
+            int suggestedValue = currentParent + 1;
+
+            while (true) {
+                bool valueInQueue = false;
+                for (int j = 0; j < priorityQueue.size() && !valueInQueue; j++) {
+                    if (suggestedValue == priorityQueue[j]) {
+                        valueInQueue = true;
+                    }
+                }
+                if (valueInQueue) suggestedValue++;
+                else break;
+            }
+
+            suggestedPriorityQueue[i*2] = suggestedValue;
+
+            std::cout << "Current child1 (" << currentChild1 << " (" << i*2 <<")) is smaller than parent (" 
+                      << currentParent << " (" << i << "))."
+                      << "Suggested new value: " << suggestedValue
+                      << std::endl;
+
+        }
+        if (currentChild2 < currentParent && !child2OutOfRange) {
+
+            int suggestedValue = currentParent + 1;
+
+            while (true) {
+                bool valueInQueue = false;
+                for (int j = 0; j < priorityQueue.size() && !valueInQueue; j++) {
+                    if (suggestedValue == priorityQueue[j]) {
+                        valueInQueue = true;
+                    }
+                }
+                if (valueInQueue) suggestedValue++;
+                else break;
+            }
+
+            suggestedPriorityQueue[i*2 + 1] = suggestedValue;
+
+
+            std::cout << "Current child2 (" << currentChild2 << " (" << i*2+1 <<")) is smaller than parent (" 
+                      << currentParent << " (" << i << "))."
+                      << "Suggested new value: " << suggestedValue
+                      << std::endl;
+        }
+
+    }
+
+    if (priorityQueue != suggestedPriorityQueue) {
+        std::cout << "Implementing new fixes..." << std::endl;
+        suggestedPriorityQueue = findErrorsInPriority(suggestedPriorityQueue);
+    } else {
+        std::cout << "No (new) errors found. Priority queue is good to go!" << std::endl;
+    }
+
+    return suggestedPriorityQueue;
+
+}
+
+int main() {
+
+    std::vector<int>  priorityQueue = {0, 11, 17, 28, 23, 68, 49, 29, 22, 56, 97, 106, 118, 60, 65, 76, 69, 27, 67, 54};
+
+    std::vector<int> newPriotiyQueue = findErrorsInPriority(priorityQueue);
+
+    for (int i = 0; i < newPriotiyQueue.size(); i++) {
+        std::cout << i << " : " << newPriotiyQueue[i] << std::endl;
+    }
+
+    return 0;
+
+}
+```
