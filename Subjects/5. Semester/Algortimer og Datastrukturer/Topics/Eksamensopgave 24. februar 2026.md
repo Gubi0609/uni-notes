@@ -489,14 +489,41 @@ Jeg forsøger mig med både Prim og Kruskal. **For begge gælder at man ignorere
 ### Prim
 Jeg starter i node a
 
+| Kant nr. | Fra | Til | Vægt |
+| -------- | --- | --- | ---- |
+| 1        | A   | C   | 1    |
+| 2        | A   | D   | 2    |
+| 3        | D   | B   | 3    |
+| 4        | B   | G   | 2    |
+| 5        | A   | E   | 8    |
+| 6        | G   | H   | 8    |
+| 7        | E   | I   | 2    |
+| 8        | H   | F   | 4    |
+| 9        | I   | J   | 5    |
+
+### Kruskal
+Jeg starter med at sortere alle grenene og deres vægt.
+![[Pasted image 20261229163822.png]]
+
 
 | Kant nr. | Fra | Til | Vægt |
 | -------- | --- | --- | ---- |
 | 1        | A   | C   | 1    |
-| 2        |     |     |      |
-| 3        |     |     |      |
-| 4        |     |     |      |
-| 5        |     |     |      |
-| 6        |     |     |      |
-| 7        |     |     |      |
+| 2        | A   | D   | 2    |
+| 3        | C   | D   | 2    |
+| 4        | B   | G   | 2    |
+| 5        | E   | I   | 2    |
+| 6        | B   | D   | 3    |
+| 7        | H   | F   | 4    |
 | 8        |     |     |      |
+| 9        |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
+|          |     |     |      |
