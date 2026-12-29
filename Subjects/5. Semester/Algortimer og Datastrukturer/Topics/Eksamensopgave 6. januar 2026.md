@@ -276,4 +276,33 @@ Jeg starter med at løbe kolonnerne af værdier og deres indeks igennem, og ser 
 Så kan vi se at vi skal rette vores opmærksomhed mod **J** og **L** samt deres konflikt-partnere A og D.
 Vi kigger nu på hopscotch mappet ([[Algorithms_Cheatsheet#8.8 Hopscotch hashing (Herlihy, Shavit, Tzafrir; [Extra] p9-24)]]).
 - Det læses fra venstre mod højre, og siger "hvis noget indekses til denne plads, kan der findes entries på de her steder".
-- Så altså hvis noget indekses til 27, vil hopscotchtabellen sige "1000". Det kan vi se gælder for indeks 27, D.
+- Så altså hvis noget indekses til 27, vil hopscotchmappet sige "1000". Det kan vi se gælder for indeks 27, D.
+	- Hvis noget andet så også indekser til 27, vil hopsscotchmappet sige "1100", hvilket betyder at noget findes på plads 27 og plads 28. Dette kan vi også se på indeks 27, D.
+- Her kommer så det vigtige punkt: _Hvis noget har måtte "hoppe", får dets nye plads **ikke** et tændt hopscotchmap_. Dette kan vi se hælder for plads 33, J, som er i konflikt med A. Vi kan finde J på A's hopscotchmap, men J's hopscotchmap er bare 0 hele vejen igennem.
+
+Altså er der kun én fejl at rette: L's hopscotchmap er forkert, da den tælder sig selv som tændt, selvom det burde være slukket hele vejen igennem, da D viser dens plads.
+
+| Indeks | Værdi | Hop      |
+| ------ | ----- | -------- |
+| 22     |       |          |
+| 23     | F     |          |
+| 24     |       |          |
+| 25     | B     |          |
+| 26     |       |          |
+| 27     | D     |          |
+| 28     | L     | **0000** |
+| 29     | H     | 1000     |
+| 30     |       | 0000     |
+| 31     | A     | 1010     |
+| 32     | I     | 1000     |
+| 33     | J     | 0000     |
+| 34     | C     | 1000     |
+| 35     |       | 0000     |
+| 36     | K     | 1000     |
+| 37     |       | 0000     |
+| 38     |       | 0000     |
+| 39     | E     | 1000     |
+| 40     |       | 0000     |
+| 41     | G     | 1000     |
+| 42     |       | 0000     |
+![[Pasted image 20261229110715.png]]
