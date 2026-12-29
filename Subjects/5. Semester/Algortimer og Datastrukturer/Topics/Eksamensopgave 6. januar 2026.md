@@ -237,4 +237,25 @@ Vi ser at der i starten af `numOfPalindromes` er et for-loop, der kører igennem
 
 Dernæst kommer endnu et for loop, der faktisk også kører igennem hele string, altså endnu en $O(N)$.
 
-Udover det er der ikke nogle loops. Jeg ved ikke hvad tidskompleksiteten er for `std::reverse
+Udover det er der ikke nogle loops. Jeg ved ikke hvad tidskompleksiteten er for `std::reverse`, men hvis vi antager at den løber gennem vektoren fra start til slut og indsætter i en ny vektor i omvendt rækkefølge, vil tidskompleksiteten af dette være $O(M)$ hvor $M$ er længden af vektoren.
+
+Altså er den endelige tidskompleksitet med antagelsen ovenover omkring `std::reverse` 
+$$O(N)+O(N\cdot M)+O(M)=\boxed{O(N\cdot M)}$$
+hvor $N$ er længden af string og $M$ er længden af et ord.
+
+> Algoritmen kan optimeres lidt ved at implementere det første for loop i det andet, da de begge er $O(N)$ og man blot kan afbryde andet for loop så snart man støder på en ulovlige karakter.
+
+# Opgave 4
+Nedenfor til venstre er hopscotch tabel. I kolonnerne til højre er angivet de indsatte elementers værdi og deres placering.
+![[Pasted image 20261229110715.png]]
+
+Der er én fejl i tabellen. Den skal du finde og rette. 
+Dernæst bedes du indsætte nedenstående elementer i tabellen og gøre rede for dine overvejelser.
+
+![[Pasted image 20261229110746.png]]
+
+Du behøver kun at aflevere slutkonfigurationen af tabellen.
+
+## Svar
+Eftersom det her er mig der øver mig til eksamen, uddyber jeg hele svaret.
+
