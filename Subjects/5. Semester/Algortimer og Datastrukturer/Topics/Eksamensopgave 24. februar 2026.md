@@ -444,3 +444,59 @@ int main() {
 
 }
 ```
+
+## Output
+```
+Current child1 (22 (8)) is smaller than parent (23 (4)).Suggested new value: 24
+Current child2 (54 (19)) is smaller than parent (56 (9)).Suggested new value: 57
+Implementing new fixes...
+No (new) errors found. Priority queue is good to go!
+0 : 0
+1 : 11
+2 : 17
+3 : 28
+4 : 23
+5 : 68
+6 : 49
+7 : 29
+8 : 24
+9 : 56
+10 : 97
+11 : 106
+12 : 118
+13 : 60
+14 : 65
+15 : 76
+16 : 69
+17 : 27
+18 : 67
+19 : 57
+```
+
+# Opgave 5
+Nedenfor ses en graf med 10 vertices/noder og 18 edges/kanter.
+![[Pasted image 20261229163822.png]]
+
+Opgaven går ud på at etablere et minimum spanning tree (MST). 
+Løsningen skal være en liste af edges i den rækkefølge, som den anvendte algoritme foreskriver (der kan være flere løsninger, eftersom flere edges har samme vægt). 
+Du skal desuden angive, hvilken algoritme du har anvendt samt træets samlede vægt.
+
+## Svar
+Jeg forsøger mig med både Prim og Kruskal. **For begge gælder at man ignorerer pilene**
+- Prim, start ved én node og tilføj de grene med lavest vægt der udvider træet (følg Djiktra [[10 - Kapitel 9 - grafer del 2.pdf#page=4]])
+- Kruskal, sorter vægtene og tilføj dem i lavest rækkefølge ([[10 - Kapitel 9 - grafer del 2.pdf#page=5]])
+
+### Prim
+Jeg starter i node a
+
+
+| Kant nr. | Fra | Til | Vægt |
+| -------- | --- | --- | ---- |
+| 1        | A   | C   | 1    |
+| 2        |     |     |      |
+| 3        |     |     |      |
+| 4        |     |     |      |
+| 5        |     |     |      |
+| 6        |     |     |      |
+| 7        |     |     |      |
+| 8        |     |     |      |
