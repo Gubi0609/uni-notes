@@ -571,3 +571,15 @@ flowchart LR
 > Selvom grafen ser anderledes ud er forbindelserne de samme **ENDNU EN GRUND TIL AT TEGNE DET I HÅNDEN, DA MAN SÅ NEMMERE KAN SE SAMMENHÆNGEN DA POSITIONERNE IKKE ÆNDRER SIG**.
 
 # Opgave 6
+![[Pasted image 20261229165825.png]]
+Ovenfor ses et binært søgetræ. 
+Hvilke yderligere egenskaber har dette træ? 
+Hvad er træets internal path length med blade? 
+Angiv nodernes rækkefølge i en pre-order traversering.
+
+## Svar
+Træet er **balanced** da forskellen i subtræer ikke er større end 1.
+- Hvis det ikke var fordi nederdste niveau ikke var fyldt venstre til højre, ville træet være komplet, da alle niveauer er fyldte. _Men fordi sidste niveau ikke er fyldt venstre til højre, er træet ikke komplet._
+
+Internal path length med blade:
+$$0\cdot 1 + 1\cdot 2 + 2\cdot 4+3\cdot 8+4\cdot 3$$
