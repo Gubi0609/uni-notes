@@ -585,4 +585,19 @@ I øverste række er prioriteterne angivet; i nederste række står de tilsvaren
 
 ![[Pasted image 20261229131001.png]]
 
-For en prioritetskø gælder at 
+For en prioritetskø gælder at en forælder er mindre end eller ligmed begge dens børn. Altså `a[i]<=a[i*2]` og `a[i]<=a[i*2+1]`.
+
+Lad os derfor gennemgå og tjekke hvilke børn der passer til hvilken forælder og se om værdierne passer
+
+| Forælder | Barn 1 | Barn 2 | Kommentar |
+| -------- | ------ | ------ | --------- |
+| 11       | 17     | 28     |           |
+| 17       | 23     | 68     |           |
+| 28       | 49     | 29     |           |
+| 23       | 25     | 56     |           |
+| 68       | 97     | 106    |           |
+| 49       | 118    | **48** |           |
+| 29       | 65     | 76     |           |
+| 25       | 69     | 27     |           |
+| 56       | 68     | 62     |           |
+
