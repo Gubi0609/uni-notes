@@ -617,8 +617,8 @@ Angiv nodernes rækkefølge i en post-order traversering.
 
 Internal path length med blade:
 $$0\cdot 1 + 1\cdot 2 +2 \cdot 3 + 3 \cdot 5 + 4 \cdot 3 = 2+6+15+12=35$$
-Internal path length uden blade:
-$$0\cdot 1+1\cdot 2+ 3\cdot 2+4\cdot 2=16$$
+Internal path length uden blade: (eftersom bladene er 42, 62, 64, 25, 55, 70)
+$$0\cdot 1+1\cdot 2+ 2\cdot 3+3\cdot 2=14$$
 Post order traversering er _left_, _right_, _node_
 - Dette betyder at vi starter fra venstre og besøger derefter højre subtræ før vi besøger noden. Når alle subtræer til en node er besøgt kan vi rykke videre til næste node.
 
