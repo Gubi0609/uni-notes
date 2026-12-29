@@ -284,12 +284,12 @@ Altså er der kun én fejl at rette: L's hopscotchmap er forkert, da den tælder
 
 | Indeks | Værdi | Hop      |
 | ------ | ----- | -------- |
-| 22     |       |          |
-| 23     | F     |          |
-| 24     |       |          |
-| 25     | B     |          |
-| 26     |       |          |
-| 27     | D     |          |
+| 22     |       | 0000     |
+| 23     | F     | 1000     |
+| 24     |       | 0000     |
+| 25     | B     | 1000     |
+| 26     |       | 0000     |
+| 27     | D     | 1100     |
 | 28     | L     | **0000** |
 | 29     | H     | 1000     |
 | 30     |       | 0000     |
@@ -305,4 +305,8 @@ Altså er der kun én fejl at rette: L's hopscotchmap er forkert, da den tælder
 | 40     |       | 0000     |
 | 41     | G     | 1000     |
 | 42     |       | 0000     |
-![[Pasted image 20261229110715.png]]
+### Del 2: Indsæt i tabel
+![[Pasted image 20261229110746.png]]
+
+Vi starter bare fra toppen. Vi kan se at M indekser til 31 ligesom A og J
+- Eftersom A allerede har plads 32, tjekker vi de efterfølgende felter for frihed: 32, 33, 34 alle sammen fulde. **35 ledig**, men distancen fra 31 er $35-31=4>3$ (3 fordi det er det hopscotchmappet kan dække), så vi rykker I til 35
