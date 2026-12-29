@@ -36,6 +36,31 @@ Skriv en rekursiv algoritme, der kaldes med et array af heltal og et bestemt hel
 Eksempel: i arrayet {12,4,88,19,6,28,4,39,22} forekommer 4 to gange og 37 nul gange.
 
 ## Kode
+```cpp
+#include <iostream>
+#include <vector>
+
+int occurencesInArray(std::vector<int> vec, int goalNum) {
+
+    if (vec.empty()) return false;
+
+    return (vec[0] == goalNum) + occurencesInArray(std::vector<int>(vec.begin() + 1, vec.end()), goalNum);
+
+}
+
+int main () {
+
+    std::vector<int> test = {0, 0, 0, 0, 1};
+
+    std::cout << occurencesInArray(test, 0) << std::endl;
+
+}
+```
+
+## Output
+```
+4
+```
 
 # Opgave 2
 Betragt følgende algoritme
@@ -72,3 +97,5 @@ I alt bliver det så
 $$O(N\sqrt N\cdot \log N\cdot N)=O(N^2\sqrt N\log N)=\boxed {O(\log N)}$$
 
 # Opgave 3
+I en tabel/array af heltal definerer vi et bjerg, som en række af tal, hvor minimum to stigende tal er efterfulgt af minimum to faldende, fx {12,17,14,11}. 
+Opgaven går ud på at skrive tre algoritmer med følgende egenskaber
