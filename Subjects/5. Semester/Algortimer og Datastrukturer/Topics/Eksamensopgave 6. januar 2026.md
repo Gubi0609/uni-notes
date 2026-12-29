@@ -612,3 +612,10 @@ Hvilke yderligere egenskaber har dette træ?
 Hvad er træets internal path length med og uden blade? 
 Angiv nodernes rækkefølge i en post-order traversering.
 
+## Svar
+- Jeg tror træet er **balanced** da forskellen i højden af subtræer ikke er størrer end 1. Jeg er dog lidt usikker, da 74 kun har ét subtræ, så ville det gøre at 74's subtræer er unbalanced, da højden af det ene af dem er 2 (eller 3?) mens det andet er 0?
+
+Internal path length med blade:
+$$0\cdot 1 + 1\cdot 2 +2 \cdot 3 + 3 \cdot 5 + 4 \cdot 3 = 2+6+15+12=35$$
+Internal path length uden blade:
+$$0\cdot 1+1\cdot 2+2\cdot 3+3\cdot 5=23$$
