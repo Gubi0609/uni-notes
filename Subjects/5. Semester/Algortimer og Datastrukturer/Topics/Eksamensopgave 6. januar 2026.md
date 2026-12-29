@@ -613,14 +613,15 @@ Hvad er træets internal path length med og uden blade?
 Angiv nodernes rækkefølge i en post-order traversering.
 
 ## Svar
-- Jeg tror træet er **balanced** da forskellen i højden af subtræer ikke er størrer end 1. Jeg er dog lidt usikker, da 74 kun har ét subtræ, så ville det gøre at 74's subtræer er unbalanced, da højden af det ene af dem er 2 (eller 3?) mens det andet er 0?
+- Jeg tror træet er **balanced** da forskellen i højden af subtræer ikke er størrer end 1. ==Jeg er dog lidt usikker, da 74 kun har ét subtræ, så ville det gøre at 74's subtræer er unbalanced, da højden af det ene af dem er 2 (eller 3?) mens det andet er 0?== **TRÆET ER UNBALANCED PÅ GRUND AF DETTE**
 
 Internal path length med blade:
 $$0\cdot 1 + 1\cdot 2 +2 \cdot 3 + 3 \cdot 5 + 4 \cdot 3 = 2+6+15+12=35$$
 Internal path length uden blade:
-$$0\cdot 1+1\cdot 2+2\cdot 3+3\cdot 5=23$$
+$$0\cdot 1+1\cdot 2+ 3\cdot 2+4\cdot 2=16$$
 Post order traversering er _left_, _right_, _node_
-- Dette betyder at vi starter fra venstre og besøger derefter højre subtræ før vi besøger noden. Når en node er besøgt, og en anden node på samme niveau har subtræer, besøger vi disse subtrærer igen fra venstre mod højre
+- Dette betyder at vi starter fra venstre og besøger derefter højre subtræ før vi besøger noden. Når alle subtræer til en node er besøgt kan vi rykke videre til næste node.
 
 Altså:
-25, 16, 42, 46, 55, 53, 62, 64, 63, 70, 65, 41, 74, 60
+25, 16, 42, 46, 55, 53, 41, 62, 64, 63, 70, 65, 74, 60
+![[Pasted image 20261229133813.png|701]]
