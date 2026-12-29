@@ -31,7 +31,11 @@ int main() {
 ```
 
 # Opgave 1.2
+Skriv en rekursiv algoritme, der kaldes med et array af heltal og et bestemt heltal. Antallet af forekomster af dette heltal i arrayet skal returneres. 
 
+Eksempel: i arrayet {12,4,88,19,6,28,4,39,22} forekommer 4 to gange og 37 nul gange.
+
+## Kode
 
 # Opgave 2
 Betragt følgende algoritme
