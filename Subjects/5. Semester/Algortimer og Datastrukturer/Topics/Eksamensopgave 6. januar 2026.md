@@ -414,3 +414,175 @@ Q indekser til 27, som er taget af D. Vi kigger altså fremad
 | 40     | P     | 0000 |
 | 41     | G     | 1000 |
 | 42     |       | 0000 |
+
+## Kode
+Jeg prøvede lige at gøre det i kode, så hvis dette spørgsmål kommer til eksamen har jeg også en hurtig måde at svare (eftersom opgaven kun kræver den endelige tabel og ikke alle skridtene dertil)
+```cpp
+#include <bits/stdc++.h> // For std::map (kan også bare bruge #include <map>)
+#include <vector>
+#include <string>
+
+struct hopscothEntry {
+    char value;
+    std::string hopmap = "0000";
+    bool isTaken = false; // Used in function below to check if an entry is at index
+} ;
+
+std::vector<hopscothEntry> createHopscotchTable(std::map<char, int> indexedValues) {
+
+    std::vector<hopscothEntry> hopscotchTable;
+    const int H = 4; // Length of the hopmap
+
+    for (auto it : indexedValues) {
+        char value = it.first;
+        int index = it.second;
+
+        // First check if the values index is out of range
+        if (index >= hopscotchTable.size()) {
+            hopscotchTable.resize(index + 2);
+        } 
+        
+        // Linear probe from index to the first empty cell j
+        int j = index;
+        while (j < hopscotchTable.size() && hopscotchTable[j].isTaken) j++;
+        if (j == hopscotchTable.size()) hopscotchTable.resize(j + 1);
+
+        // While j is out of reach of the hopmap, move the empty cell closer
+        while (j - index >= H) {
+            bool moved = false;
+
+            for (int k = j - (H - 1); k < j && !moved; k++) {
+                for (int i = 0; k + i < j; i++) {
+                    if (hopscotchTable[k].hopmap[i] == '1') { // item with home k, stored before j
+
+                        // Move that item from k + i to j
+                        hopscotchTable[j].value = hopscotchTable[k + i].value;
+                        hopscotchTable[j].isTaken = true;
+                        hopscotchTable[k + i].isTaken = false;
+
+                        // Update the hopmap of the item's home k
+                        hopscotchTable[k].hopmap[i] = '0';
+                        hopscotchTable[k].hopmap[j - k] = '1';
+
+                        j = k + i; // The empty cell is now at the old position
+                        moved = true;
+                        break;
+
+                    }
+                }
+            }
+
+            if (!moved) break; // Nothing can be moved
+        }
+
+        if (j - index >= H) {
+            std::cout << "Resize/rehash needed for " << value << std::endl;
+            continue;
+        }
+
+        // Place the value and set the bit at its home index
+        hopscotchTable[j].value = value;
+        hopscotchTable[j].isTaken = true;
+        hopscotchTable[index].hopmap[j - index] = '1';
+
+    }
+
+    return hopscotchTable;
+
+}
+
+
+int main() {
+
+    std::map<char, int> values = {{'A', 31},
+                                  {'B', 25},
+                                  {'C', 34},
+                                  {'D', 27},
+                                  {'E', 39},
+                                  {'F', 23}, 
+                                  {'G', 41}, 
+                                  {'H', 29}, 
+                                  {'I', 32}, 
+                                  {'J', 31}, 
+                                  {'K', 36}, 
+                                  {'L', 27}, 
+                                  {'M', 31}, 
+                                  {'N', 35}, 
+                                  {'O', 26}, 
+                                  {'P', 39}, 
+                                  {'Q', 27}};
+
+    // for (auto it : values)
+    //     std::cout << it.first << ": " << it.second << std::endl;
+
+
+    std::vector<hopscothEntry> hopscotchTable = createHopscotchTable(values);
+
+    for (int i = 0; i < hopscotchTable.size(); i++) {
+
+        if (!hopscotchTable[i].isTaken) {
+            std::cout << i << " : " << " " << " : " << hopscotchTable[i].hopmap << std::endl;
+        } else {
+            std::cout << i << " : " << hopscotchTable[i].value << " : " << hopscotchTable[i].hopmap << std::endl;
+        }
+
+    }
+
+    return 0;
+}
+```
+
+### Output
+```
+0 :   : 0000
+1 :   : 0000
+2 :   : 0000
+3 :   : 0000
+4 :   : 0000
+5 :   : 0000
+6 :   : 0000
+7 :   : 0000
+8 :   : 0000
+9 :   : 0000
+10 :   : 0000
+11 :   : 0000
+12 :   : 0000
+13 :   : 0000
+14 :   : 0000
+15 :   : 0000
+16 :   : 0000
+17 :   : 0000
+18 :   : 0000
+19 :   : 0000
+20 :   : 0000
+21 :   : 0000
+22 :   : 0000
+23 : F : 1000
+24 :   : 0000
+25 : B : 1000
+26 : O : 1000
+27 : D : 1101
+28 : L : 0000
+29 : H : 1000
+30 : Q : 0000
+31 : A : 1110
+32 : M : 0001
+33 : J : 0000
+34 : C : 1000
+35 : I : 0010
+36 : K : 1000
+37 : N : 0000
+38 :   : 0000
+39 : E : 1100
+40 : P : 0000
+41 : G : 1000
+42 :   : 0000
+```
+
+# Opgave 5
+Hvorfor kan nedenstående tabel ikke repræsentere en prioritetskø? 
+I øverste række er prioriteterne angivet; i nederste række står de tilsvarende tabelindeks.
+
+![[Pasted image 20261229131001.png]]
+
+For en prioritetskø gælder at 
