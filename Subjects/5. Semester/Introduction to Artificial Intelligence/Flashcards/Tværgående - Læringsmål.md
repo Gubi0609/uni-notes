@@ -56,7 +56,7 @@ Hvordan sammenligner og evaluerer man RL-algoritmer?
 - **Parameter study**: performance som funktion af hver metodes parameter
 - **RMS-fejl** af value-estimater mod de sande values som funktion af episoder (fx TD vs. MC i random walk)
 - Resultater skal vises med figurer ved den mundtlige eksamen
-<!--SR:!2026-12-30,0,210-->
+<!--SR:!2026-12-31,1,170-->
 
 Hvilke parametre tuner man i RL, og hvad er effekten?
 ?
@@ -84,7 +84,7 @@ Hvornår bruger man klassisk kontrol, fuzzy control og reinforcement learning?
 - **Klassisk kontrol**: nøjagtig matematisk model (ODE'er) af processen
 - **Fuzzy control**: ingen god model, men en **ekspert eller operatør** kan beskrive reglerne, eller processen er nonlinear
 - **RL**: ingen model og ingen færdige regler, men der er et **reward-signal**, og agenten kan lære ved interaktion (fx robotter i ukendte miljøer)
-<!--SR:!2026-12-25,4,270-->
+<!--SR:!2027-01-14,15,290-->
 
 ## Notation: reinforcement learning
 
@@ -151,6 +151,7 @@ Hvad betyder $r(t)$, $y(t)$, $u(t)$, $e(t)$, $g_0$, $g_1$ og $h$ i fuzzy control
 - $r(t)$: reference, $y(t)$: plant output, $u(t)$: controller output (input til plant)
 - $e(t)=r(t)-y(t)$: error
 - $g_0$, $g_1$: input-gains (for $e$ og $\frac{d}{dt}e$), $h$: output-gain
+<!--SR:!2027-01-02,3,250-->
 
 Hvad betyder $*$, $\oplus$, $b_i$ og $c^i$ i fuzzy systemer?
 ?
@@ -158,3 +159,4 @@ Hvad betyder $*$, $\oplus$, $b_i$ og $c^i$ i fuzzy systemer?
 - $\oplus$: s-norm (OR: max eller $a+b-ab$)
 - $b_i$: center af en output membership function (COG, center average), eller outputværdien $g_i(\cdot)$ i Sugeno
 - $c^i$: center af $i$'te output membership function (med linguistic-numeric værdi $i$)
+<!--SR:!2026-12-31,1,230-->
