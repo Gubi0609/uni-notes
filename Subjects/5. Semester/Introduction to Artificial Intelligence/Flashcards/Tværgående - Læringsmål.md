@@ -13,7 +13,7 @@ Sammenlign **DP**, **Monte Carlo** og **TD** på model, bootstrapping, opdaterin
 | Opdaterer | sweeps over alle states | efter hver episode | efter hvert tidsskridt (online) |
 | Update-type | expected | sample (hele returnen) | sample (ét trin) |
 | Opgaver | episodic/continuing | kun episodic | episodic/continuing |
-<!--SR:!2026-12-31,1,210-->
+<!--SR:!2027-01-01,1,190-->
 
 Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 ?
@@ -21,7 +21,7 @@ Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 - **DP**: miljøets dynamik $p$ er **kendt** og state-rummet er overkommeligt
 - **MC**: ingen model, **episodic** opgave, og det er acceptabelt at vente til episodens slutning
 - **TD** (Sarsa, Q-learning): ingen model, behov for **online** læring, også i continuing tasks
-<!--SR:!2026-12-31,1,210-->
+<!--SR:!2027-01-02,2,210-->
 
 Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 ?
@@ -31,14 +31,14 @@ Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 | Target for $Q(S_t,A_t)$ | $R_{t+1}+\gamma Q(S_{t+1},A_{t+1})$ | $R_{t+1}+\gamma\max_aQ(S_{t+1},a)$ | $R_{t+1}+\gamma\sum_a\pi(a\mid S_{t+1})Q(S_{t+1},a)$ |
 | Estimerer | $q_\pi$ | $q_*$ | $q_\pi$ |
 | Bemærkning | varians fra valg af $A_{t+1}$ | maximization bias | ingen varians fra $A_{t+1}$, dyrere |
-<!--SR:!2026-12-31,1,150-->
+<!--SR:!2027-01-02,2,150-->
 
 Hvad er forskellen på MC og TD i bias og varians?
 ?
 - **MC**: bruger den faktiske return, så **unbiased**, men **høj varians** (afhænger af mange tilfældige trin)
 - **TD**: bruger et estimat i target (**bootstrapping**), så **biased**, men **lavere varians**
 - Observeret: TD konvergerer ofte hurtigere. MC har lavest fejl på *tidligere* data, TD på *fremtidig* data
-<!--SR:!2026-12-31,1,190-->
+<!--SR:!2027-01-02,2,190-->
 
 Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic initial values, UCB, gradient bandit)?
 ?
@@ -46,7 +46,7 @@ Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic in
 - **UCB**: eksplorerer efter usikkerhed, men er svær at udvide til generel RL
 - **Gradient bandit**: lærer preferences med baseline $\bar R_t$
 - Alle metoder har en optimal parameter-værdi i midten af deres interval (**parameter study**)
-<!--SR:!2026-12-31,1,190-->
+<!--SR:!2027-01-01,1,170-->
 
 ## Evaluering og tuning
 
@@ -56,7 +56,7 @@ Hvordan sammenligner og evaluerer man RL-algoritmer?
 - **Parameter study**: performance som funktion af hver metodes parameter
 - **RMS-fejl** af value-estimater mod de sande values som funktion af episoder (fx TD vs. MC i random walk)
 - Resultater skal vises med figurer ved den mundtlige eksamen
-<!--SR:!2026-12-31,1,170-->
+<!--SR:!2027-01-02,2,170-->
 
 Hvilke parametre tuner man i RL, og hvad er effekten?
 ?
@@ -75,7 +75,7 @@ Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 4. Vælg t-norm/s-norm og defuzzification (COG eller center average)
 5. Simulér og evaluér (overshoot, rise time, settling time, steady state error)
 6. **Tune**: input/output-gains, membership functions (placering og centre) og evt. flere regler
-<!--SR:!2026-12-31,1,210-->
+<!--SR:!2027-01-02,2,210-->
 
 ## Valg af teknik
 
@@ -127,7 +127,7 @@ Hvad betyder $\rho$, $\delta$, $\Delta$ og $\mathbb 1$?
 - $\delta_t$: TD error $R_{t+1}+\gamma V(S_{t+1})-V(S_t)$
 - $\Delta$: største ændring i en sweep
 - $\mathbb 1_{predicate}$: 1 hvis predikatet er sandt, ellers 0
-<!--SR:!2026-12-31,1,170-->
+<!--SR:!2027-01-01,1,150-->
 
 Hvad betyder $\doteq$, $\leftarrow$ og $\arg\max$?
 ?
@@ -159,4 +159,4 @@ Hvad betyder $*$, $\oplus$, $b_i$ og $c^i$ i fuzzy systemer?
 - $\oplus$: s-norm (OR: max eller $a+b-ab$)
 - $b_i$: center af en output membership function (COG, center average), eller outputværdien $g_i(\cdot)$ i Sugeno
 - $c^i$: center af $i$'te output membership function (med linguistic-numeric værdi $i$)
-<!--SR:!2026-12-31,1,230-->
+<!--SR:!2027-01-02,2,230-->
