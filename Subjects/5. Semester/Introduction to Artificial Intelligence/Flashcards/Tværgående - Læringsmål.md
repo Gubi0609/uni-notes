@@ -13,7 +13,7 @@ Sammenlign **DP**, **Monte Carlo** og **TD** på model, bootstrapping, opdaterin
 | Opdaterer | sweeps over alle states | efter hver episode | efter hvert tidsskridt (online) |
 | Update-type | expected | sample (hele returnen) | sample (ét trin) |
 | Opgaver | episodic/continuing | kun episodic | episodic/continuing |
-<!--SR:!2027-01-01,1,190-->
+<!--SR:!2027-01-03,2,190-->
 
 Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 ?
@@ -46,7 +46,7 @@ Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic in
 - **UCB**: eksplorerer efter usikkerhed, men er svær at udvide til generel RL
 - **Gradient bandit**: lærer preferences med baseline $\bar R_t$
 - Alle metoder har en optimal parameter-værdi i midten af deres interval (**parameter study**)
-<!--SR:!2027-01-01,1,170-->
+<!--SR:!2027-01-03,2,170-->
 
 ## Evaluering og tuning
 
@@ -95,7 +95,7 @@ Hvad betyder $S_t$, $A_t$, $R_{t+1}$, $G_t$ og $T$?
 - $R_{t+1}$: reward efter action $A_t$
 - $G_t$: (discounted) return fra $t$
 - $T$: sidste tidsskridt i en episode
-<!--SR:!2027-01-01,2,230-->
+<!--SR:!2027-01-06,5,230-->
 
 Hvad er forskellen på $v_\pi$, $v_*$, $V$ og $q_\pi$, $q_*$, $Q$?
 ?
@@ -119,7 +119,7 @@ Hvad betyder $\gamma$, $\alpha$, $\varepsilon$, $\theta$ og $c$?
 - $\varepsilon$: sandsynlighed for exploration
 - $\theta$: lille tærskel for stop ($\Delta<\theta$) i DP
 - $c$: exploration-parameter i UCB
-<!--SR:!2027-01-01,2,230-->
+<!--SR:!2027-01-06,5,230-->
 
 Hvad betyder $\rho$, $\delta$, $\Delta$ og $\mathbb 1$?
 ?
@@ -127,7 +127,7 @@ Hvad betyder $\rho$, $\delta$, $\Delta$ og $\mathbb 1$?
 - $\delta_t$: TD error $R_{t+1}+\gamma V(S_{t+1})-V(S_t)$
 - $\Delta$: største ændring i en sweep
 - $\mathbb 1_{predicate}$: 1 hvis predikatet er sandt, ellers 0
-<!--SR:!2027-01-01,1,150-->
+<!--SR:!2027-01-03,2,150-->
 
 Hvad betyder $\doteq$, $\leftarrow$ og $\arg\max$?
 ?
