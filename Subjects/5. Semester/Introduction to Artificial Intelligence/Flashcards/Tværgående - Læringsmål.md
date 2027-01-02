@@ -21,7 +21,7 @@ Hvilken metode bør man vælge, og hvornår: bandit, DP, MC eller TD?
 - **DP**: miljøets dynamik $p$ er **kendt** og state-rummet er overkommeligt
 - **MC**: ingen model, **episodic** opgave, og det er acceptabelt at vente til episodens slutning
 - **TD** (Sarsa, Q-learning): ingen model, behov for **online** læring, også i continuing tasks
-<!--SR:!2027-01-02,2,210-->
+<!--SR:!2027-01-08,6,230-->
 
 Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 ?
@@ -31,14 +31,14 @@ Sammenlign **Sarsa**, **Q-learning** og **Expected Sarsa** i en tabel.
 | Target for $Q(S_t,A_t)$ | $R_{t+1}+\gamma Q(S_{t+1},A_{t+1})$ | $R_{t+1}+\gamma\max_aQ(S_{t+1},a)$ | $R_{t+1}+\gamma\sum_a\pi(a\mid S_{t+1})Q(S_{t+1},a)$ |
 | Estimerer | $q_\pi$ | $q_*$ | $q_\pi$ |
 | Bemærkning | varians fra valg af $A_{t+1}$ | maximization bias | ingen varians fra $A_{t+1}$, dyrere |
-<!--SR:!2027-01-02,2,150-->
+<!--SR:!2027-01-06,4,170-->
 
 Hvad er forskellen på MC og TD i bias og varians?
 ?
 - **MC**: bruger den faktiske return, så **unbiased**, men **høj varians** (afhænger af mange tilfældige trin)
 - **TD**: bruger et estimat i target (**bootstrapping**), så **biased**, men **lavere varians**
 - Observeret: TD konvergerer ofte hurtigere. MC har lavest fejl på *tidligere* data, TD på *fremtidig* data
-<!--SR:!2027-01-02,2,190-->
+<!--SR:!2027-01-06,4,190-->
 
 Hvordan vælger man blandt bandit-metoderne ($\varepsilon$-greedy, optimistic initial values, UCB, gradient bandit)?
 ?
@@ -56,7 +56,7 @@ Hvordan sammenligner og evaluerer man RL-algoritmer?
 - **Parameter study**: performance som funktion af hver metodes parameter
 - **RMS-fejl** af value-estimater mod de sande values som funktion af episoder (fx TD vs. MC i random walk)
 - Resultater skal vises med figurer ved den mundtlige eksamen
-<!--SR:!2027-01-02,2,170-->
+<!--SR:!2027-01-07,5,190-->
 
 Hvilke parametre tuner man i RL, og hvad er effekten?
 ?
@@ -75,7 +75,7 @@ Hvilke trin indgår i at designe, evaluere og tune en fuzzy controller?
 4. Vælg t-norm/s-norm og defuzzification (COG eller center average)
 5. Simulér og evaluér (overshoot, rise time, settling time, steady state error)
 6. **Tune**: input/output-gains, membership functions (placering og centre) og evt. flere regler
-<!--SR:!2027-01-02,2,210-->
+<!--SR:!2027-01-06,4,210-->
 
 ## Valg af teknik
 
@@ -110,7 +110,7 @@ Hvad betyder $\pi$, $\pi_*$, $\pi'$ og $b$?
 - $\pi_*$: optimal policy
 - $\pi'$: forbedret policy (efter policy improvement)
 - $b$: **behaviour policy** (genererer data i off-policy; $\pi$ er så target)
-<!--SR:!2027-01-02,3,250-->
+<!--SR:!2027-01-12,10,270-->
 
 Hvad betyder $\gamma$, $\alpha$, $\varepsilon$, $\theta$ og $c$?
 ?
@@ -144,14 +144,14 @@ Hvad betyder $\mu_A(x)$, $\mathcal U$, $\tilde u$ og $\tilde A^j$?
 - $\mathcal U$: universe of discourse
 - $\tilde u$: linguistic variable
 - $\tilde A^j$: linguistic value (fx "possmall")
-<!--SR:!2027-01-02,3,250-->
+<!--SR:!2027-01-14,12,270-->
 
 Hvad betyder $r(t)$, $y(t)$, $u(t)$, $e(t)$, $g_0$, $g_1$ og $h$ i fuzzy control?
 ?
 - $r(t)$: reference, $y(t)$: plant output, $u(t)$: controller output (input til plant)
 - $e(t)=r(t)-y(t)$: error
 - $g_0$, $g_1$: input-gains (for $e$ og $\frac{d}{dt}e$), $h$: output-gain
-<!--SR:!2027-01-02,3,250-->
+<!--SR:!2027-01-13,11,270-->
 
 Hvad betyder $*$, $\oplus$, $b_i$ og $c^i$ i fuzzy systemer?
 ?
@@ -159,4 +159,4 @@ Hvad betyder $*$, $\oplus$, $b_i$ og $c^i$ i fuzzy systemer?
 - $\oplus$: s-norm (OR: max eller $a+b-ab$)
 - $b_i$: center af en output membership function (COG, center average), eller outputværdien $g_i(\cdot)$ i Sugeno
 - $c^i$: center af $i$'te output membership function (med linguistic-numeric værdi $i$)
-<!--SR:!2027-01-02,2,230-->
+<!--SR:!2027-01-07,5,230-->
